@@ -1,0 +1,6 @@
+id: "SRC-NIST800207-ZERO-TRUST"
+title: "Zero Trust Architecture"
+kind: "web"
+citation: "Rose, Borchert, Mitchell & Connelly (2020), NIST SP 800-207."
+url: "https://csrc.nist.gov/pubs/sp/800/207/final"
+accessed: "2026-11-29"

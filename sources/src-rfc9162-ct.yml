@@ -1,0 +1,6 @@
+id: "SRC-RFC9162-CT"
+title: "Certificate Transparency Version 2.0"
+kind: "web"
+citation: "Laurie, Messeri & Stradling (2021), RFC 9162, experimental protocol."
+url: "https://www.rfc-editor.org/rfc/rfc9162.html"
+accessed: "2026-11-29"
