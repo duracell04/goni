@@ -1,0 +1,7 @@
+id: "SRC-YERMILOV2023-PSEUDONYMIZATION"
+title: "Privacy- and Utility-Preserving NLP with Anonymized data: A case study of Pseudonymization"
+kind: "academic"
+citation: "Yermilov, Raheja and Chernodub (2023). TrustNLP 2023, ACL Anthology."
+url: "https://aclanthology.org/2023.trustnlp-1.20/"
+accessed: "2026-12-02"
+notes: "Compares pseudonymization techniques for classification and summarization."
