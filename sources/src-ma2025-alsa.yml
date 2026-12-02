@@ -1,0 +1,7 @@
+id: "SRC-MA2025-ALSA"
+title: "ALSA: Context-Sensitive Prompt Privacy Preservation in Large Language Models"
+kind: "academic"
+citation: "Ma et al. (2025). KDD 2025, vol. 2, 2042–2053."
+url: "https://doi.org/10.1145/3711896.3736840"
+accessed: "2026-12-02"
+notes: "Publisher abstract: transformation selection incorporates privacy, semantic importance and task relevance."
