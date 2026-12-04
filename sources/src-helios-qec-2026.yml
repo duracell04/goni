@@ -1,0 +1,7 @@
+id: SRC-HELIOS-QEC-2026
+title: Real-time decoding of quantum kirigami for fast computation with a high-rate code
+kind: academic
+citation: Brown, N. C., et al. (2026). Real-time decoding of quantum kirigami for fast computation with a high-rate code. arXiv:2612.02257.
+url: https://arxiv.org/abs/2612.02257v1
+accessed: '2026-12-04'
+notes: Preprint reporting a trapped-ion hardware experiment with a classical GPU in the control loop.

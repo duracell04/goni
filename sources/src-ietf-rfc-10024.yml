@@ -1,0 +1,7 @@
+id: SRC-IETF-RFC-10024
+title: RFC 10024, Hybrid key agreement for TLS 1.3
+kind: web
+citation: Kwiatkowski, K., Kampanakis, P., Westerbaan, B. E., & Stebila, D. (2026). Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3 (RFC 10024). IETF.
+url: https://www.rfc-editor.org/rfc/rfc10024.html
+accessed: '2026-12-04'
+notes: Standards-track example of combining traditional ephemeral key agreement with ML-KEM in TLS 1.3.

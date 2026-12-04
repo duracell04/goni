@@ -1,0 +1,7 @@
+id: SRC-DEEPMIND-QUANTUM-2026
+title: Google DeepMind’s AI-designed quantum circuit resource estimates
+kind: web
+citation: Google DeepMind. (2026, November 23). Finding faster quantum algorithms with agents and formal verification.
+url: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+accessed: '2026-12-04'
+notes: Primary author explanation of the fusion cost metric and error-corrected qubit requirements.
