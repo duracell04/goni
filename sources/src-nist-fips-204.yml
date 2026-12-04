@@ -1,0 +1,7 @@
+id: SRC-NIST-FIPS-204
+title: FIPS 204, Module-Lattice-Based Digital Signature Standard
+kind: web
+citation: National Institute of Standards and Technology. (2024). Module-Lattice-Based Digital Signature Standard (FIPS 204). doi:10.6028/NIST.FIPS.204.
+url: https://doi.org/10.6028/NIST.FIPS.204
+accessed: '2026-12-04'
+notes: Defines ML-DSA for digital signatures.

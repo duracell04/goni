@@ -1,0 +1,7 @@
+id: SRC-JIN-RAPIDS-2026
+title: Scaling classical hardware for accurate real-time quantum error correction
+kind: academic
+citation: Jin, C., Yelin, S. F., & Gu, A. (2026). Scaling classical hardware for accurate real-time quantum error correction. arXiv:2611.26447.
+url: https://arxiv.org/abs/2611.26447
+accessed: '2026-12-04'
+notes: Preprint describing neural decoder and FPGA co-design, with measured processing throughput and decision latency.

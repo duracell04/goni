@@ -1,0 +1,8 @@
+id: SRC-ANTHROPIC-LATTICES-2026
+title: Four papers on lattices
+kind: repository
+citation: 'Anthropic. (2026, November 30). Four papers on lattices: A Lean 4 formalization. anthropics/formal-math.'
+url: https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/README.md
+revision: 487d55985d80f85f6b749248c513ec43eae38336
+accessed: '2026-12-04'
+notes: Primary release and artifact. Attributes the results to an internal research Claude model.

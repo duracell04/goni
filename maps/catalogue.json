@@ -447,6 +447,12 @@
         "SPEC-KERN-01",
         "SPEC-TOOLFAIL-01"
       ],
+      "ai": [
+        "EVID-AI-QUANTUM-DECODING",
+        "EVID-AI-QUANTUM-PROGRAMS",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-AI-FEEDBACK"
+      ],
       "billing": [
         "BILL-01",
         "BILL-02"
@@ -475,6 +481,14 @@
         "GONI-SPEC-C5F519FA8760",
         "GONI-SPEC-EC155E224F6F",
         "GONI-SPEC-EE01AD0A4D90"
+      ],
+      "cryptography": [
+        "EVID-PQC-HARVEST-NOW",
+        "EVID-PQC-LATTICE-20261130",
+        "EVID-PQC-STATEMENTS-20261202",
+        "PROP-PQC-CRYPT-AGILITY",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-HORIZONS-20261204"
       ],
       "data": [
         "AXIOMS-01",
@@ -577,6 +591,8 @@
         "BOM-V1-APU-NODE",
         "BOM-V2-FRAMEWORK-395-128GB",
         "ENCLOSURE-NOTES",
+        "EVID-AI-QUANTUM-DECODING",
+        "EVID-AI-QUANTUM-PROGRAMS",
         "EVID-AIRLLM-STREAMING",
         "EVID-SHENG2023-FLEXGEN",
         "EXP-INF-PLACE-01",
@@ -737,7 +753,10 @@
         "HREQ-01",
         "INF-PLACE-01",
         "OS-AND-BASE-IMAGE",
-        "POWER-AND-PSU"
+        "POWER-AND-PSU",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-AI-FEEDBACK",
+        "SYN-QUANTUM-HORIZONS-20261204"
       ],
       "kernel": [
         "CACHE-01",
@@ -1092,6 +1111,10 @@
         "GONI-SPEC-F23D7DFBD81D",
         "GONI-SPEC-F58CCAA78BFD",
         "SPEC-POL-01"
+      ],
+      "privacy": [
+        "EVID-PQC-HARVEST-NOW",
+        "PROP-PQC-CRYPT-AGILITY"
       ],
       "product": [
         "DOCTRINE-DELEG-01",
@@ -1686,6 +1709,8 @@
         "CTX-MISS-EVAL-01",
         "DREAM-01",
         "DREAM-EVAL-01",
+        "EVID-AI-QUANTUM-DECODING",
+        "EVID-AI-QUANTUM-PROGRAMS",
         "EVID-AIRLLM-STREAMING",
         "EVID-DENNING1968-WORKING-SET",
         "EVID-GIM2024-PROMPT-CACHE",
@@ -1698,6 +1723,9 @@
         "EVID-LI2023-SELECTIVE-CONTEXT",
         "EVID-OPENAI2026-DREAMING",
         "EVID-PARK2023-GENERATIVE-AGENTS",
+        "EVID-PQC-HARVEST-NOW",
+        "EVID-PQC-LATTICE-20261130",
+        "EVID-PQC-STATEMENTS-20261202",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
@@ -1805,7 +1833,10 @@
         "GONI-SYNTHESIS-D5A359AF7D66",
         "GONI-SYNTHESIS-F0626F7EFE2C",
         "REF-GONIOS-NEIGHBOR-01",
-        "SKILL-EVAL-01"
+        "SKILL-EVAL-01",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-AI-FEEDBACK",
+        "SYN-QUANTUM-HORIZONS-20261204"
       ],
       "security": [
         "GONI-DECISION-9AF49466170D",
@@ -2168,6 +2199,7 @@
         "MESH-AND-WIREGUARD",
         "PLANE-01",
         "PRIV-01",
+        "PROP-PQC-CRYPT-AGILITY",
         "SCHEMA-DSL-01",
         "SCHEMA-MVP-01",
         "SKILL-EVAL-01",
@@ -2799,6 +2831,8 @@
         "DREAM-EVAL-01",
         "ENCLOSURE-NOTES",
         "EVAL-README-00",
+        "EVID-AI-QUANTUM-DECODING",
+        "EVID-AI-QUANTUM-PROGRAMS",
         "EVID-AIRLLM-STREAMING",
         "EVID-AUTON-01",
         "EVID-AUTON-02",
@@ -2831,6 +2865,9 @@
         "EVID-LONGCTX-03",
         "EVID-OPENAI2026-DREAMING",
         "EVID-PARK2023-GENERATIVE-AGENTS",
+        "EVID-PQC-HARVEST-NOW",
+        "EVID-PQC-LATTICE-20261130",
+        "EVID-PQC-STATEMENTS-20261202",
         "EVID-ROUTE-01",
         "EVID-SEC-01",
         "EVID-SEC-02",
@@ -4693,6 +4730,7 @@
         "PRICING-MODELS",
         "PRINCIPLE-AGENTIC-SCOPE-01",
         "PRIV-01",
+        "PROP-PQC-CRYPT-AGILITY",
         "REC-00",
         "REC-01",
         "RECEIPT-SCHEMA",
@@ -4727,6 +4765,9 @@
         "SS-01",
         "SUB-INDEX-00",
         "SURF-00",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-AI-FEEDBACK",
+        "SYN-QUANTUM-HORIZONS-20261204",
         "SYNC-01",
         "SYS-00",
         "SYS-01",
@@ -4832,6 +4873,8 @@
         "GONI-DECISION-FEDF62BF576F"
       ],
       "evidence": [
+        "EVID-AI-QUANTUM-DECODING",
+        "EVID-AI-QUANTUM-PROGRAMS",
         "EVID-AIRLLM-STREAMING",
         "EVID-DENNING1968-WORKING-SET",
         "EVID-GIM2024-PROMPT-CACHE",
@@ -4844,6 +4887,9 @@
         "EVID-LI2023-SELECTIVE-CONTEXT",
         "EVID-OPENAI2026-DREAMING",
         "EVID-PARK2023-GENERATIVE-AGENTS",
+        "EVID-PQC-HARVEST-NOW",
+        "EVID-PQC-LATTICE-20261130",
+        "EVID-PQC-STATEMENTS-20261202",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-TOOL-FAILURE-20261124",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
@@ -5715,6 +5761,7 @@
         "PAY-PER-EXECUTION",
         "PERSONAL-AI-SECRETARY-LANDSCAPE",
         "PRICING-MODELS",
+        "PROP-PQC-CRYPT-AGILITY",
         "RUNTIME-00",
         "SCOPE-CONTRACT",
         "SEC-00",
@@ -6717,6 +6764,9 @@
         "SOV-AUDIT-01",
         "SPEC-00",
         "SURF-00",
+        "SYN-PQC-AND-AI-20261204",
+        "SYN-QUANTUM-AI-FEEDBACK",
+        "SYN-QUANTUM-HORIZONS-20261204",
         "SYS-00",
         "SYS-01",
         "SYS-02",
@@ -11557,6 +11607,54 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Machine learning for quantum error decoding\n\nBausch and colleagues’ peer-reviewed AlphaQubit study trained a neural decoder to infer logical errors from repeated measurements of an error-correcting code. The paper reports better decoding accuracy than its evaluated baselines on data from Google’s Sycamore processor. Decoder accuracy matters because lower logical error can reduce the physical overhead required for a specified reliability target, conditional on performance at scale.\n\nReal-time operation adds a second constraint. The November 2026 Rapids preprint reports a neural decoder co-designed with a field-programmable gate array. For its distance-19 benchmark, the FPGA kept pace with one measurement round per microsecond while returning individual decisions with about 20 microseconds of latency. A device can keep up with an incoming stream while still imposing decision delay. Both quantities matter when the result of decoding must steer subsequent operations.\n\nThese studies establish an engineering contribution of classical machine learning. A platform-level speedup would also require evidence about manufacturing yield, calibration, repeated operations, control electronics, and behavior under realistic correlated noise. The studies measure decoder performance and leave the size of any calendar acceleration open.",
+      "domains": [
+        "research",
+        "hardware",
+        "ai"
+      ],
+      "id": "EVID-AI-QUANTUM-DECODING",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-ai-quantum-decoding.md",
+      "proposition": "Neural decoders can improve error inference on specified quantum error-correction benchmarks and can be co-designed with classical hardware to improve real-time throughput.",
+      "relations": [],
+      "sources": [
+        "SRC-BAUSCH-ALPHAQUBIT-2024",
+        "SRC-JIN-RAPIDS-2026"
+      ],
+      "status": "draft",
+      "title": "Machine learning for quantum error decoding",
+      "type": "evidence",
+      "uncertainty": "Comparisons depend on the code, noise regime, input measurements, and baseline. Throughput and feedback latency address different system constraints."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# AI-assisted quantum program design\n\nShirobokov and colleagues used teams of Gemini agents to propose alternative quantum programs and Lean to check mathematical correctness and estimate cost. The November 2026 preprint reports reductions of about 12-fold, 8-fold, and 2.5-fold in its chosen resource estimates for subproblems related to fusion, photochemistry, and drug metabolism, respectively. Google’s companion explanation reports that the fusion example also lowered required error-corrected qubits from 5,650 to 4,338.\n\nThe fusion cost metric combines qubit requirements and operations. The order-of-magnitude improvement describes that modelled cost, while the qubit figures give the remaining memory scale. These are prospective circuit results, with formal verification under the model. A calculation with those requirements still has to be built and run on compatible hardware.\n\nThis is a second route by which AI could bring an application forward. Better decoders can improve the machine that runs a circuit. Better circuits can lower the demands on the machine. The results identify specific resource savings, with no defensible conversion into a fixed number of years across the field.",
+      "domains": [
+        "research",
+        "hardware",
+        "ai"
+      ],
+      "id": "EVID-AI-QUANTUM-PROGRAMS",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-ai-quantum-programs.md",
+      "proposition": "Formally checked AI-assisted circuit design reduced the estimated resource cost of selected quantum simulation routines in a 2026 preprint.",
+      "relations": [],
+      "sources": [
+        "SRC-SHIROBOKOV-QUANTUM-2026",
+        "SRC-DEEPMIND-QUANTUM-2026"
+      ],
+      "status": "draft",
+      "title": "AI-assisted quantum program design",
+      "type": "evidence",
+      "uncertainty": "Estimates depend on the selected simulation and resource model. Formal verification establishes the specified mathematical properties within its model, while system-level runtime and scientific payoff remain separate empirical questions."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# AirLLM: layer and expert streaming on constrained accelerators\n\n## Reported observation\n\nAirLLM describes loading model layers sequentially, executing each on an\naccelerator, and releasing their working weights. Its sparse-MoE path reports\nloading routed experts rather than keeping all experts resident. The project\nalso describes prefetching and optional 4-bit or 8-bit compression.\n\nThese mechanisms distinguish the bytes needed for one execution step from\nthe total model-parameter footprint. Successful initialization or generation\nwithin a small peak VRAM budget is evidence of execution feasibility, not\nnecessarily useful interactive speed.\n\n## Goni interpretation and limits\n\nThis supports testing memory-residency strategies independently from model\nselection and numerical precision. Dense models can repeatedly stream large\nweight volumes during decoding; sparse expert routing has a different transfer\nprofile. Model preparation, available disk capacity, CPU memory, storage\nbandwidth, context/KV cache, and energy remain material constraints.\n\nPromotion to a Goni runtime profile requires measured results on an identified\nmodel, software version, workload, and hardware configuration.",
       "domains": [
         "hardware",
@@ -12424,6 +12522,84 @@
       "title": "Source claim: Generative Agents",
       "type": "evidence",
       "uncertainty": "The evaluation target is believable simulated behavior, not factual-memory integrity, delegated-action safety, or Goni's kernel governance."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Harvest now, decrypt later and the confidentiality lifetime\n\nAn adversary can collect encrypted traffic or a protected export today and retain the bytes. If the captured material depends on a public-key mechanism a future machine can defeat, the adversary may recover the shared or wrapped key and use it to decrypt the payload later. Even when the payload uses fast symmetric encryption, the way the symmetric key was established or wrapped can matter. A future upgrade changes the protection applied to later transfers and to copies still under the owner’s control. A captured recording retains the protection it had when captured.\n\nConsider a hospital sending a medical record across a network today. If the transport’s key agreement becomes breakable while the contents are still sensitive, the captured session can matter decades after transfer. For a design review, record three time horizons for each data flow. How long the data must remain confidential, how long migration will take, and how soon a relevant attacker capability could plausibly arrive. Exposure accumulates during the migration, with earlier priority for long-lived secrets that can be collected now.\n\nThe mechanism explains why the December assessment and the migration recommendation can coexist. The assessment describes current publicly stated risk. The recommendation addresses exposure that can begin at capture and last beyond the migration. Signature migration has a separate integrity and authenticity rationale, including long-lived firmware and signed records.",
+      "domains": [
+        "research",
+        "cryptography",
+        "privacy"
+      ],
+      "id": "EVID-PQC-HARVEST-NOW",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-pqc-harvest-now.md",
+      "proposition": "A recording made under quantum-vulnerable public-key protection can remain exposed to eventual decryption for as long as the recorded information still requires confidentiality.",
+      "relations": [],
+      "sources": [
+        "SRC-NIST-PQC-PRIMER",
+        "SRC-NIST-IR-8547",
+        "SRC-NSA-PQC-2026",
+        "SRC-NIST-FIPS-203",
+        "SRC-NIST-FIPS-204"
+      ],
+      "status": "draft",
+      "title": "Harvest now, decrypt later and the confidentiality lifetime",
+      "type": "evidence",
+      "uncertainty": "Actual future recoverability depends on the protection of the captured material, attacker capabilities, and whether the data remain sensitive at the time of recovery."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Anthropic’s lattice result and the security of ML-KEM and ML-DSA\n\nOn 30 November 2026, Anthropic released four papers on lattice problems and a Lean formalization. Anthropic attributes the results to an internal research Claude model. The most discussed paper gives a theoretical quantum algorithm with improved asymptotic scaling for certain structured-lattice problems. Asymptotic scaling describes how cost grows as a mathematical parameter grows. CIRG points out that the improvement concerns growth in the degree of a component, while the NIST parameter sets vary security level by changing the number of components at a fixed degree.\n\nThe 21-member Cryptography Incident Review Group issued an initial assessment. It judged that the proposed method would require far more than \\(2^{1000}\\) quantum operations against even the smallest parameter sets it considered, ML-KEM-512 and ML-DSA-44, under assumptions favorable to the method. This is a scale comparison for that particular method. Previous approaches were cheaper at these parameter sizes and still far beyond practical reach. The UK NCSC assessed the public papers on 1 December and retained its migration guidance.\n\nFIPS 203’s ML-KEM establishes shared key material. FIPS 204’s ML-DSA provides digital signatures. The former addresses the confidentiality of a recorded session when properly integrated into a protocol. The latter addresses authenticity and integrity. The papers sharpen questions about the long-run behavior of particular mathematical constructions and leave the practical conclusion of the expert assessment intact.",
+      "domains": [
+        "research",
+        "cryptography"
+      ],
+      "id": "EVID-PQC-LATTICE-20261130",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-pqc-lattice-20261130.md",
+      "proposition": "The published Anthropic result improves asymptotic scaling for certain structured-lattice problems while the reported method remains more expensive than previous approaches at standardized ML-KEM and ML-DSA parameter sets.",
+      "relations": [],
+      "sources": [
+        "SRC-ANTHROPIC-LATTICES-2026",
+        "SRC-CIRG-LATTICES-2026",
+        "SRC-NCSC-LATTICES-2026",
+        "SRC-NIST-FIPS-203",
+        "SRC-NIST-FIPS-204"
+      ],
+      "status": "draft",
+      "title": "Anthropic’s lattice result and the security of ML-KEM and ML-DSA",
+      "type": "evidence",
+      "uncertainty": "The review is an initial assessment of a specific reported method. The cost comparison depends on the method, chosen parameters, and attack model. Future algorithmic improvements are open."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# December U.S. guidance and the industry migration statement\n\nOn 2 December 2026, the NSA urged owners, operators, and vendors of U.S. National Security Systems to accelerate post-quantum migration immediately. Its release points to private disclosures by frontier AI companies, long-standing quantum-computing concerns, adversaries already collecting encrypted information, and the difficulty of updating long-lived infrastructure. This instruction is addressed to National Security Systems. The separately issued ONCD–NSA–CISA statement summarizes the public risk assessment for the cryptography covered by the disclosures.\n\nAP reported that the UK NCSC’s chief technology officer described the privately disclosed findings as distinct from the theoretical lattice result published earlier in the week. The public U.S. releases leave the technical content unspecified. These sources establish the urgency of the migration and support keeping the statements and the Anthropic publications distinct in the chronology.\n\nThe statement published by OpenAI on 2 December lists Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. They endorsed faster adoption of NIST’s post-quantum standards and expressed support for implementation. The statement provides evidence of industry coordination. Delivery dates and product-specific deployment remain matters of separate evidence.",
+      "domains": [
+        "research",
+        "cryptography"
+      ],
+      "id": "EVID-PQC-STATEMENTS-20261202",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-pqc-statements-20261202.md",
+      "proposition": "The public December statements call for faster adoption of post-quantum cryptography while the joint U.S. assessment describes the privately disclosed AI findings as posing no immediate and widespread threat to the cryptography in question.",
+      "relations": [],
+      "sources": [
+        "SRC-NSA-PQC-2026",
+        "SRC-ONCD-NSA-CISA-2026",
+        "SRC-INDUSTRY-PQC-2026",
+        "SRC-AP-PQC-2026"
+      ],
+      "status": "draft",
+      "title": "December U.S. guidance and the industry migration statement",
+      "type": "evidence",
+      "uncertainty": "The public U.S. statements leave the affected cryptographic systems, underlying technical results, and full conditions unspecified. The distinction from the published lattice research comes from the UK NCSC chief’s briefing as reported by AP."
     },
     {
       "aliases": [
@@ -61494,6 +61670,45 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Cryptographic agility for GONI’s long-lived data\n\nExtend the design review of encrypted storage and communication by mapping sensitive data flows and their required confidentiality lifetimes. Review remote access, API connections, and mesh traffic for how keys are established. Review backups, exports, and device-to-device handoff for how any stored payload key is protected. Treat signature use in updates, identity, and receipts as a separate integrity question. The review should identify where copies may exist outside the owner’s control.\n\nEvaluate standardized, maintained mechanisms in supported libraries. RFC 10024 specifies hybrid TLS 1.3 key agreement as one possible transport reference. A later design decision would have to account for compatible peers, negotiation and fallback policy, any costs on constrained devices, and a plan to replace the mechanism if standards or dependencies change. An initial validation could compare two interoperable implementations, measure handshake costs, and check what a client actually negotiates across representative deployment boundaries.\n\nThis is a draft proposal at the boundary of the existing encryption specification. The design question concerns GONI’s classical clients and services. Its rationale is to protect long-lived information and make future cryptographic migrations feasible within GONI’s classical MVP compute model.",
+      "domains": [
+        "software",
+        "cryptography",
+        "privacy"
+      ],
+      "id": "PROP-PQC-CRYPT-AGILITY",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/proposals/prop-pqc-crypt-agility.md",
+      "proposition": "GONI should evaluate cryptographic migration paths first for exposed data flows whose confidentiality must survive for a long time.",
+      "relations": [
+        {
+          "target": "GONI-SPEC-1F99F78D930A",
+          "type": "refines"
+        },
+        {
+          "target": "EVID-PQC-HARVEST-NOW",
+          "type": "derived_from"
+        },
+        {
+          "target": "GONI-IMAP-060B0B445EF3",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [
+        "SRC-NIST-IR-8547",
+        "SRC-NIST-FIPS-203",
+        "SRC-NIST-FIPS-204",
+        "SRC-IETF-RFC-10024"
+      ],
+      "status": "draft",
+      "title": "Cryptographic agility for GONI’s long-lived data",
+      "type": "proposal",
+      "uncertainty": "The blueprint leaves component inventories, library support, interoperability, performance, and any approved migration sequencing to future validation."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# 00 Index\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n﻿# Receipts Hub\nDOC-ID: REC-00\nStatus: Specified only / roadmap\n\nReceipts are the audit trail for mediated actions. This hub links the overview,\ncontract, and schema.",
       "domains": [
         "repository"
@@ -62641,6 +62856,123 @@
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
     },
     {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Post-quantum cryptography and AI research briefing, 4 December 2026\n\nThis briefing records the late-November lattice publications, the early-December policy response, and the questions they raise about encryption, realistic quantum-computing timelines, and AI. It uses publication dates, primary institutional statements, and academic studies available by 4 December 2026.\n\n1. [Anthropic’s lattice result and the security of ML-KEM and ML-DSA](../evidence/evid-pqc-lattice-20261130.md)\n2. [December U.S. guidance and the industry migration statement](../evidence/evid-pqc-statements-20261202.md)\n3. [Harvest now, decrypt later and the confidentiality lifetime](../evidence/evid-pqc-harvest-now.md)\n4. [Quantum hardware progress, useful computation, and cryptographic timelines](syn-quantum-horizons-20261204.md)\n5. AI for quantum computing through [error decoding](../evidence/evid-ai-quantum-decoding.md) and [quantum program design](../evidence/evid-ai-quantum-programs.md)\n6. [Quantum-assisted learning and the AI research feedback hypothesis](syn-quantum-ai-feedback.md)\n7. [Draft proposal for cryptographic agility in GONI’s long-lived data flows](../proposals/prop-pqc-crypt-agility.md)",
+      "domains": [
+        "research",
+        "cryptography",
+        "hardware",
+        "ai"
+      ],
+      "id": "SYN-PQC-AND-AI-20261204",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/syntheses/syn-pqc-and-ai-20261204.md",
+      "proposition": "The December publications support continued migration planning and motivate a review of GONI’s long-lived data flows, while evidence for a general quantum boost to AI remains an open question.",
+      "relations": [
+        {
+          "target": "EVID-PQC-LATTICE-20261130",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-PQC-STATEMENTS-20261202",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-PQC-HARVEST-NOW",
+          "type": "synthesizes"
+        },
+        {
+          "target": "SYN-QUANTUM-HORIZONS-20261204",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-AI-QUANTUM-DECODING",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-AI-QUANTUM-PROGRAMS",
+          "type": "synthesizes"
+        },
+        {
+          "target": "SYN-QUANTUM-AI-FEEDBACK",
+          "type": "synthesizes"
+        },
+        {
+          "target": "PROP-PQC-CRYPT-AGILITY",
+          "type": "synthesizes"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Post-quantum cryptography and AI research briefing, 4 December 2026",
+      "type": "synthesis",
+      "uncertainty": "This briefing is dated. Official public statements leave parts of the privately disclosed research unspecified, forecasts remain conditional, and GONI’s design proposal is open to review."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Quantum-assisted learning and the AI research feedback hypothesis\n\nHuang and colleagues proved an advantage in the number of experiments for selected tasks that learn properties or dynamics of quantum systems from coherently accessible quantum data. Their 2022 *Science* paper includes a hardware proof of principle with up to 40 superconducting qubits. The result concerns sample efficiency under a specified experimental access model. Wall-clock speed, cost, and application relevance require their own measurement.\n\nOn classical inputs, Zhao and colleagues’ 2026 preprint proves advantages for specified streaming and memory-constrained computational models. Their tests on example datasets, including movie-review sentiment and single-cell sequencing, were numerical simulations. This provides a candidate path for selected data tasks. A claim about frontier language models needs a comparison with optimized classical GPUs at matched quality, including data loading, repeated measurements, error correction, and readout. Evidence from the tasks evaluated to date supports specialized scientific uses as the nearer prospect.\n\n**Hypothesis from the discussion.** AI proposes more efficient quantum simulations. Error-corrected quantum hardware may eventually produce hard-to-obtain scientific results from those simulations. Classical AI can use the results to propose new candidates or experiments, for example in materials science or molecular modelling. A test of this feedback loop would measure whether those proposals yield better predictions or experiments than an equally budgeted classical-only workflow. Demonstrating one successful feedback cycle for a narrow research task would support the hypothesis at that scope.",
+      "domains": [
+        "research",
+        "hardware",
+        "ai"
+      ],
+      "id": "SYN-QUANTUM-AI-FEEDBACK",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/syntheses/syn-quantum-ai-feedback.md",
+      "proposition": "The clearest demonstrated quantum contribution to AI is sample efficiency for selected quantum-data tasks, with the wider feedback loop through scientific simulation still a hypothesis.",
+      "relations": [
+        {
+          "target": "EVID-AI-QUANTUM-DECODING",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-AI-QUANTUM-PROGRAMS",
+          "type": "synthesizes"
+        }
+      ],
+      "sources": [
+        "SRC-HUANG-QUANTUM-LEARNING-2022",
+        "SRC-ZHAO-CLASSICAL-DATA-2026",
+        "SRC-ACAMPORA-QUANTUM-AI-2026"
+      ],
+      "status": "draft",
+      "title": "Quantum-assisted learning and the AI research feedback hypothesis",
+      "type": "synthesis",
+      "uncertainty": "Learning benefits are benchmark-specific. Large-scale operational benefits, frontier-model speed or quality gains, and the strength of any feedback loop remain open research questions."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Quantum hardware progress, useful computation, and cryptographic timelines\n\n| Milestone | Evidence at 4 December 2026 |\n| --- | --- |\n| Small error-corrected experiments | In *Nature*, the Willow team showed that adding redundancy reduced logical-memory error in its surface-code experiment. A December 2026 Quantinuum preprint reports a trapped-ion experiment in which a conventional GPU decoded errors during the computation. |\n| First narrow scientific or industrial payoff | IBM targets a 2029 system with 200 logical qubits and 100 million quantum operations. DARPA’s programme examines whether useful computation can exceed its cost by 2033. The 2029–2033 interval is a plausible scenario for an early scientific win based on these milestones. Its realization depends on sustaining low errors through useful circuits, connecting modules, and beating contemporary classical methods at comparable accuracy and total cost. |\n| Cryptographically relevant machine | In Mosca and Piani’s 2025 survey, published in 2026, the elicited range for a machine capable of breaking RSA-2048 in 24 hours was 5–15% within five years, 28–49% within ten, and 51–70% within fifteen. |\n\nThe reported ranges aggregate pessimistic and optimistic interpretations of the likelihood bands indicated by respondents. The 2024 ten-year range was 19–34% for the same benchmark. The change captures a shift in survey judgments across two years with different sets of respondents. Attribution to particular advances, including AI, would require separate evidence. Other cryptographic systems and operational thresholds can have distinct resource profiles.\n\nA logical qubit encodes quantum information across physical components so that errors can be detected and corrected. The raw device qubit count cannot by itself predict which workloads are feasible. The logical error per operation, circuit depth, decoding latency, interconnects, and end-to-end runtime determine which results can be delivered reliably.",
+      "domains": [
+        "research",
+        "hardware",
+        "cryptography"
+      ],
+      "id": "SYN-QUANTUM-HORIZONS-20261204",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/syntheses/syn-quantum-horizons-20261204.md",
+      "proposition": "Hardware experiments, practical scientific utility, and cryptographic relevance describe distinct milestones with different evidence and plausible time horizons.",
+      "relations": [],
+      "sources": [
+        "SRC-WILLOW-QEC-2025",
+        "SRC-HELIOS-QEC-2026",
+        "SRC-IBM-STARLING-2026",
+        "SRC-DARPA-QBI-2026",
+        "SRC-MOSCA-PIANI-2026",
+        "SRC-MOSCA-ETSI-2026"
+      ],
+      "status": "draft",
+      "title": "Quantum hardware progress, useful computation, and cryptographic timelines",
+      "type": "synthesis",
+      "uncertainty": "Vendor schedules can slip. A useful workload has to outperform a strong contemporary classical baseline, and expert-elicited ranges are sensitive to the benchmark and how responses are aggregated."
+    },
+    {
       "aliases": [
         "SYNC-POLICIES"
       ],
@@ -63657,6 +63989,30 @@
     },
     {
       "projection": "generated",
+      "source": "EVID-AI-QUANTUM-DECODING",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-AI-QUANTUM-DECODING",
+      "target": "SYN-QUANTUM-AI-FEEDBACK",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-AI-QUANTUM-PROGRAMS",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-AI-QUANTUM-PROGRAMS",
+      "target": "SYN-QUANTUM-AI-FEEDBACK",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
       "source": "EVID-AIRLLM-STREAMING",
       "target": "INF-PLACE-01",
       "type": "derives"
@@ -63750,6 +64106,30 @@
       "source": "EVID-PARK2023-GENERATIVE-AGENTS",
       "target": "GONI-DECISION-FEB39440C565",
       "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-PQC-HARVEST-NOW",
+      "target": "PROP-PQC-CRYPT-AGILITY",
+      "type": "derives"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-PQC-HARVEST-NOW",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-PQC-LATTICE-20261130",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-PQC-STATEMENTS-20261202",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
     },
     {
       "projection": "generated",
@@ -64648,6 +65028,12 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-IMAP-060B0B445EF3",
+      "target": "PROP-PQC-CRYPT-AGILITY",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-IMAP-086FADF076BA",
       "target": "GONI-IMAP-66D2DBD94204",
       "type": "refined_by"
@@ -64945,6 +65331,12 @@
       "source": "GONI-PRINCIPLE-B40DDEFD1872",
       "target": "EVID-JIANG2024-LONGLLMLINGUA",
       "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-1F99F78D930A",
+      "target": "PROP-PQC-CRYPT-AGILITY",
+      "type": "refined_by"
     },
     {
       "projection": "generated",
@@ -69988,6 +70380,30 @@
     },
     {
       "projection": "authored",
+      "source": "PROP-PQC-CRYPT-AGILITY",
+      "target": "GONI-IMAP-060B0B445EF3",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-PQC-CRYPT-AGILITY",
+      "target": "EVID-PQC-HARVEST-NOW",
+      "type": "derived_from"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-PQC-CRYPT-AGILITY",
+      "target": "GONI-SPEC-1F99F78D930A",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-PQC-CRYPT-AGILITY",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
       "source": "REC-00",
       "target": "GONI-SYNTHESIS-7710745D1946",
       "type": "synthesizes"
@@ -70492,6 +70908,78 @@
     },
     {
       "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "EVID-AI-QUANTUM-DECODING",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "EVID-AI-QUANTUM-PROGRAMS",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "EVID-PQC-HARVEST-NOW",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "EVID-PQC-LATTICE-20261130",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "EVID-PQC-STATEMENTS-20261202",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "PROP-PQC-CRYPT-AGILITY",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "SYN-QUANTUM-AI-FEEDBACK",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-PQC-AND-AI-20261204",
+      "target": "SYN-QUANTUM-HORIZONS-20261204",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "SYN-QUANTUM-AI-FEEDBACK",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-QUANTUM-AI-FEEDBACK",
+      "target": "EVID-AI-QUANTUM-DECODING",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-QUANTUM-AI-FEEDBACK",
+      "target": "EVID-AI-QUANTUM-PROGRAMS",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "SYN-QUANTUM-HORIZONS-20261204",
+      "target": "SYN-PQC-AND-AI-20261204",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
       "source": "SYS-00",
       "target": "GONI-SYNTHESIS-02674F890E73",
       "type": "synthesizes"
@@ -70854,6 +71342,16 @@
   "schema_version": 1,
   "sources": [
     {
+      "accessed": "2026-12-04",
+      "citation": "Acampora, G., et al. (2026 revision). Quantum computing and artificial intelligence: Status and perspectives. arXiv:2505.23860.",
+      "id": "SRC-ACAMPORA-QUANTUM-AI-2026",
+      "kind": "academic",
+      "notes": "White paper covering both research directions, including quantum-data learning and matched-cost benchmarking.",
+      "path": "sources/src-acampora-quantum-ai-2026.yml",
+      "title": "Quantum computing and artificial intelligence: Status and perspectives",
+      "url": "https://arxiv.org/abs/2505.23860"
+    },
+    {
       "citation": "https://www.usenix.org/system/files/nsdi20-paper-agache.pdf",
       "id": "SRC-AGACHE2020-FIRECRACKER",
       "kind": "web",
@@ -70891,6 +71389,27 @@
       "url": "https://csrc.nist.rip/publications/history/ande72.pdf"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Anthropic. (2026, November 30). Four papers on lattices: A Lean 4 formalization. anthropics/formal-math.",
+      "id": "SRC-ANTHROPIC-LATTICES-2026",
+      "kind": "repository",
+      "notes": "Primary release and artifact. Attributes the results to an internal research Claude model.",
+      "path": "sources/src-anthropic-lattices-2026.yml",
+      "revision": "487d55985d80f85f6b749248c513ec43eae38336",
+      "title": "Four papers on lattices",
+      "url": "https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/README.md"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Chan, K. (2026, December 3). Tech companies back US call to upgrade digital security systems as AI fears mount. Associated Press.",
+      "id": "SRC-AP-PQC-2026",
+      "kind": "web",
+      "notes": "Secondary source quoting the UK NCSC chief on the provenance of the December disclosures.",
+      "path": "sources/src-ap-pqc-2026.yml",
+      "title": "Associated Press reporting on December cryptography statements",
+      "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-a3b2a091e71e6ab8c166fe07f1cbe0cf"
+    },
+    {
       "citation": "Legacy annotated bibliography key [[apple2025-illusion-thinking]]",
       "id": "SRC-APPLE2025-ILLUSION-THINKING",
       "kind": "web",
@@ -70906,6 +71425,16 @@
       "path": "sources/src-authenticated-delegation-2025.yml",
       "title": "authenticated-delegation-2025",
       "url": "https://arxiv.org/abs/2501.09674"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Bausch, J., et al. (2024). Learning high-accuracy error decoding for quantum processors. Nature, 635, 834–840. doi:10.1038/s41586-024-08148-8.",
+      "id": "SRC-BAUSCH-ALPHAQUBIT-2024",
+      "kind": "academic",
+      "notes": "Peer-reviewed quantum error decoding on experimental and simulated data.",
+      "path": "sources/src-bausch-alphaqubit-2024.yml",
+      "title": "Learning high-accuracy error decoding for quantum processors",
+      "url": "https://doi.org/10.1038/s41586-024-08148-8"
     },
     {
       "citation": "https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf",
@@ -70953,6 +71482,16 @@
       "url": "https://www.alphaxiv.org/abs/2026.dspark"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Cryptography Incident Review Group. (2026, November 30). Initial Assessment of Anthropic’s Findings on Lattice Cryptography.",
+      "id": "SRC-CIRG-LATTICES-2026",
+      "kind": "web",
+      "notes": "Expert assessment. Footnote 2 gives an illustrative scale for the new method at the smallest standardized parameter sets.",
+      "path": "sources/src-cirg-lattices-2026.yml",
+      "title": "Initial assessment of Anthropic’s findings on lattice cryptography",
+      "url": "https://cirg.org/statements/1/"
+    },
+    {
       "citation": "https://academic.oup.com/analysis/article-abstract/58/1/7/153111",
       "id": "SRC-CLARK1998-EXTENDED-MIND",
       "kind": "web",
@@ -70995,6 +71534,26 @@
       "path": "sources/src-dao2022-flashattention.yml",
       "title": "dao2022-flashattention",
       "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Defense Advanced Research Projects Agency. (2026). Quantum Benchmarking Initiative (QBI).",
+      "id": "SRC-DARPA-QBI-2026",
+      "kind": "web",
+      "notes": "Government evaluation programme. Utility scale means the computational value exceeds cost.",
+      "path": "sources/src-darpa-qbi-2026.yml",
+      "title": "DARPA Quantum Benchmarking Initiative",
+      "url": "https://www.darpa.mil/research/programs/quantum-benchmarking-initiative"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Google DeepMind. (2026, November 23). Finding faster quantum algorithms with agents and formal verification.",
+      "id": "SRC-DEEPMIND-QUANTUM-2026",
+      "kind": "web",
+      "notes": "Primary author explanation of the fusion cost metric and error-corrected qubit requirements.",
+      "path": "sources/src-deepmind-quantum-2026.yml",
+      "title": "Google DeepMind’s AI-designed quantum circuit resource estimates",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     },
     {
       "accessed": "2026-09-20",
@@ -71195,6 +71754,16 @@
       "url": "https://arxiv.org/abs/2301.04104"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Brown, N. C., et al. (2026). Real-time decoding of quantum kirigami for fast computation with a high-rate code. arXiv:2612.02257.",
+      "id": "SRC-HELIOS-QEC-2026",
+      "kind": "academic",
+      "notes": "Preprint reporting a trapped-ion hardware experiment with a classical GPU in the control loop.",
+      "path": "sources/src-helios-qec-2026.yml",
+      "title": "Real-time decoding of quantum kirigami for fast computation with a high-rate code",
+      "url": "https://arxiv.org/abs/2612.02257v1"
+    },
+    {
       "citation": "Holmström, B., & Milgrom, P. (1991). Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. The Journal of Law, Economics, and Organization, 7(special issue), 24–52. https://doi.org/10.1093/jleo/7.special_issue.24",
       "id": "SRC-HOLMSTROM-MILGROM1991-MULTITASK",
       "kind": "academic",
@@ -71231,6 +71800,36 @@
       "url": "https://arxiv.org/abs/2507.05257"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Huang, H.-Y., et al. (2022). Quantum advantage in learning from experiments. Science, 376(6598), 1182–1186. doi:10.1126/science.abn7293.",
+      "id": "SRC-HUANG-QUANTUM-LEARNING-2022",
+      "kind": "academic",
+      "notes": "Peer-reviewed proof and hardware proof of principle about sample efficiency for selected quantum-data learning tasks.",
+      "path": "sources/src-huang-quantum-learning-2022.yml",
+      "title": "Quantum advantage in learning from experiments",
+      "url": "https://doi.org/10.1126/science.abn7293"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Steffen, M., & Marwick, M. (2026, November 11). Tracking progress on the path to IBM Quantum Starling. IBM Quantum.",
+      "id": "SRC-IBM-STARLING-2026",
+      "kind": "web",
+      "notes": "Vendor roadmap for a 2029 system and measured progress on components.",
+      "path": "sources/src-ibm-starling-2026.yml",
+      "title": "IBM Starling roadmap update",
+      "url": "https://www.ibm.com/quantum/blog/path-to-ibm-quantum-starling"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Kwiatkowski, K., Kampanakis, P., Westerbaan, B. E., & Stebila, D. (2026). Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3 (RFC 10024). IETF.",
+      "id": "SRC-IETF-RFC-10024",
+      "kind": "web",
+      "notes": "Standards-track example of combining traditional ephemeral key agreement with ML-KEM in TLS 1.3.",
+      "path": "sources/src-ietf-rfc-10024.yml",
+      "title": "RFC 10024, Hybrid key agreement for TLS 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc10024.html"
+    },
+    {
       "citation": "https://in-toto.io/",
       "id": "SRC-IN-TOTO-FRAMEWORK",
       "kind": "web",
@@ -71238,6 +71837,16 @@
       "path": "sources/src-in-toto-framework.yml",
       "title": "in-toto-framework",
       "url": "https://in-toto.io/"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, & Oracle. (2026, December 2). Joint statement on transition to post-quantum cryptography. OpenAI publication.",
+      "id": "SRC-INDUSTRY-PQC-2026",
+      "kind": "web",
+      "notes": "Primary publication confirming all eight companies named in the original post and their endorsement of accelerated NIST-standard migration.",
+      "path": "sources/src-industry-pqc-2026.yml",
+      "title": "Joint industry statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
     },
     {
       "citation": "Jiang, H., Wu, Q., Lin, C.-Y., Yang, Y., & Qiu, L. (2023). LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models. Proceedings of EMNLP 2023. https://doi.org/10.18653/v1/2023.emnlp-main.825",
@@ -71256,6 +71865,16 @@
       "path": "sources/src-jiang2024-longllmlingua.yml",
       "title": "Jiang et al. 2024 - LongLLMLingua",
       "url": "https://aclanthology.org/2024.acl-long.91/"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Jin, C., Yelin, S. F., & Gu, A. (2026). Scaling classical hardware for accurate real-time quantum error correction. arXiv:2611.26447.",
+      "id": "SRC-JIN-RAPIDS-2026",
+      "kind": "academic",
+      "notes": "Preprint describing neural decoder and FPGA co-design, with measured processing throughput and decision latency.",
+      "path": "sources/src-jin-rapids-2026.yml",
+      "title": "Scaling classical hardware for accurate real-time quantum error correction",
+      "url": "https://arxiv.org/abs/2611.26447"
     },
     {
       "citation": "https://arxiv.org/abs/2004.04906",
@@ -71410,6 +72029,36 @@
       "url": "https://arxiv.org/abs/1810.03993"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Mosca, M. (2026, June). ETSI/IQC Quantum Safe Cryptography Conference presentation, slide 6.",
+      "id": "SRC-MOSCA-ETSI-2026",
+      "kind": "web",
+      "notes": "Defines the threshold used for the timelines and shows the optimistic and pessimistic aggregations.",
+      "path": "sources/src-mosca-etsi-2026.yml",
+      "title": "Quantum threat survey results and historical comparison",
+      "url": "https://docbox.etsi.org/Workshop/2026/06_QSC2026/KEYNOYE_EVOLUTIONQ_Mosca.pdf#page=6"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Mosca, M., & Piani, M. (2026, March 9). Quantum Threat Timeline Report 2025. Global Risk Institute & evolutionQ.",
+      "id": "SRC-MOSCA-PIANI-2026",
+      "kind": "web",
+      "notes": "Report from an elicitation of 26 experts conducted in 2025.",
+      "path": "sources/src-mosca-piani-2026.yml",
+      "title": "Quantum Threat Timeline Report 2025",
+      "url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "UK National Cyber Security Centre. (2026, December 1). NCSC statement on recent post-quantum cryptography research.",
+      "id": "SRC-NCSC-LATTICES-2026",
+      "kind": "web",
+      "notes": "Official assessment of the published Anthropic results. The UK’s migration guidance was unchanged in this statement.",
+      "path": "sources/src-ncsc-lattices-2026.yml",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf"
+    },
+    {
       "citation": "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
       "id": "SRC-NELSON2026-DELEGATION-RECEIPTS",
       "kind": "web",
@@ -71428,6 +72077,46 @@
       "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/86ab6927ee4ae9bde4247793c46797c7-Paper-Conference.pdf"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "National Institute of Standards and Technology. (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). doi:10.6028/NIST.FIPS.203.",
+      "id": "SRC-NIST-FIPS-203",
+      "kind": "web",
+      "notes": "Defines ML-KEM for establishing a shared secret.",
+      "path": "sources/src-nist-fips-203.yml",
+      "title": "FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+      "url": "https://doi.org/10.6028/NIST.FIPS.203"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "National Institute of Standards and Technology. (2024). Module-Lattice-Based Digital Signature Standard (FIPS 204). doi:10.6028/NIST.FIPS.204.",
+      "id": "SRC-NIST-FIPS-204",
+      "kind": "web",
+      "notes": "Defines ML-DSA for digital signatures.",
+      "path": "sources/src-nist-fips-204.yml",
+      "title": "FIPS 204, Module-Lattice-Based Digital Signature Standard",
+      "url": "https://doi.org/10.6028/NIST.FIPS.204"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "National Institute of Standards and Technology. (2026, October 27). Transition to Post-Quantum Cryptography Standards (NIST IR 8547, final). doi:10.6028/NIST.IR.8547.",
+      "id": "SRC-NIST-IR-8547",
+      "kind": "web",
+      "notes": "Final U.S. standards transition guidance. Covers the migration of quantum-vulnerable public-key functions and prioritization by risk.",
+      "path": "sources/src-nist-ir-8547.yml",
+      "title": "NIST IR 8547, Transition to Post-Quantum Cryptography Standards",
+      "url": "https://doi.org/10.6028/NIST.IR.8547"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "National Institute of Standards and Technology. (2024). What Is Post-Quantum Cryptography?",
+      "id": "SRC-NIST-PQC-PRIMER",
+      "kind": "web",
+      "notes": "Institutional explanation of capture now and possible later decryption.",
+      "path": "sources/src-nist-pqc-primer.yml",
+      "title": "What is post-quantum cryptography?",
+      "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography"
+    },
+    {
       "citation": "https://csrc.nist.gov/glossary/term/reference_monitor",
       "id": "SRC-NIST-REFERENCE-MONITOR-GLOSSARY",
       "kind": "web",
@@ -71437,6 +72126,16 @@
       "url": "https://csrc.nist.gov/glossary/term/reference_monitor"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "National Security Agency. (2026, December 2). NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems.",
+      "id": "SRC-NSA-PQC-2026",
+      "kind": "web",
+      "notes": "Primary release on National Security Systems and deferred decryption of collected information.",
+      "path": "sources/src-nsa-pqc-2026.yml",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
       "citation": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report",
       "id": "SRC-NTIA2024-OPEN-MODEL-WEIGHTS",
       "kind": "web",
@@ -71444,6 +72143,16 @@
       "path": "sources/src-ntia2024-open-model-weights.yml",
       "title": "ntia2024-open-model-weights",
       "url": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Office of the National Cyber Director, National Security Agency, & Cybersecurity and Infrastructure Security Agency. (2026, December 2). Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities.",
+      "id": "SRC-ONCD-NSA-CISA-2026",
+      "kind": "web",
+      "notes": "Primary statement on the agencies’ risk assessment. The text leaves the affected systems and technical details unspecified.",
+      "path": "sources/src-oncd-nsa-cisa-2026.yml",
+      "title": "Joint U.S. statement on recent cryptographic and cybersecurity advances",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
     },
     {
       "accessed": "2026-09-27",
@@ -71592,6 +72301,16 @@
       "url": "https://proceedings.mlr.press/v202/sheng23a.html"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Shirobokov, S., et al. (2026). Discovering formally verified quantum programs with AI. arXiv:2611.09822.",
+      "id": "SRC-SHIROBOKOV-QUANTUM-2026",
+      "kind": "academic",
+      "notes": "Preprint on agent-designed circuits with formally checked correctness and resource estimates.",
+      "path": "sources/src-shirobokov-quantum-2026.yml",
+      "title": "Discovering formally verified quantum programs with AI",
+      "url": "https://arxiv.org/abs/2611.09822"
+    },
+    {
       "citation": "https://arxiv.org/abs/2002.04087",
       "id": "SRC-SHNEIDERMAN2020-HCAI-IJHCI",
       "kind": "academic",
@@ -71735,6 +72454,16 @@
       "url": "https://murdoch.is/papers/cl14cheriisa.pdf"
     },
     {
+      "accessed": "2026-12-04",
+      "citation": "Acharya, R., et al. (2025). Quantum error correction below the surface code threshold. Nature, 638, 920–926. doi:10.1038/s41586-024-08449-y.",
+      "id": "SRC-WILLOW-QEC-2025",
+      "kind": "academic",
+      "notes": "Peer-reviewed hardware experiment on logical memories built with the Willow processor.",
+      "path": "sources/src-willow-qec-2025.yml",
+      "title": "Quantum error correction below the surface code threshold",
+      "url": "https://doi.org/10.1038/s41586-024-08449-y"
+    },
+    {
       "citation": "https://arxiv.org/abs/2402.07456",
       "id": "SRC-WU2024-OSCOPILOT",
       "kind": "academic",
@@ -71815,6 +72544,16 @@
       "path": "sources/src-zhang2025-ace.yml",
       "title": "zhang2025-ace",
       "url": "https://arxiv.org/abs/2510.04618"
+    },
+    {
+      "accessed": "2026-12-04",
+      "citation": "Zhao, H., et al. (2026). Exponential quantum advantage in processing massive classical data. arXiv:2604.07639v2.",
+      "id": "SRC-ZHAO-CLASSICAL-DATA-2026",
+      "kind": "academic",
+      "notes": "Preprint. Proves resource advantages in specified computational models and reports numerical simulations for selected classification and dimension-reduction use cases.",
+      "path": "sources/src-zhao-classical-data-2026.yml",
+      "title": "Exponential quantum advantage in processing massive classical data",
+      "url": "https://arxiv.org/abs/2604.07639v2"
     },
     {
       "citation": "Zheng, L., Yin, L., Xie, Z., Sun, C., Huang, J., Yu, C. H., Cao, S., Kozyrakis, C., Stoica, I., Gonzalez, J. E., Barrett, C., & Sheng, Y. (2024). SGLang: Efficient Execution of Structured Language Model Programs. Advances in Neural Information Processing Systems 37. https://doi.org/10.52202/079017-2000",

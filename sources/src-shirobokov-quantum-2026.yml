@@ -1,0 +1,7 @@
+id: SRC-SHIROBOKOV-QUANTUM-2026
+title: Discovering formally verified quantum programs with AI
+kind: academic
+citation: Shirobokov, S., et al. (2026). Discovering formally verified quantum programs with AI. arXiv:2611.09822.
+url: https://arxiv.org/abs/2611.09822
+accessed: '2026-12-04'
+notes: Preprint on agent-designed circuits with formally checked correctness and resource estimates.

@@ -1,0 +1,7 @@
+id: SRC-NIST-IR-8547
+title: NIST IR 8547, Transition to Post-Quantum Cryptography Standards
+kind: web
+citation: National Institute of Standards and Technology. (2026, October 27). Transition to Post-Quantum Cryptography Standards (NIST IR 8547, final). doi:10.6028/NIST.IR.8547.
+url: https://doi.org/10.6028/NIST.IR.8547
+accessed: '2026-12-04'
+notes: Final U.S. standards transition guidance. Covers the migration of quantum-vulnerable public-key functions and prioritization by risk.

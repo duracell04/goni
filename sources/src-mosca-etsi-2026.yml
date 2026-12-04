@@ -1,0 +1,7 @@
+id: SRC-MOSCA-ETSI-2026
+title: Quantum threat survey results and historical comparison
+kind: web
+citation: Mosca, M. (2026, June). ETSI/IQC Quantum Safe Cryptography Conference presentation, slide 6.
+url: https://docbox.etsi.org/Workshop/2026/06_QSC2026/KEYNOYE_EVOLUTIONQ_Mosca.pdf#page=6
+accessed: '2026-12-04'
+notes: Defines the threshold used for the timelines and shows the optimistic and pessimistic aggregations.

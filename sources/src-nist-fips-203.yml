@@ -1,0 +1,7 @@
+id: SRC-NIST-FIPS-203
+title: FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard
+kind: web
+citation: National Institute of Standards and Technology. (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). doi:10.6028/NIST.FIPS.203.
+url: https://doi.org/10.6028/NIST.FIPS.203
+accessed: '2026-12-04'
+notes: Defines ML-KEM for establishing a shared secret.
