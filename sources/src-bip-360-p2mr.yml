@@ -1,0 +1,7 @@
+id: "SRC-BIP-360-P2MR"
+title: "Pay-to-Merkle-Root (P2MR)"
+kind: "web"
+citation: "Beast, H., Heilman, E., & Duke, I. F. (2024–2026). Pay-to-Merkle-Root (P2MR) (BIP 360, v0.12.1). Draft specification; status observed 2026-12-05."
+url: "https://bitcoin.org/bip/360/"
+accessed: "2026-12-05"
+notes: "Long-exposure mitigation, not full post-quantum signature protection."

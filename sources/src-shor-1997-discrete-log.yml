@@ -1,0 +1,7 @@
+id: "SRC-SHOR-1997-DISCRETE-LOG"
+title: "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer"
+kind: "academic"
+citation: "Shor, P. W. (1997). Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer. SIAM Journal on Computing, 26(5), 1484–1509. doi:10.1137/S0097539795293172."
+url: "https://doi.org/10.1137/S0097539795293172"
+accessed: "2026-12-05"
+notes: "Quantum algorithmic result; does not date practical hardware."

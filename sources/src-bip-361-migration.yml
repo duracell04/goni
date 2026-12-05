@@ -1,0 +1,7 @@
+id: "SRC-BIP-361-MIGRATION"
+title: "Post Quantum Migration and Legacy Signature Sunset"
+kind: "web"
+citation: "Lopp, J., Papathanasiou, C., Smith, I., Ross, J., Vaile, S., & Dallaire-Demers, P.-L. (2026). Post Quantum Migration and Legacy Signature Sunset (BIP 361). Draft informational proposal; status observed 2026-12-05."
+url: "https://bitcoin.org/bip/361/"
+accessed: "2026-12-05"
+notes: "Proposed staged transition conditional on a post-quantum output type."
