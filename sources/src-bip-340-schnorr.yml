@@ -1,0 +1,7 @@
+id: "SRC-BIP-340-SCHNORR"
+title: "Schnorr Signatures for secp256k1"
+kind: "web"
+citation: "Wuille, P., Nick, J., & Ruffing, T. (2020). Schnorr Signatures for secp256k1 (BIP 340). Deployed specification; status observed 2026-12-05."
+url: "https://bitcoin.org/bip/340/"
+accessed: "2026-12-05"
+notes: "BIP rendering; secp256k1 signature assumptions."
