@@ -1,0 +1,6 @@
+id: SRC-SNOKE2018-SYNTHETIC-UTILITY
+title: "General and specific utility measures for synthetic data"
+kind: academic
+citation: "Snoke, J., Raab, G. M., Nowok, B., Dibben, C., & Slavković, A. (2018). General and specific utility measures for synthetic data. Journal of the Royal Statistical Society: Series A, 181(3), 663–688. doi:10.1111/rssa.12358."
+url: https://doi.org/10.1111/rssa.12358
+notes: "Adapts propensity-score mean squared error to compare real and synthetic data distributions."

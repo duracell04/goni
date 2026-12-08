@@ -265,6 +265,10 @@
       "node": "GONI-PRINCIPLE-9062425CD490"
     },
     {
+      "alias": "leakrash-2611",
+      "node": "EVID-HANDA2026-LEAKRASH"
+    },
+    {
       "alias": "minimal-sufficient-intervention",
       "node": "PRINCIPLE-AGENTIC-SCOPE-01"
     },
@@ -1002,6 +1006,7 @@
         "CTX-MISS-EVAL-01",
         "DREAM-01",
         "DREAM-EVAL-01",
+        "EVID-HANDA2026-LEAKRASH",
         "EVID-OPENAI2026-DREAMING",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-SEC-02",
@@ -1691,6 +1696,7 @@
         "EVID-GIM2024-PROMPT-CACHE",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
+        "EVID-HANDA2026-LEAKRASH",
         "EVID-HU2022-LORA",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
@@ -1808,6 +1814,7 @@
         "SKILL-EVAL-01"
       ],
       "security": [
+        "EVID-HANDA2026-LEAKRASH",
         "GONI-DECISION-9AF49466170D",
         "GONI-PROPOSAL-05B21F15B3C6",
         "GONI-PROPOSAL-7BFF3F4092F3",
@@ -2818,6 +2825,7 @@
         "EVID-GIM2024-PROMPT-CACHE",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
+        "EVID-HANDA2026-LEAKRASH",
         "EVID-HARNESS-01",
         "EVID-HARNESS-02",
         "EVID-HU2022-LORA",
@@ -4837,6 +4845,7 @@
         "EVID-GIM2024-PROMPT-CACHE",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
+        "EVID-HANDA2026-LEAKRASH",
         "EVID-HU2022-LORA",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
@@ -12070,6 +12079,50 @@
       "title": "Source claim: DreamerV3",
       "type": "evidence",
       "uncertainty": "DreamerV3 evaluates reinforcement-learning behavior, not long-term personal knowledge, factual memory promotion, or delegated authority."
+    },
+    {
+      "aliases": [
+        "leakrash-2611"
+      ],
+      "artifacts": [],
+      "body": "# Case study of *leakrash #2611* and synthetic-data provenance\n\n## The installation\n\nOn 28 November 2026, Japanese media artist Sogen Handa announced a work in progress later reported as *leakrash #2611*. He described a deliberately exposed decoy server intended to hold **600 million AI-generated fictional personal records**, with incoming access and attack attempts mapped on a screen in real time. Reporting describes a second display showing records with fields such as names, birth dates, and addresses. Handa announced a planned exhibition at Tokyo University of the Arts in Yokohama for 15–17 January 2027. These sources establish what he announced. The figure counts reported records, and the reporting leaves the generator, dataset quality, and downstream distribution uncertain. [Handa, 2026](https://x.com/sogen_handa/status/2126672209993408689) · [RYO, 2026](https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/) · [Nedelcu, 2026](https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html)\n\nAs **networked media art**, the work uses network events and synthetic records as its material. The changing map lets gallery visitors witness activity that normally remains invisible, while the record display gives the abstract volume a human scale. Read through Dunne and Raby's speculative-design framework, the installation makes a hypothetical market intervention tangible. Could abundant plausible fiction reduce what buyers pay for purportedly stolen personal information? Activity on the display is a possible measure of interaction with the decoy. Testing the market claim would separately require evidence of downstream circulation, buyer exposure, and changed transactions or prices. [Dunne and Raby, 2013](https://mitpress.mit.edu/9780262019842/speculative-everything/)\n\n## What a classifier can learn\n\n| Evidence available | Inference it supports |\n| --- | --- |\n| One tabular record | Internal consistency. A contradictory date can flag a quality issue, and an ordinary-looking row remains compatible with either origin. Genuine records can contain errors. |\n| A batch and labelled reference data | Statistical separability. A classifier can learn differences in the frequency of field combinations, repeated templates, or missing values. The learned signal may be specific to the sampled generator, source, or export format. |\n| An independent, authoritative record or an issuer-signed assertion | Claim-specific corroboration. Signature validation can establish who signed which bytes under the applicable trust model. Separate evidence may still be needed to establish the assertion's accuracy, currency, or linkage to a person. |\n\nA simple illustration uses two binary fields in a fictional inventory table. Both datasets contain 50% of each item class and 50% of each delivery mode. In one dataset each item class always uses the same delivery mode, while independent sampling in the other produces all four combinations. The single-field frequencies are identical and the joint distributions differ. A held-out classifier or propensity-score comparison can detect that difference. A useful evaluation controls for export-format artifacts, holds out entire sources or generators when testing transfer, and reports its class balance. [López-Paz and Oquab, 2017](https://arxiv.org/abs/1610.06545) · [Snoke et al., 2018](https://doi.org/10.1111/rssa.12358) · [NIST, 2025](https://pages.nist.gov/800-63-4/sp800-63a.html)\n\nThe limiting case assumes equal prior probabilities and the same probability distribution over **all available observations**, including batch patterns if the classifier sees a batch. With those assumptions the label is independent of what the model sees, so the best expected classification accuracy is 50%. A particular classifier scoring near chance establishes only the limits of that test. An observed difference can support attribution within a defined comparison, while confirmation of a claim about the world requires evidence for that claim. [López-Paz and Oquab, 2017](https://arxiv.org/abs/1610.06545)\n\n## What the market mechanism assumes\n\nIn a simplified model, let `p` be the buyer's estimated genuine share of the offered bundle, `v_g` and `v_s` the respective per-record values of genuine and synthetic records, and `c` the per-record cost of verification. A risk-neutral buyer with additive values would value the average row at `p × v_g + (1 − p) × v_s − c`. If `v_g = 1`, `v_s = 0`, and `c = 0`, a fall in `p` from 0.9 to 0.5 reduces the illustrative value from 0.9 to 0.5 units. These are hypothetical inputs. The model holds other factors fixed and abstracts from seller reputation, quality tiers, duplicates, changing verification costs, and differing downstream uses. It applies Akerlof's information-asymmetry framework as an analogy. [Akerlof, 1970](https://doi.org/10.2307/1879431)\n\nThe relevant `p` concerns the bundle a buyer encounters. A separate decoy can affect it if the records enter the same pool and are difficult to attribute. Evidence that authenticates the origin of a genuine bundle can sustain a separate valuation. The causal chain runs from generation through distribution and credible mixing to changed buyer beliefs and buying behavior. The public sources reviewed document the announced installation and leave those downstream steps open. Accidental matches between generated details and real people are a separate ethical uncertainty. [RYO, 2026](https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/) · [Nedelcu, 2026](https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html)\n\n## Relevance to GONI\n\nThe case illustrates why plausibility and agreement are insufficient grounds for confirmation. In an illustrative local-first workflow, GONI imports a spreadsheet and two later summaries that trace back to it. The files can be retained as source material and derivatives with shared lineage. A claim in the spreadsheet still needs qualifying evidence for promotion into operational memory as a fact. Where a consequential workflow depends on that claim, the relevant decision is whether its evidence meets the existing confirmation policy. Format checks and anomaly scores help describe the material, and a hash can identify the exact bytes examined. The authority of an assertion depends on its source and the evidence for the specific claim. [Source and derived-artifact separation](../specifications/goni-spec-341f43600d0f-2-1-source-and-derived-artifact-separation.md) · [Confirmed vs speculation thresholds](../specifications/goni-spec-a742123055e0-5-1-confirmed-vs-speculation-thresholds.md) · [W3C PROV, 2013](https://www.w3.org/TR/prov-overview/)",
+      "domains": [
+        "memory",
+        "research",
+        "security"
+      ],
+      "id": "EVID-HANDA2026-LEAKRASH",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-handa2026-leakrash.md",
+      "proposition": "Sogen Handa's announced installation uses fictional personal records and live network visualization to stage a hypothesis about the value of unauthenticated data. The available record documents the artwork and its intent, while the proposed market effect remains unmeasured.",
+      "relations": [
+        {
+          "note": "Illustrates the need for evidence that confirms the proposition independently of its synthetic lineage.",
+          "target": "GONI-SPEC-A742123055E0",
+          "type": "supports"
+        },
+        {
+          "note": "Illustrates why an imported file and a claim derived from it need distinct provenance.",
+          "target": "GONI-SPEC-341F43600D0F",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-HANDA2026-LEAKRASH",
+        "SRC-RYO2026-LEAKRASH",
+        "SRC-NEDELCU2026-LEAKRASH",
+        "SRC-DUNNE-RABY2013-SPECULATIVE",
+        "SRC-LOPEZPAZ-OQUAB2017-C2ST",
+        "SRC-SNOKE2018-SYNTHETIC-UTILITY",
+        "SRC-AKERLOF1970-LEMONS",
+        "SRC-NIST2025-IDENTITY-PROOFING",
+        "SRC-W3C2013-PROV"
+      ],
+      "status": "draft",
+      "title": "Case study of leakrash #2611 and synthetic-data provenance",
+      "type": "evidence",
+      "uncertainty": "Public accounts derive substantially from Handa's announcements. The record count and the generation and deployment details are artist-reported. Dataset fidelity, the completed exhibition, downstream circulation, transactions, and market effects were not independently established in the sources reviewed as of 8 December 2026."
     },
     {
       "aliases": [
@@ -63698,6 +63751,20 @@
       "type": "supports"
     },
     {
+      "note": "Illustrates why an imported file and a claim derived from it need distinct provenance.",
+      "projection": "authored",
+      "source": "EVID-HANDA2026-LEAKRASH",
+      "target": "GONI-SPEC-341F43600D0F",
+      "type": "supports"
+    },
+    {
+      "note": "Illustrates the need for evidence that confirms the proposition independently of its synthetic lineage.",
+      "projection": "authored",
+      "source": "EVID-HANDA2026-LEAKRASH",
+      "target": "GONI-SPEC-A742123055E0",
+      "type": "supports"
+    },
+    {
       "projection": "authored",
       "source": "EVID-HU2022-LORA",
       "target": "GONI-SPEC-9D8A0A7F0F70",
@@ -64978,6 +65045,12 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-SPEC-341F43600D0F",
+      "target": "EVID-HANDA2026-LEAKRASH",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-SPEC-75D0D2E5F296",
       "target": "GONI-SYNTHESIS-E3B321C24C67",
       "type": "synthesized_by"
@@ -65035,6 +65108,12 @@
       "source": "GONI-SPEC-A742123055E0",
       "target": "DREAM-01",
       "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-A742123055E0",
+      "target": "EVID-HANDA2026-LEAKRASH",
+      "type": "supported_by"
     },
     {
       "projection": "generated",
@@ -70882,6 +70961,15 @@
       "url": "https://github.com/lyogavin/airllm"
     },
     {
+      "citation": "Akerlof, G. A. (1970). The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism. The Quarterly Journal of Economics, 84(3), 488–500. doi:10.2307/1879431.",
+      "id": "SRC-AKERLOF1970-LEMONS",
+      "kind": "academic",
+      "notes": "Provides the information-asymmetry analogy. The illustrative bundle model is a simplification specific to this case study.",
+      "path": "sources/src-akerlof1970-lemons.yml",
+      "title": "The Market for Lemons: Quality Uncertainty and the Market Mechanism",
+      "url": "https://doi.org/10.2307/1879431"
+    },
+    {
       "citation": "https://csrc.nist.rip/publications/history/ande72.pdf",
       "id": "SRC-ANDERSON1972-REFERENCE-MONITOR",
       "kind": "web",
@@ -71061,6 +71149,15 @@
       "url": "https://arxiv.org/abs/2403.07718"
     },
     {
+      "citation": "Dunne, A., & Raby, F. (2013). Speculative Everything: Design, Fiction, and Social Dreaming. MIT Press.",
+      "id": "SRC-DUNNE-RABY2013-SPECULATIVE",
+      "kind": "academic",
+      "notes": "Provides the interpretive framework for a designed work that makes a possible future available for public discussion.",
+      "path": "sources/src-dunne-raby2013-speculative.yml",
+      "title": "Speculative Everything: Design, Fiction, and Social Dreaming",
+      "url": "https://mitpress.mit.edu/9780262019842/speculative-everything/"
+    },
+    {
       "citation": "https://eips.ethereum.org/EIPS/eip-2335",
       "id": "SRC-EIP2335-KEYSTORE",
       "kind": "web",
@@ -71193,6 +71290,15 @@
       "path": "sources/src-hafner2023-dreamerv3.yml",
       "title": "Hafner et al. 2023 - DreamerV3",
       "url": "https://arxiv.org/abs/2301.04104"
+    },
+    {
+      "citation": "Handa, S. (2026, November 28). Announcement of an installation using fictional personal records and live network visualization. X.",
+      "id": "SRC-HANDA2026-LEAKRASH",
+      "kind": "web",
+      "notes": "Primary statement of intent, consulted via the reproduction in MediaDogs. The reported scale and design are the artist's statements.",
+      "path": "sources/src-handa2026-leakrash.yml",
+      "title": "Sogen Handa's announcement of the installation",
+      "url": "https://x.com/sogen_handa/status/2126672209993408689"
     },
     {
       "citation": "Holmström, B., & Milgrom, P. (1991). Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design. The Journal of Law, Economics, and Organization, 7(special issue), 24–52. https://doi.org/10.1093/jleo/7.special_issue.24",
@@ -71365,6 +71471,15 @@
       "title": "liu2023-lost-middle"
     },
     {
+      "citation": "López-Paz, D., & Oquab, M. (2017). Revisiting Classifier Two-Sample Tests. International Conference on Learning Representations. arXiv:1610.06545.",
+      "id": "SRC-LOPEZPAZ-OQUAB2017-C2ST",
+      "kind": "academic",
+      "notes": "Uses held-out classifier accuracy to assess differences between two distributions, with chance performance expected under the equal-distribution null.",
+      "path": "sources/src-lopezpaz-oquab2017-c2st.yml",
+      "title": "Revisiting Classifier Two-Sample Tests",
+      "url": "https://arxiv.org/abs/1610.06545"
+    },
+    {
       "citation": "Manheim, D., & Garrabrant, S. (2019). Categorizing Variants of Goodhart's Law. arXiv:1803.04585. https://arxiv.org/abs/1803.04585",
       "id": "SRC-MANHEIM-GARRABRANT2019-GOODHART",
       "kind": "academic",
@@ -71410,6 +71525,16 @@
       "url": "https://arxiv.org/abs/1810.03993"
     },
     {
+      "accessed": "2026-12-08",
+      "citation": "Nedelcu, A. (2026, December 6). Japanese artist baits hackers with 600 million fake identities. Notebookcheck.",
+      "id": "SRC-NEDELCU2026-LEAKRASH",
+      "kind": "web",
+      "notes": "Documents the reported title, example fields, map imagery, and planned exhibition. The reporting relies on Handa's public material.",
+      "path": "sources/src-nedelcu2026-leakrash.yml",
+      "title": "Japanese artist baits hackers with 600 million fake identities",
+      "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html"
+    },
+    {
       "citation": "https://datatracker.ietf.org/doc/draft-nelson-agent-delegation-receipts/",
       "id": "SRC-NELSON2026-DELEGATION-RECEIPTS",
       "kind": "web",
@@ -71435,6 +71560,15 @@
       "path": "sources/src-nist-reference-monitor-glossary.yml",
       "title": "nist-reference-monitor-glossary",
       "url": "https://csrc.nist.gov/glossary/term/reference_monitor"
+    },
+    {
+      "citation": "National Institute of Standards and Technology. (2025). Digital Identity Guidelines: Identity Proofing and Enrollment. NIST SP 800-63A-4.",
+      "id": "SRC-NIST2025-IDENTITY-PROOFING",
+      "kind": "web",
+      "notes": "Distinguishes evidence validation, attribute validation against credible sources, and linkage of identity evidence to the person presenting it.",
+      "path": "sources/src-nist2025-identity-proofing.yml",
+      "title": "Digital Identity Guidelines: Identity Proofing and Enrollment",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63a.html"
     },
     {
       "citation": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report",
@@ -71555,6 +71689,16 @@
       "url": "https://huggingface.co/papers/2403.12031"
     },
     {
+      "accessed": "2026-12-08",
+      "citation": "RYO. (2026, December 1). AIで作った架空の個人情報6億件を“わざと流出”させる作品. MediaDogs.",
+      "id": "SRC-RYO2026-LEAKRASH",
+      "kind": "web",
+      "notes": "Japanese-language coverage reproduces the initial and exhibition announcements and discusses the undisclosed generation method and accidental matches.",
+      "path": "sources/src-ryo2026-leakrash.yml",
+      "title": "MediaDogs report on Handa's fictional-data installation",
+      "url": "https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/"
+    },
+    {
       "citation": "https://www.cl.cam.ac.uk/teaching/1011/R01/75-protection.pdf",
       "id": "SRC-SALTZER1975-PROTECTION",
       "kind": "web",
@@ -71635,6 +71779,15 @@
       "path": "sources/src-smagul2023-rpa-review.yml",
       "title": "smagul2023-rpa-review",
       "url": "https://ceur-ws.org/Vol-3966/W2Paper2.pdf"
+    },
+    {
+      "citation": "Snoke, J., Raab, G. M., Nowok, B., Dibben, C., & Slavković, A. (2018). General and specific utility measures for synthetic data. Journal of the Royal Statistical Society: Series A, 181(3), 663–688. doi:10.1111/rssa.12358.",
+      "id": "SRC-SNOKE2018-SYNTHETIC-UTILITY",
+      "kind": "academic",
+      "notes": "Adapts propensity-score mean squared error to compare real and synthetic data distributions.",
+      "path": "sources/src-snoke2018-synthetic-utility.yml",
+      "title": "General and specific utility measures for synthetic data",
+      "url": "https://doi.org/10.1111/rssa.12358"
     },
     {
       "citation": "https://spdx.dev/about/overview/",
