@@ -1,0 +1,6 @@
+id: SRC-LOPEZPAZ-OQUAB2017-C2ST
+title: "Revisiting Classifier Two-Sample Tests"
+kind: academic
+citation: "López-Paz, D., & Oquab, M. (2017). Revisiting Classifier Two-Sample Tests. International Conference on Learning Representations. arXiv:1610.06545."
+url: https://arxiv.org/abs/1610.06545
+notes: "Uses held-out classifier accuracy to assess differences between two distributions, with chance performance expected under the equal-distribution null."

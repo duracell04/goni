@@ -1,0 +1,6 @@
+id: SRC-NIST2025-IDENTITY-PROOFING
+title: "Digital Identity Guidelines: Identity Proofing and Enrollment"
+kind: web
+citation: "National Institute of Standards and Technology. (2025). Digital Identity Guidelines: Identity Proofing and Enrollment. NIST SP 800-63A-4."
+url: https://pages.nist.gov/800-63-4/sp800-63a.html
+notes: "Distinguishes evidence validation, attribute validation against credible sources, and linkage of identity evidence to the person presenting it."
