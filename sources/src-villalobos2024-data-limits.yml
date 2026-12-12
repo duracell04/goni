@@ -1,0 +1,9 @@
+{
+  "id": "SRC-VILLALOBOS2024-DATA-LIMITS",
+  "title": "Villalobos et al. (2024). Position: Will we run out of data? Limits of LLM scaling based on human-generated data. ICML, PMLR 235, 49523–49544.",
+  "kind": "academic",
+  "citation": "Villalobos et al. (2024). Position: Will we run out of data? Limits of LLM scaling based on human-generated data. ICML, PMLR 235, 49523–49544.",
+  "url": "https://proceedings.mlr.press/v235/villalobos24a.html",
+  "accessed": "2026-12-12",
+  "notes": "Conditional public-text scaling forecast."
+}

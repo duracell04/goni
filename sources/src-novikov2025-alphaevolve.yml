@@ -1,0 +1,9 @@
+{
+  "id": "SRC-NOVIKOV2025-ALPHAEVOLVE",
+  "title": "Novikov et al. (2025). AlphaEvolve: A coding agent for scientific and algorithmic discovery. arXiv:2506.13131.",
+  "kind": "academic",
+  "citation": "Novikov et al. (2025). AlphaEvolve: A coding agent for scientific and algorithmic discovery. arXiv:2506.13131.",
+  "url": "https://arxiv.org/abs/2506.13131",
+  "accessed": "2026-12-12",
+  "notes": "Technical report/preprint; evaluator-guided algorithm discovery."
+}
