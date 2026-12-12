@@ -1,0 +1,9 @@
+{
+  "id": "SRC-SHUMAILOV2024-MODEL-COLLAPSE",
+  "title": "Shumailov et al. (2024). AI models collapse when trained on recursively generated data. Nature 631, 755–759.",
+  "kind": "academic",
+  "citation": "Shumailov et al. (2024). AI models collapse when trained on recursively generated data. Nature 631, 755–759.",
+  "url": "https://doi.org/10.1038/s41586-024-07566-y",
+  "accessed": "2026-12-12",
+  "notes": "Recursive retraining with generated data."
+}
