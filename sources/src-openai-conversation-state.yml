@@ -1,0 +1,7 @@
+id: "SRC-OPENAI-CONVERSATION-STATE"
+title: "Conversation state"
+kind: "web"
+citation: "OpenAI. (n.d.). Conversation state. OpenAI API documentation. Accessed 2026-12-12."
+url: "https://developers.openai.com/api/docs/guides/conversation-state"
+notes: "Documents durable conversation identifiers and persisted items; not evidence of internal consumer ChatGPT architecture."
+accessed: "2026-12-12"
