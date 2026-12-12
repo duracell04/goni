@@ -1,0 +1,7 @@
+id: "SRC-DENNING1970-VIRTUAL-MEMORY"
+title: "Virtual Memory"
+kind: "academic"
+citation: "Denning, P. J. (1970). Virtual Memory. ACM Computing Surveys, 2(3), 153–189. doi:10.1145/356571.356573."
+url: "https://doi.org/10.1145/356571.356573"
+notes: "Separates logical addressing from physical storage; semantic retrieval is not deterministic address translation."
+accessed: "2026-12-12"

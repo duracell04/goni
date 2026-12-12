@@ -1,0 +1,7 @@
+id: "SRC-ANTHROPIC2025-LONG-RUNNING-HARNESS"
+title: "Effective harnesses for long-running agents"
+kind: "web"
+citation: "Anthropic Engineering. (2025, November 26). Effective harnesses for long-running agents."
+url: "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+notes: "First-party engineering report on initializer/coding sessions, progress files, Git commits and end-to-end verification; coding-specific, not general continuity proof."
+accessed: "2026-12-12"

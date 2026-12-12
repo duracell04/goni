@@ -1,0 +1,7 @@
+id: "SRC-OPENAI-COMPACTION"
+title: "Compaction"
+kind: "web"
+citation: "OpenAI. (n.d.). Compaction. OpenAI API documentation. Accessed 2026-12-12."
+url: "https://developers.openai.com/api/docs/guides/compaction"
+notes: "Documents threshold-triggered compaction with opaque carry-forward state; no demonstration of lossless or indefinite interaction continuity."
+accessed: "2026-12-12"
