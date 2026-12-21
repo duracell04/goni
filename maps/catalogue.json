@@ -454,6 +454,9 @@
       "community": [
         "GONI-PROPOSAL-9D10D978BDC3"
       ],
+      "control": [
+        "GONI-SPEC-MULTIMODAL-INTENT-01"
+      ],
       "crdt": [
         "CRDT-AUDIT-01",
         "CRDT-DECISIONS-01",
@@ -565,7 +568,8 @@
       "evaluation": [
         "EVID-TOOL-FAILURE-20261124",
         "EXP-AGENTIC-SCOPE-01",
-        "EXP-TOOLFAIL-01"
+        "EXP-TOOLFAIL-01",
+        "GONI-EXPERIMENT-MULTIMODAL-INTENT-01"
       ],
       "governance": [
         "EXP-AGENTIC-SCOPE-01",
@@ -616,6 +620,7 @@
         "GONI-DECISION-FB89E59E6449",
         "GONI-DECISION-FE4388561A24",
         "GONI-EXPERIMENT-1AE48EF895D6",
+        "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
         "GONI-IMAP-0201089FFA7F",
         "GONI-IMAP-0228797217BA",
         "GONI-IMAP-060B0B445EF3",
@@ -731,13 +736,21 @@
         "GONI-SPEC-C6C4D347626D",
         "GONI-SPEC-C90B69DCA9AD",
         "GONI-SPEC-D746C6E75D04",
+        "GONI-SPEC-MULTIMODAL-INTENT-01",
         "GONI-SYNTHESIS-2D1554CB2646",
         "GONI-SYNTHESIS-3DD064A0217F",
         "GONI-SYNTHESIS-A5E56B434FF9",
+        "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
         "HREQ-01",
         "INF-PLACE-01",
         "OS-AND-BASE-IMAGE",
         "POWER-AND-PSU"
+      ],
+      "harness": [
+        "GONI-EVIDENCE-SKYDIVE-20261221",
+        "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+        "GONI-SPEC-MULTIMODAL-INTENT-01",
+        "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01"
       ],
       "kernel": [
         "CACHE-01",
@@ -1096,6 +1109,7 @@
       "product": [
         "DOCTRINE-DELEG-01",
         "EVID-OPENAI2026-DREAMING",
+        "GONI-EVIDENCE-SKYDIVE-20261221",
         "GONI-OBJECTION-0CC876FB8D27",
         "GONI-PRINCIPLE-197860126029",
         "GONI-PRINCIPLE-9D4DA46879FB",
@@ -1150,6 +1164,7 @@
         "GONI-SYNTHESIS-F0626F7EFE2C",
         "GONI-SYNTHESIS-F2C460DE527B",
         "GONI-SYNTHESIS-F7FB0BF591B6",
+        "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
         "GONI-THESIS-3234CF1EA4B0",
         "GONI-THESIS-32FBF8431A3E",
         "GONI-THESIS-349EB2E79136",
@@ -1793,6 +1808,7 @@
         "GONI-EVIDENCE-F74B86E725FB",
         "GONI-EVIDENCE-FAA487C54065",
         "GONI-EVIDENCE-FBA1A33CF61A",
+        "GONI-EVIDENCE-SKYDIVE-20261221",
         "GONI-EXPERIMENT-0A1F9BC4014A",
         "GONI-EXPERIMENT-7DE7B307CB98",
         "GONI-SYNTHESIS-0382450FEF34",
@@ -3016,6 +3032,7 @@
         "GONI-EVIDENCE-F74B86E725FB",
         "GONI-EVIDENCE-FAA487C54065",
         "GONI-EVIDENCE-FBA1A33CF61A",
+        "GONI-EVIDENCE-SKYDIVE-20261221",
         "GONI-EXPERIMENT-0002BABA3DAF",
         "GONI-EXPERIMENT-00E7C79F4A95",
         "GONI-EXPERIMENT-04D89CD2474E",
@@ -3115,6 +3132,7 @@
         "GONI-EXPERIMENT-F2AB32D85916",
         "GONI-EXPERIMENT-F3974392D01F",
         "GONI-EXPERIMENT-F5667C1994A9",
+        "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
         "GONI-GLOSSARY-043146DE9D6F",
         "GONI-GLOSSARY-10EA3FC4048F",
         "GONI-GLOSSARY-40FD28A1D22C",
@@ -4132,6 +4150,7 @@
         "GONI-SPEC-FEDFE25D0BD2",
         "GONI-SPEC-FF000C878367",
         "GONI-SPEC-FF2D2F8D0491",
+        "GONI-SPEC-MULTIMODAL-INTENT-01",
         "GONI-STORY",
         "GONI-SWOT",
         "GONI-SYNTHESIS-00B5C471FF0F",
@@ -4635,6 +4654,7 @@
         "GONI-SYNTHESIS-FEC452FE3082",
         "GONI-SYNTHESIS-FF1804B9EA23",
         "GONI-SYNTHESIS-FFFD0BDE80BE",
+        "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
         "GONI-THESIS-3234CF1EA4B0",
         "GONI-THESIS-32FBF8431A3E",
         "GONI-THESIS-349EB2E79136",
@@ -4937,7 +4957,8 @@
         "GONI-EVIDENCE-F548C655D101",
         "GONI-EVIDENCE-F74B86E725FB",
         "GONI-EVIDENCE-FAA487C54065",
-        "GONI-EVIDENCE-FBA1A33CF61A"
+        "GONI-EVIDENCE-FBA1A33CF61A",
+        "GONI-EVIDENCE-SKYDIVE-20261221"
       ],
       "experiment": [
         "BOM-NOTES",
@@ -5073,6 +5094,7 @@
         "GONI-EXPERIMENT-F2AB32D85916",
         "GONI-EXPERIMENT-F3974392D01F",
         "GONI-EXPERIMENT-F5667C1994A9",
+        "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
         "GONI-LAB",
         "SKILL-EVAL-01"
       ],
@@ -6162,6 +6184,7 @@
         "GONI-SPEC-FEDFE25D0BD2",
         "GONI-SPEC-FF000C878367",
         "GONI-SPEC-FF2D2F8D0491",
+        "GONI-SPEC-MULTIMODAL-INTENT-01",
         "HREQ-01",
         "INF-FRAME-01",
         "INF-PLACE-01",
@@ -6697,6 +6720,7 @@
         "GONI-SYNTHESIS-FEC452FE3082",
         "GONI-SYNTHESIS-FF1804B9EA23",
         "GONI-SYNTHESIS-FFFD0BDE80BE",
+        "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
         "GONI-WHITEPAPER",
         "GOV-00",
         "LLM-COUNCIL",
@@ -17799,6 +17823,29 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Skydive launch claims and evaluation boundary\n\nOpenAI's December 2026 launch describes a desktop interface that accepts speech or text, observes a live desktop feed and operates applications while the user can interrupt. OpenAI reports 17× and 26× faster response times for two settings relative to its existing computer-use mode with the same model. On its OSWorld 2.1 evaluation it reports roughly 2 minutes versus 11 minutes per task, with similar accuracy.\n\nThe response-time ratio and task-completion ratio describe different measures. The comparison is an OpenAI evaluation of its own product. It does not establish a universal speedup, offline operation, reliability in consequential workflows, or compatibility with GONI.\n\nThe observation motivates measuring capture, interpretation, action, and recovery separately. A live interface can reduce interaction delay while adding costs for sensing, inference, supervision and privacy.",
+      "domains": [
+        "research",
+        "harness",
+        "product"
+      ],
+      "id": "GONI-EVIDENCE-SKYDIVE-20261221",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/goni-evidence-skydive-20261221.md",
+      "proposition": "OpenAI reports lower interaction latency and shorter desktop task times for Skydive under its own evaluation conditions. These observations motivate evaluation of the interaction loop without establishing GONI performance.",
+      "relations": [],
+      "sources": [
+        "SRC-OPENAI2026-SKYDIVE"
+      ],
+      "status": "draft",
+      "title": "Skydive launch claims and evaluation boundary",
+      "type": "evidence",
+      "uncertainty": "The results are vendor-reported, model- and task-dependent. Independent replication, deployment costs, and transfer to GONI hardware or workflows remain open."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Long-context reading lanes\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n## Long-context reading lanes\n- [Reading strategy comparison](/blueprint/50-evidence/eval/EVID-LONGCTX-01-reading-strategy-comparison.md)\n- [Corpus-reading fidelity](/blueprint/50-evidence/eval/EVID-LONGCTX-02-corpus-reading-fidelity.md)\n- [Recursion-budget safety](/blueprint/50-evidence/eval/EVID-LONGCTX-03-recursion-budget-safety.md)",
       "domains": [
         "repository"
@@ -20287,6 +20334,35 @@
       "title": "11. Piotr Kuczynski – **Desktop Benchmarking for Coding Agents**",
       "type": "experiment",
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Multimodal intent and harness evaluation\n\nCompare text, phone audio and an optional paired peripheral on matched tasks. Randomize input order within participants and use held-out tasks. Keep the model, tools and policy fixed for the input comparison. In a second comparison, hold inputs fixed and vary one harness component at a time.\n\nMeasure task success, time to usable result and tail latency, correction effort, capture failures, unintended effects and user ability to interrupt. Include background noise, disconnected devices, ambiguous requests, replayed events, conflicting instructions in observed content and tool timeouts. Record device, model, harness revision and test conditions.\n\nSet acceptance thresholds and a stopping rule before collecting data. Report errors and subgroup limitations alongside aggregate metrics. Reject a proposed change if it violates the defined action boundary or degrades the agreed safety measures. Retain a reproducible comparison and rollback path for any accepted harness change.",
+      "domains": [
+        "evaluation",
+        "harness",
+        "hardware"
+      ],
+      "id": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/experiments/goni-experiment-multimodal-intent-01.md",
+      "proposition": "A proposed controlled comparison measures whether multimodal input and bounded harness design improve task outcomes while preserving user control.",
+      "relations": [
+        {
+          "target": "GONI-SPEC-MULTIMODAL-INTENT-01",
+          "type": "tests"
+        }
+      ],
+      "sources": [
+        "SRC-AMERSHI2019-HUMAN-AI-INTERACTION",
+        "SRC-LIN2026-AGENTIC-HARNESS-ENGINEERING"
+      ],
+      "status": "draft",
+      "title": "Multimodal intent and harness evaluation",
+      "type": "experiment",
+      "uncertainty": "No experiment has been run. Sample size, thresholds and device availability are to be determined before evaluation."
     },
     {
       "aliases": [],
@@ -46065,6 +46141,34 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Bounded multimodal intent and action\n\nThe proposed interface accepts text, speech or an optional device event through replaceable adapters. An adapter associates a capture with its source, session and time window, and reports interruption or loss. A physical button can signal a request to capture within a paired session. Permission to retain, transmit or act on content remains a separate decision.\n\nThe harness converts captured material into an inspectable intent proposal with the requested operation, arguments and uncertainty. Ambiguity or missing arguments lead to a request for clarification. The control plane checks the principal's mandate, tool capability, destination and required confirmation before an effectful operation. The executor records the outcome and handles retries using bounded, idempotent operations where supported.\n\nThe interface should expose capture state, proposed effects and outcomes, and support interruption. Revocation and loss of a device should stop new capture and invalidate the relevant session. Any stored trace follows the applicable retention and access policy.\n\nA phone microphone, headset or dedicated peripheral may supply audio. Hardware selection remains conditional on measured usability, lifecycle cost and security properties. No runtime implementation or enforcement is established by this specification.",
+      "domains": [
+        "harness",
+        "hardware",
+        "control"
+      ],
+      "id": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/specifications/goni-spec-multimodal-intent-01.md",
+      "proposition": "The blueprint specifies that speech, text and optional device events produce bounded intent proposals whose effects require independent capability and policy checks.",
+      "relations": [
+        {
+          "target": "GONI-PRINCIPLE-2A48B2D4DA86",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [
+        "SRC-AMERSHI2019-HUMAN-AI-INTERACTION"
+      ],
+      "status": "draft",
+      "title": "Bounded multimodal intent and action",
+      "type": "specification",
+      "uncertainty": "This is a proposed contract. Device compatibility, latency, security properties and usability require implementation and testing."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Goni Story\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n﻿# Goni Story - Your AI Doppelganger in a Box\n\n> Target audience: technically literate people who want a life upgrade, not another side project (founders, engineers, indie hackers, senior ICs).\n>\n> Use this text for: website \"About\" page, launch blog post, or onboarding material for early testers. It pairs with `goni-whitepaper.md` (architecture) and `goni-swot.md` (positioning).\n\n---",
       "domains": [
         "repository"
@@ -59590,6 +59694,52 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Multimodal interfaces, harnesses and hardware\n\nSkydive provides a contemporary example of a desktop agent that combines perception, voice and interactive control. Its reported timings motivate measurement of the full interaction loop. They provide no evidence that a particular GONI implementation meets its contracts.\n\nThe harness connects a replaceable model to context, tools and execution. Its design should make the version, predicted effect, traces and evaluation of changes inspectable. Lin and colleagues report an approach to coding-harness evolution. Transfer to delegated personal workflows remains an empirical question.\n\nA dedicated device may offer a convenient capture control or a physical trust anchor. Each is a distinct claim. A peripheral can supply input without holding policy, credentials or durable memory. A trust anchor requires a specified threat model and evidence about key storage, pairing, update integrity, recovery and physical access. Added cost, maintenance and accessibility constraints may outweigh a convenience gain.\n\nThe proposed intent boundary and evaluation describe how to investigate these choices. User interruption and review are design goals whose effectiveness must be measured in context.",
+      "domains": [
+        "harness",
+        "hardware",
+        "product"
+      ],
+      "id": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/syntheses/goni-synthesis-multimodal-harness-01.md",
+      "proposition": "A multimodal interface can improve access to a delegated workflow when its capture hardware, agent harness and authority boundaries are independently specified and evaluated.",
+      "relations": [
+        {
+          "target": "GONI-EVIDENCE-SKYDIVE-20261221",
+          "type": "synthesizes"
+        },
+        {
+          "target": "GONI-SPEC-MULTIMODAL-INTENT-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "GONI-THESIS-6EEDBBFB7874",
+          "type": "synthesizes"
+        },
+        {
+          "target": "GONI-IMAP-216164F1995B",
+          "type": "synthesizes"
+        }
+      ],
+      "sources": [
+        "SRC-OPENAI2026-SKYDIVE",
+        "SRC-AMERSHI2019-HUMAN-AI-INTERACTION",
+        "SRC-LIN2026-AGENTIC-HARNESS-ENGINEERING"
+      ],
+      "status": "draft",
+      "title": "Multimodal interfaces, harnesses and hardware",
+      "type": "synthesis",
+      "uncertainty": "The link from desktop product claims to GONI design is an inference. The value of a dedicated peripheral and the feasibility of the proposed harness remain open."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# 9. Local-First Computing and Network Governance\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n## 9. Local-First Computing and Network Governance\n\nGoni's local-first thesis is not simply that models run on local\nhardware. Local-first means that core functions are intended to be computable\nusing local state and local compute; network access is capability-scoped;\nexternal calls are optional, transparent, budgeted, and receipt-linked; and\nremote model usage passes through an explicit network gate in the target\narchitecture.\n\nThis is important because \"local AI\" can become marketing if network behavior\nremains implicit. A serious sovereign AI system treats network egress as an\neffect requiring governance. Private memory is not intended to leak to cloud\nservices by accident. Remote inference does not occur merely because a model router\nfound it convenient. The network gate is therefore a core authority boundary,\nnot an implementation detail.\n\nThe simplest early version of this principle is strict: default-deny egress as\nthe design intent, one mediated egress API, explicit policy modes, and receipts\nfor outbound calls. More complex modes can emerge later, but the first proof\nneeds to show that local-first behavior is testable rather than aspirational. The\nnetwork gate design is specified in\n[network-gate-and-anonymity.md](/blueprint/30-specs/network-gate-and-anonymity.md).",
       "domains": [
         "product"
@@ -64593,6 +64743,12 @@
       "type": "supports"
     },
     {
+      "projection": "generated",
+      "source": "GONI-EVIDENCE-SKYDIVE-20261221",
+      "target": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "type": "synthesized_by"
+    },
+    {
       "projection": "authored",
       "source": "GONI-EXPERIMENT-0A1F9BC4014A",
       "target": "GONI-IMAP-66D2DBD94204",
@@ -64648,9 +64804,27 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+      "target": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+      "target": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "type": "tests"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-IMAP-086FADF076BA",
       "target": "GONI-IMAP-66D2DBD94204",
       "type": "refined_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-IMAP-216164F1995B",
+      "target": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "type": "synthesized_by"
     },
     {
       "projection": "generated",
@@ -64837,6 +65011,12 @@
       "source": "GONI-OBJECTION-D6A214F75206",
       "target": "PERSONAL-TWIN-AUTONOMY-MAP",
       "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-PRINCIPLE-2A48B2D4DA86",
+      "target": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "type": "depended_on_by"
     },
     {
       "projection": "generated",
@@ -65053,6 +65233,24 @@
       "source": "GONI-SPEC-CCAFBFABD55A",
       "target": "SPEC-TOOLFAIL-01",
       "type": "refined_by"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "target": "GONI-PRINCIPLE-2A48B2D4DA86",
+      "type": "depends_on"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "target": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "target": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+      "type": "tested_by"
     },
     {
       "projection": "authored",
@@ -69081,9 +69279,45 @@
       "type": "synthesized_by"
     },
     {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "target": "GONI-EVIDENCE-SKYDIVE-20261221",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "target": "GONI-EXPERIMENT-MULTIMODAL-INTENT-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "target": "GONI-IMAP-216164F1995B",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "target": "GONI-SPEC-MULTIMODAL-INTENT-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
+      "target": "GONI-THESIS-6EEDBBFB7874",
+      "type": "synthesizes"
+    },
+    {
       "projection": "generated",
       "source": "GONI-THESIS-468CFFD9870E",
       "target": "GONI-SYNTHESIS-0FE689876A05",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-THESIS-6EEDBBFB7874",
+      "target": "GONI-SYNTHESIS-MULTIMODAL-HARNESS-01",
       "type": "synthesized_by"
     },
     {
@@ -70882,6 +71116,16 @@
       "url": "https://github.com/lyogavin/airllm"
     },
     {
+      "accessed": "2026-12-21",
+      "citation": "Amershi, S., et al. 2019. Guidelines for Human-AI Interaction. Proceedings of CHI 2019. doi:10.1145/3290605.3300233.",
+      "id": "SRC-AMERSHI2019-HUMAN-AI-INTERACTION",
+      "kind": "academic",
+      "notes": "Human-AI interaction design guidelines evaluated with design practitioners. Application to GONI requires contextual testing.",
+      "path": "sources/src-amershi2019-human-ai-interaction.yml",
+      "title": "Guidelines for Human-AI Interaction",
+      "url": "https://doi.org/10.1145/3290605.3300233"
+    },
+    {
       "citation": "https://csrc.nist.rip/publications/history/ande72.pdf",
       "id": "SRC-ANDERSON1972-REFERENCE-MONITOR",
       "kind": "web",
@@ -71454,6 +71698,16 @@
       "path": "sources/src-openai2026-dreaming.yml",
       "title": "OpenAI 2026 - Dreaming: Better memory for a more helpful ChatGPT",
       "url": "https://openai.com/index/chatgpt-memory-dreaming/"
+    },
+    {
+      "accessed": "2026-12-21",
+      "citation": "OpenAI. Meet Skydive. 14 December 2026, updated 18 December 2026.",
+      "id": "SRC-OPENAI2026-SKYDIVE",
+      "kind": "web",
+      "notes": "Vendor product description and evaluation results. Claims are scoped to the reported comparisons.",
+      "path": "sources/src-openai2026-skydive.yml",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive/"
     },
     {
       "citation": "https://arxiv.org/abs/2310.08560",
