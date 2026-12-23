@@ -1,0 +1,8 @@
+id: SRC-ALMANAC2026-AGENTX
+title: AgentX 1.0 benchmark scores by task
+kind: dataset
+citation: Benchmark Almanac. Kimi K3.1 Pro 2.8T on GB300 NVL72, chart transcribed 21 December 2026.
+url: https://www.benchmarkalmanac.com/benchmarks/agentx-semianalysis/
+accessed: '2026-12-23'
+notes: Secondary transcription of the Voyager chart. This shares the underlying measurements with
+  OpenAI.

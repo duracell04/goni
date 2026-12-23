@@ -295,6 +295,8 @@
         "DREAM-01",
         "DREAM-EVAL-01",
         "EVID-DESK-01",
+        "EVID-GPT-ADA-RESEARCH",
+        "EVID-GPT-ADA-RUNTIME",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-PARK2023-GENERATIVE-AGENTS",
@@ -445,7 +447,8 @@
         "SKILL-EVAL-01",
         "SKILL-REG-01",
         "SPEC-KERN-01",
-        "SPEC-TOOLFAIL-01"
+        "SPEC-TOOLFAIL-01",
+        "SYN-GPT-ADA-REVIEW"
       ],
       "billing": [
         "BILL-01",
@@ -578,6 +581,8 @@
         "BOM-V2-FRAMEWORK-395-128GB",
         "ENCLOSURE-NOTES",
         "EVID-AIRLLM-STREAMING",
+        "EVID-GPT-ADA-CPU",
+        "EVID-GPT-ADA-INFERENCE",
         "EVID-SHENG2023-FLEXGEN",
         "EXP-INF-PLACE-01",
         "FRONT-PANEL-MCU",
@@ -737,7 +742,8 @@
         "HREQ-01",
         "INF-PLACE-01",
         "OS-AND-BASE-IMAGE",
-        "POWER-AND-PSU"
+        "POWER-AND-PSU",
+        "SYN-GPT-ADA-REVIEW"
       ],
       "kernel": [
         "CACHE-01",
@@ -1689,6 +1695,12 @@
         "EVID-AIRLLM-STREAMING",
         "EVID-DENNING1968-WORKING-SET",
         "EVID-GIM2024-PROMPT-CACHE",
+        "EVID-GPT-ADA-COSMOLOGY",
+        "EVID-GPT-ADA-CPU",
+        "EVID-GPT-ADA-INFERENCE",
+        "EVID-GPT-ADA-LATTICE",
+        "EVID-GPT-ADA-RESEARCH",
+        "EVID-GPT-ADA-RUNTIME",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-HU2022-LORA",
@@ -1805,7 +1817,8 @@
         "GONI-SYNTHESIS-D5A359AF7D66",
         "GONI-SYNTHESIS-F0626F7EFE2C",
         "REF-GONIOS-NEIGHBOR-01",
-        "SKILL-EVAL-01"
+        "SKILL-EVAL-01",
+        "SYN-GPT-ADA-REVIEW"
       ],
       "security": [
         "GONI-DECISION-9AF49466170D",
@@ -1835,6 +1848,9 @@
         "DASHBOARD-CONCEPTS",
         "EVID-AIRLLM-STREAMING",
         "EVID-GIM2024-PROMPT-CACHE",
+        "EVID-GPT-ADA-INFERENCE",
+        "EVID-GPT-ADA-RESEARCH",
+        "EVID-GPT-ADA-RUNTIME",
         "EVID-HU2022-LORA",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
@@ -2176,6 +2192,7 @@
         "SPINE-01",
         "SREQ-01",
         "SUB-INDEX-00",
+        "SYN-GPT-ADA-REVIEW",
         "VIS-RUNTIME-01",
         "ZCO-01"
       ],
@@ -2816,6 +2833,12 @@
         "EVID-DESK-01",
         "EVID-ENF-01",
         "EVID-GIM2024-PROMPT-CACHE",
+        "EVID-GPT-ADA-COSMOLOGY",
+        "EVID-GPT-ADA-CPU",
+        "EVID-GPT-ADA-INFERENCE",
+        "EVID-GPT-ADA-LATTICE",
+        "EVID-GPT-ADA-RESEARCH",
+        "EVID-GPT-ADA-RUNTIME",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-HARNESS-01",
@@ -4727,6 +4750,7 @@
         "SS-01",
         "SUB-INDEX-00",
         "SURF-00",
+        "SYN-GPT-ADA-REVIEW",
         "SYNC-01",
         "SYS-00",
         "SYS-01",
@@ -4835,6 +4859,12 @@
         "EVID-AIRLLM-STREAMING",
         "EVID-DENNING1968-WORKING-SET",
         "EVID-GIM2024-PROMPT-CACHE",
+        "EVID-GPT-ADA-COSMOLOGY",
+        "EVID-GPT-ADA-CPU",
+        "EVID-GPT-ADA-INFERENCE",
+        "EVID-GPT-ADA-LATTICE",
+        "EVID-GPT-ADA-RESEARCH",
+        "EVID-GPT-ADA-RUNTIME",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-HU2022-LORA",
@@ -6717,6 +6747,7 @@
         "SOV-AUDIT-01",
         "SPEC-00",
         "SURF-00",
+        "SYN-GPT-ADA-REVIEW",
         "SYS-00",
         "SYS-01",
         "SYS-02",
@@ -12016,6 +12047,182 @@
       "title": "Source claim: Prompt Cache",
       "type": "evidence",
       "uncertainty": "Reported latency gains depend on model, hardware, prompt structure, module reuse, and runtime implementation; they do not establish one universal cache policy for Goni."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada and a candidate de Sitter model in M theory\n\n## Reported result\n\nThe challenge is to keep extra dimensions small while the familiar spatial\ndimensions expand at an accelerating rate. The authors credit a frontier\nmodel with combining earlier approaches to balance curvature, flux, local\nsources and quantum vacuum energy. OpenAI identifies GPT-Ada as a contributor.\nSection 1.2 also describes human input and work with other models.\n\nThe authors analyse stability against perturbations and supply numerical\ncode and formal checks of particular geometric properties. Those checks\ncover parts of the construction. They leave the physical assumptions open\nto scrutiny.\n\n## What this supports for Goni\n\nA delegated literature synthesis can suggest a new combination of mechanisms.\nA useful research record would distinguish the originating papers, generated\ncandidate, reviewer interventions, assumptions and scope of each check.\nEven if a calculation reproduces, the claim about the observed universe\nremains a separate question.",
+      "domains": [
+        "research"
+      ],
+      "id": "EVID-GPT-ADA-COSMOLOGY",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-cosmology.md",
+      "proposition": "De Luca, Silverstein and Torroba report an AI-assisted construction with a metastable positive-energy minimum under explicit effective field theory assumptions.",
+      "relations": [
+        {
+          "note": "A conditional stability argument has a narrower scope than an observational explanation of cosmic expansion.",
+          "target": "GONI-SPEC-914D01705CED",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-DELUCA2026-DESITTER",
+        "SRC-OPENAI2026-ADA-PHYSICS"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada and a candidate de Sitter model in M theory",
+      "type": "evidence",
+      "uncertainty": "The preprint depends on power counting and local source matching. Its calculations do not establish that the model describes our universe."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada processor design under an area constraint\n\n## Reported result\n\nOpenAI specified RV64GC instruction behaviour, memory-sharing rules, a\nchip-area limit and a performance target against an out-of-order reference\ncore. GPT-Ada selected the microarchitecture and wrote register-transfer\nlevel logic. OpenAI used design tools and compared simulated behaviour with\nSpike. It showed a Linux boot and memory test in simulation.\n\nAt maximum reasoning effort, OpenAI reports that 90% of designs passed all\ncriteria. Among those passing designs, average estimated throughput was\n5.0 times the selected reference. The estimate multiplies simulated\ninstructions per cycle by estimated maximum clock frequency. Both the\ndenominator and the selection of passing designs matter.\n\n## What this supports for Goni\n\nFor any candidate local processor, separate functional results, design-tool\nestimates and measurements on a physical board. A Linux boot exercises one\npath. It cannot establish sustained performance per watt, correct behaviour\nunder every memory interleaving or protection of local authority state.\nThe comparison supplies no case for changing the Goni hardware baseline.",
+      "domains": [
+        "hardware",
+        "research"
+      ],
+      "id": "EVID-GPT-ADA-CPU",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-cpu.md",
+      "proposition": "OpenAI reports that a generated 64-bit RISC-V core booted Linux in simulation and estimates throughput from simulated execution and clock modelling.",
+      "relations": [
+        {
+          "note": "Functional simulation and estimates of clock speed answer different questions about a processor.",
+          "target": "GONI-SPEC-914D01705CED",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-OPENAI2026-VOYAGER"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada processor design under an area constraint",
+      "type": "evidence",
+      "uncertainty": "The supplied comparison does not establish fabricated performance, yield, power, thermals or trust properties."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada inference efficiency and the $28 million projection\n\n## Two distinct comparisons\n\nOpenAI reports over 30% higher GPT-6.3 Astra throughput in Codex at comparable\nlatency. Its separate AgentX 1.0 experiment used Moonshot AI’s Kimi K3.1-Pro\non NVIDIA GB300 NVL72 and AMD MI355X. Agents rewrote GPU kernels and changed\nhow work was scheduled. OpenAI credits SemiAnalysis with benchmark validation.\nThe Benchmark Almanac transcription of that same chart adds no independent run.\n\n## Reconstructing the headline\n\nThe GB300 comparison holds the hardware family fixed. The chart plots P90\ngeneration speed per user against estimated tokens per dollar of ownership\ncost. With fixed traffic and proportional costs, a 3.6× efficiency ratio\nwould turn a hypothetical $100 million into $27.78 million, a 72.2% reduction.\nThat calculation models equivalent capacity. It does not document a purchase.\n\nFor a sensitivity check, choose 160 tokens/s/user near the chart annotation.\nThe following pairs give (speed, millions of tokens per dollar) from the\ntranscription. Neither series has an observation exactly at 160.\n\n| GB300 software | Lower point | Upper point |\n| --- | ---: | ---: |\n| Public baseline | (122.8, 47.5) | (232.0, 22.8) |\n| GPT-Ada | (132.6, 135.6) | (172.3, 121.9) |\n\nInterpolate each series separately. For a straight line use\n`y = y0 + (y1 - y0) * (160 - x0) / (x1 - x0)`. For log-log interpolation\napply the same formula to logged coordinates and logged target, then\nexponentiate. Divide the baseline budget by the ratio of the two efficiencies.\n\n| Audit method | Baseline | GPT-Ada | Ratio | Implied cost |\n| --- | ---: | ---: | ---: | ---: |\n| Linear | 39.09 | 126.14 | 3.23× | $30.98m |\n| Log-log | 35.00 | 125.63 | 3.59× | $27.86m |\n\nBoth calculations use unrounded inputs. These are illustrative choices, not\nconfidence bounds or an attribution of a method to OpenAI. If only half the\nbudget scales at 3.6×, the total becomes $50m + $50m / 3.6 = $63.89m.\nA buyer with installed hardware might simply serve more users.\n\n## What this supports for Goni\n\nThe AgentX protocol describes synthetic replays that preserve request patterns\nwithout measuring answer quality. Kwon et al. previously reported 2–4× serving\nthroughput gains from memory management on other workloads. That precedent\nmakes software gains plausible without reproducing the reported ratio.\n\nFor Goni, compare a baseline and tuned backend on the same local device,\ncheckpoint, precision, placement and jobs. Track accepted tasks per joule,\npeak memory, time to first token, p95 completion time and errors. Charge\ntuning and review costs against the savings. A faster token stream that\nreduces accepted outputs or breaks the thermal budget could lose this test.",
+      "domains": [
+        "hardware",
+        "software",
+        "research"
+      ],
+      "id": "EVID-GPT-ADA-INFERENCE",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-inference.md",
+      "proposition": "The projected hardware saving depends on a speed-specific comparison of tokens per ownership dollar for Kimi K3.1-Pro.",
+      "relations": [
+        {
+          "note": "Throughput depends on backend and target speed, motivating workload-specific comparisons at matched service quality.",
+          "target": "EXP-INF-PLACE-01",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-OPENAI2026-VOYAGER",
+        "SRC-ALMANAC2026-AGENTX",
+        "SRC-INFERENCEX-AGENTX-METHOD",
+        "SRC-KWON2023-VLLM"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada inference efficiency and the $28 million projection",
+      "type": "evidence",
+      "uncertainty": "The source curves have different sampled speeds. The exact interpolation rule, realised purchasing costs and effects on local jobs remain unknown."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada and chiral gauge theories on a spatial lattice\n\n## Reported result\n\nPutting chiral particles on a spatial grid can introduce unwanted partners\nwith opposite handedness. Nathaniel Craig describes interactions that raise\nthe energy needed to excite those partners while preserving the gauge\nsymmetry. The preprint works through two SU(5) constructions in three spatial\ndimensions and continuous time. The matter interaction also accommodates\nthe Standard Model gauge group.\n\nCraig credits GPT-Ada with substantial assistance and describes analytical\nand numerical checks. His disclosure distinguishes the largely human-written\nmain text from the largely AI-written supplement. The first construction\nsupplies the paper’s proof of principle. The second explores feasibility.\n\n## What this supports for Goni\n\nA research record should let a reviewer locate the exact construction,\ncheck and author disclosure behind a claim. A reader who asks whether a\nfull simulation has run should receive an explicit evidence gap. A proposed\nmethod for doing so cannot supply that result.",
+      "domains": [
+        "research"
+      ],
+      "id": "EVID-GPT-ADA-LATTICE",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-lattice.md",
+      "proposition": "Craig reports an AI-assisted Hamiltonian construction that gaps unwanted mirror fermions while preserving gauge symmetry in a proof of principle.",
+      "relations": [
+        {
+          "note": "The construction, its numerical checks and a practical simulation warrant separate assessments.",
+          "target": "GONI-SPEC-914D01705CED",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-CRAIG2026-CHIRAL",
+        "SRC-OPENAI2026-ADA-PHYSICS"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada and chiral gauge theories on a spatial lattice",
+      "type": "evidence",
+      "uncertainty": "The paper distinguishes a proof of principle from a second construction intended to make simulation practical. A full real-time Standard Model simulation remains open."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada research execution and the limits of self-improvement\n\n## External task evidence\n\nVals AI tested four research activities under time and compute limits. The\nsystem card reports 38.31 points for GPT-Ada versus 29.01 for GPT-6.2 Astra\non the 100-point Vals RSI Index. This is a 9.30-point change. The index\naverages normalised scores. Its midpoint corresponds to selected published,\nhuman or model references. The system card repeats the Vals evaluation.\n\n| Vals task | GPT-Ada | Reference | Better direction |\n| --- | ---: | ---: | --- |\n| Compression, bits per byte | 1.1687 | 1.2435 | Lower |\n| Small language model training, held-out bits per byte | 0.7915 | 0.8500 | Lower |\n| Evaluation harness, agreement | 77.07% | 93.60% | Higher |\n| Post-training, accuracy | 37.55% | 59.42% | Higher |\n\nBoth OpenAI models had restricted web access for post-training. An index\nscore gives neither the probability of autonomous research nor the share\nof a researcher's job that a system can perform.\n\n## Developer assessment\n\nAt equal reasoning budgets OpenAI reports research execution scores of 0.58\nand 0.48 for GPT-Ada and GPT-6.2 Astra respectively. GPT-Ada completed two\nimplementations separately in one example but failed to deliver them in\nsequence. OpenAI assessed self-improvement as High and below Critical.\nIt projected from smaller training runs that GPT-Ada could not independently\npretrain a frontier model. That assessment carries extrapolation uncertainty.\n\n## What this supports for Goni\n\nA better tool for one step can reduce the cost of later experiments. To\nestablish recursive improvement, a stronger successor would have to repeat\nthat process. To establish acceleration, successive cycles would also need\ncomparable budgets and measured time to independently accepted advances.\nFollowing Chan et al., track human decisions, compute, failed attempts and\nreview time across the whole process. These results leave the timing and\nprobability of a technological singularity unresolved.",
+      "domains": [
+        "agent",
+        "research",
+        "software"
+      ],
+      "id": "EVID-GPT-ADA-RESEARCH",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-research.md",
+      "proposition": "GPT-Ada improved on several bounded research tasks, while autonomous production of successive stronger frontier models remains unobserved in these tests.",
+      "relations": [
+        {
+          "note": "The scope of a benchmark result ends at the evaluated task and budget.",
+          "target": "GONI-SPEC-914D01705CED",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-VALS2026-RSI",
+        "SRC-OPENAI2026-ADA-CARD",
+        "SRC-CHAN2026-AIRDA"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada research execution and the limits of self-improvement",
+      "type": "evidence",
+      "uncertainty": "The developer extrapolated autonomous pretraining from smaller experiments. The external index mixes different reference types and cannot predict a singularity date."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada and the jillclimb JavaScript runtime\n\n## Reported result\n\nAn OpenAI engineer wanted a runtime that could pause and restore a JavaScript\nprogram at arbitrary points. The engineer defined the initial design, selected\ntests and required safe Rust without the standard library or external\ndependencies. GPT-Ada agents split the work and ran tests. OpenAI reports\nover 98% conformance in two days and charts 99,162 selected tests. Its\ntimeline labels early scores as estimates and credits several models for the\neventual 100% result.\n\nAbout 70 agents worked concurrently, using over 3,000 agent-hours and\n12,000 vCPU-hours. OpenAI reports over 375,000 non-empty lines including\ntests. Elapsed time, compute consumed and human effort measure different\nthings. These figures cannot establish a labour substitution rate.\n\n## What this supports for Goni\n\nThis is a case for separating implementation from acceptance. An agent could\npropose a runtime patch while a reviewer controls the test suite and release\ndecision. Conformance alone leaves open whether a restored job respects a\npermission revoked during its pause. That question requires a separate test\nbefore relying on the runtime for delegated actions.",
+      "domains": [
+        "research",
+        "software",
+        "agent"
+      ],
+      "id": "EVID-GPT-ADA-RUNTIME",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-gpt-ada-runtime.md",
+      "proposition": "OpenAI reports that parallel agents built a safe Rust JavaScript engine against an engineer-selected test suite in two days.",
+      "relations": [
+        {
+          "note": "The engineer set the design constraints and acceptance tests. Agent work remained a separate activity.",
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-OPENAI2026-VOYAGER"
+      ],
+      "status": "draft",
+      "title": "GPT-Ada and the jillclimb JavaScript runtime",
+      "type": "evidence",
+      "uncertainty": "No matched team comparison, full cost accounting or independent security assessment accompanies the two-day result."
     },
     {
       "aliases": [],
@@ -62641,6 +62848,74 @@
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
     },
     {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# GPT-Ada across software, hardware and theoretical physics\n\n**Research review · 23 December 2026**\n\nThe strongest common finding is that a model can contribute a design that\na specialist can inspect. In software, the reviewer can run conformance\ntests. In processor design, a simulator compares behaviour with a reference.\nIn theoretical physics, the reviewer has to examine the assumptions behind\na derivation. These checks answer different questions.\n\n## Cases and evidence boundaries\n\n| Discipline | Evidence record | Question still open |\n| --- | --- | --- |\n| Systems engineering | [JavaScript engine in safe Rust](../evidence/evid-gpt-ada-runtime.md) | What was the cost per accepted change including human review? |\n| Digital hardware | [64-bit RISC-V simulation](../evidence/evid-gpt-ada-cpu.md) | What would a physical board sustain within its power budget? |\n| Hardware and software co-design | [GPU scheduling and the $28m projection](../evidence/evid-gpt-ada-inference.md) | Would the same local device complete more acceptable jobs per joule? |\n| Cosmology | [Stabilising extra dimensions](../evidence/evid-gpt-ada-cosmology.md) | Which assumptions survive independent scrutiny and observation? |\n| Particle physics | [Suppressing unwanted mirror states](../evidence/evid-gpt-ada-lattice.md) | Can the construction support a practical simulation? |\n| AI research | [Task scores and successor models](../evidence/evid-gpt-ada-research.md) | Can a successor repeat the gains at fixed resources with less human input? |\n\n## Reading these results into the blueprint\n\nThe most direct test for Goni is a software change on existing hardware.\nThe [inference placement experiment](../experiments/exp-inf-place-01-runtime-placement-benchmark.md)\nalready separates placement, model quality and resource cost. Holding placement\nfixed would isolate a backend optimisation before comparing device choices.\n\nA second application concerns research records. Applying\n[ClaimStrength](../specifications/goni-spec-914d01705ced-2-4-claimstrength.md)\nto a CPU example, a simulator log may support a Linux boot in that simulator.\nThe power draw of fabricated silicon remains unknown. Attaching the log to\nboth claims would obscure the missing measurement.\n\nThe [separation of intelligence and authority](../theses/goni-thesis-7bfb74017d50-2-core-thesis-separating-intelligence-from-authority.md)\nalso applies when an agent proposes a change to its own runtime. A passing\ntest gives the reviewer evidence. The decision to grant access, deploy a\nbuild or replace the evaluator remains separately governed.\n\n## Scope and open work\n\nThis review traces the public technical claims to developer reports,\nexternal evaluations and preprints. The cost calculation is a reconstruction\nfrom published points. The underlying workloads and scientific proofs have\nnot been independently reproduced here.\n\n- [ ] Obtain matched-speed runs with output-quality checks and full tuning costs before using the projection in a procurement model.\n- [ ] Compare an unchanged local backend with its tuned counterpart under the same job and resource limits. Record failures and review costs alongside gains.\n- [ ] Revisit the physics records when independent checks, revisions or peer reviews address the assumptions.\n- [ ] Look for successive research cycles with comparable resources and independently assessed outcomes before revising the autonomy assessment.",
+      "domains": [
+        "agent",
+        "hardware",
+        "research",
+        "software"
+      ],
+      "id": "SYN-GPT-ADA-REVIEW",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/syntheses/syn-gpt-ada-review.md",
+      "proposition": "Across these cases, people specified problems and checked model contributions against different standards of evidence. The implications for Goni depend on which checks transfer to local use.",
+      "relations": [
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-RUNTIME",
+          "type": "synthesizes"
+        },
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-CPU",
+          "type": "synthesizes"
+        },
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-INFERENCE",
+          "type": "synthesizes"
+        },
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-COSMOLOGY",
+          "type": "synthesizes"
+        },
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-LATTICE",
+          "type": "synthesizes"
+        },
+        {
+          "note": "External case reviewed on 23 December 2026.",
+          "target": "EVID-GPT-ADA-RESEARCH",
+          "type": "synthesizes"
+        },
+        {
+          "note": "Distinguishes model output from authority over deployment.",
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "synthesizes"
+        },
+        {
+          "note": "Determines how narrowly to describe a result.",
+          "target": "GONI-SPEC-914D01705CED",
+          "type": "synthesizes"
+        },
+        {
+          "note": "Existing plan for testing transfer to local inference.",
+          "target": "EXP-INF-PLACE-01",
+          "type": "synthesizes"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "GPT-Ada across software, hardware and theoretical physics",
+      "type": "synthesis",
+      "uncertainty": "Targeted public-source review as of 23 December 2026. No Goni implementation, independent replication, purchasing decision or change of authority follows from these reports."
+    },
+    {
       "aliases": [
         "SYNC-POLICIES"
       ],
@@ -63686,6 +63961,84 @@
       "type": "supports"
     },
     {
+      "note": "A conditional stability argument has a narrower scope than an observational explanation of cosmic expansion.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-COSMOLOGY",
+      "target": "GONI-SPEC-914D01705CED",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-COSMOLOGY",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
+      "note": "Functional simulation and estimates of clock speed answer different questions about a processor.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-CPU",
+      "target": "GONI-SPEC-914D01705CED",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-CPU",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
+      "note": "Throughput depends on backend and target speed, motivating workload-specific comparisons at matched service quality.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-INFERENCE",
+      "target": "EXP-INF-PLACE-01",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-INFERENCE",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
+      "note": "The construction, its numerical checks and a practical simulation warrant separate assessments.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-LATTICE",
+      "target": "GONI-SPEC-914D01705CED",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-LATTICE",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
+      "note": "The scope of a benchmark result ends at the evaluated task and budget.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-RESEARCH",
+      "target": "GONI-SPEC-914D01705CED",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-RESEARCH",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
+      "note": "The engineer set the design constraints and acceptance tests. Agent work remained a separate activity.",
+      "projection": "authored",
+      "source": "EVID-GPT-ADA-RUNTIME",
+      "target": "GONI-THESIS-7BFB74017D50",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-GPT-ADA-RUNTIME",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
       "projection": "authored",
       "source": "EVID-HA2018-WORLD-MODELS",
       "target": "GONI-DECISION-6D3A2B71C9E4",
@@ -63805,6 +64158,18 @@
       "source": "EXP-AGENTIC-SCOPE-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
       "type": "tests"
+    },
+    {
+      "projection": "generated",
+      "source": "EXP-INF-PLACE-01",
+      "target": "EVID-GPT-ADA-INFERENCE",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EXP-INF-PLACE-01",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
     },
     {
       "projection": "authored",
@@ -64987,6 +65352,36 @@
       "source": "GONI-SPEC-78027C2E0EED",
       "target": "INF-PLACE-01",
       "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-914D01705CED",
+      "target": "EVID-GPT-ADA-COSMOLOGY",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-914D01705CED",
+      "target": "EVID-GPT-ADA-CPU",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-914D01705CED",
+      "target": "EVID-GPT-ADA-LATTICE",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-914D01705CED",
+      "target": "EVID-GPT-ADA-RESEARCH",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-914D01705CED",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
     },
     {
       "projection": "generated",
@@ -69099,6 +69494,18 @@
       "type": "refined_by"
     },
     {
+      "projection": "generated",
+      "source": "GONI-THESIS-7BFB74017D50",
+      "target": "EVID-GPT-ADA-RUNTIME",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-THESIS-7BFB74017D50",
+      "target": "SYN-GPT-ADA-REVIEW",
+      "type": "synthesized_by"
+    },
+    {
       "projection": "authored",
       "source": "GONI-WHITEPAPER",
       "target": "GONI-SYNTHESIS-08E40F4E74E3",
@@ -70491,6 +70898,69 @@
       "type": "synthesizes"
     },
     {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-COSMOLOGY",
+      "type": "synthesizes"
+    },
+    {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-CPU",
+      "type": "synthesizes"
+    },
+    {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-INFERENCE",
+      "type": "synthesizes"
+    },
+    {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-LATTICE",
+      "type": "synthesizes"
+    },
+    {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-RESEARCH",
+      "type": "synthesizes"
+    },
+    {
+      "note": "External case reviewed on 23 December 2026.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EVID-GPT-ADA-RUNTIME",
+      "type": "synthesizes"
+    },
+    {
+      "note": "Existing plan for testing transfer to local inference.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "EXP-INF-PLACE-01",
+      "type": "synthesizes"
+    },
+    {
+      "note": "Determines how narrowly to describe a result.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "GONI-SPEC-914D01705CED",
+      "type": "synthesizes"
+    },
+    {
+      "note": "Distinguishes model output from authority over deployment.",
+      "projection": "authored",
+      "source": "SYN-GPT-ADA-REVIEW",
+      "target": "GONI-THESIS-7BFB74017D50",
+      "type": "synthesizes"
+    },
+    {
       "projection": "authored",
       "source": "SYS-00",
       "target": "GONI-SYNTHESIS-02674F890E73",
@@ -70882,6 +71352,16 @@
       "url": "https://github.com/lyogavin/airllm"
     },
     {
+      "accessed": "2026-12-23",
+      "citation": "Benchmark Almanac. Kimi K3.1 Pro 2.8T on GB300 NVL72, chart transcribed 21 December 2026.",
+      "id": "SRC-ALMANAC2026-AGENTX",
+      "kind": "dataset",
+      "notes": "Secondary transcription of the Voyager chart. This shares the underlying measurements with OpenAI.",
+      "path": "sources/src-almanac2026-agentx.yml",
+      "title": "AgentX 1.0 benchmark scores by task",
+      "url": "https://www.benchmarkalmanac.com/benchmarks/agentx-semianalysis/"
+    },
+    {
       "citation": "https://csrc.nist.rip/publications/history/ande72.pdf",
       "id": "SRC-ANDERSON1972-REFERENCE-MONITOR",
       "kind": "web",
@@ -70944,6 +71424,16 @@
       "title": "Redacted screenshot and follow-up self-assessment of execution-path misattribution"
     },
     {
+      "accessed": "2026-12-23",
+      "citation": "A. Chan, R. Padarath, J. Kwon, H. Greaves and M. Anderljung (2026). arXiv:2603.03992v3.",
+      "id": "SRC-CHAN2026-AIRDA",
+      "kind": "academic",
+      "notes": "Methodological preprint on measuring the extent and effects of research automation.",
+      "path": "sources/src-chan2026-airda.yml",
+      "title": "Measuring AI R&D Automation",
+      "url": "https://arxiv.org/abs/2603.03992v3"
+    },
+    {
       "citation": "https://www.alphaxiv.org/abs/2026.dspark",
       "id": "SRC-CHENG2026-DSPARK",
       "kind": "web",
@@ -70977,6 +71467,16 @@
       "notes": "Critique argues that some collapse results may be artifacts of evaluation design (token limits, misclassification, or unsatisfiable instances).",
       "path": "sources/src-comment2025-illusion-thinking.yml",
       "title": "comment2025-illusion-thinking"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "N. Craig (2026). Preprint, abstract and AI use disclosure on page 7.",
+      "id": "SRC-CRAIG2026-CHIRAL",
+      "kind": "academic",
+      "notes": "Two constructions with different levels of support. See the distinction between the proof of principle and prospects for simulation.",
+      "path": "sources/src-craig2026-chiral.yml",
+      "title": "Hamiltonian Formulation of Chiral Lattice Gauge Theories",
+      "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf"
     },
     {
       "citation": "https://cyclonedx.org/capabilities/mlbom/",
@@ -71023,6 +71523,16 @@
       "path": "sources/src-deepseek2026-v4-dspark-hf.yml",
       "title": "deepseek2026-v4-dspark-hf",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "G. Bruno De Luca, E. Silverstein and G. Torroba (2026). arXiv:2612.30255v1, abstract and §1.2.",
+      "id": "SRC-DELUCA2026-DESITTER",
+      "kind": "academic",
+      "notes": "Preprint. The stability argument depends on effective field theory assumptions and local source matching.",
+      "path": "sources/src-deluca2026-desitter.yml",
+      "title": "A Frontier de Sitter model in M theory",
+      "url": "https://arxiv.org/abs/2612.30255v1"
     },
     {
       "citation": "https://osu-nlp-group.github.io/Mind2Web/",
@@ -71240,6 +71750,16 @@
       "url": "https://in-toto.io/"
     },
     {
+      "accessed": "2026-12-23",
+      "citation": "InferenceX. AgentX 1.0, trace replay, timing and synthetic payloads.",
+      "id": "SRC-INFERENCEX-AGENTX-METHOD",
+      "kind": "web",
+      "notes": "The retrieved copy displayed an unofficial deployment notice. Used only to describe the protocol.",
+      "path": "sources/src-inferencex-agentx-method.yml",
+      "title": "AgentX Methodology",
+      "url": "https://inferencex.semianalysis.com/infx/agentx/methodology"
+    },
+    {
       "citation": "Jiang, H., Wu, Q., Lin, C.-Y., Yang, Y., & Qiu, L. (2023). LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models. Proceedings of EMNLP 2023. https://doi.org/10.18653/v1/2023.emnlp-main.825",
       "id": "SRC-JIANG2023-LLMLINGUA",
       "kind": "academic",
@@ -71446,6 +71966,26 @@
       "url": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report"
     },
     {
+      "accessed": "2026-12-23",
+      "citation": "OpenAI (21 December 2026). Sections 2.1.3.2 and 2.1.3.3.3.",
+      "id": "SRC-OPENAI2026-ADA-CARD",
+      "kind": "web",
+      "notes": "Developer assessment. The reported Vals results overlap the external index.",
+      "path": "sources/src-openai2026-ada-card.yml",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+      "url": "https://deploymentsafety.openai.com/gpt-ada"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "OpenAI (21 December 2026). Cosmology and particle physics.",
+      "id": "SRC-OPENAI2026-ADA-PHYSICS",
+      "kind": "web",
+      "notes": "Identifies the model and the two collaborations. The research manuscripts take precedence for the scientific claims.",
+      "path": "sources/src-openai2026-ada-physics.yml",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/"
+    },
+    {
       "accessed": "2026-09-27",
       "citation": "OpenAI. (2026-06-04). Dreaming: Better memory for a more helpful ChatGPT.",
       "id": "SRC-OPENAI2026-DREAMING",
@@ -71454,6 +71994,16 @@
       "path": "sources/src-openai2026-dreaming.yml",
       "title": "OpenAI 2026 - Dreaming: Better memory for a more helpful ChatGPT",
       "url": "https://openai.com/index/chatgpt-memory-dreaming/"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "OpenAI (21 December 2026). Chip design, kernel optimization and software engineering.",
+      "id": "SRC-OPENAI2026-VOYAGER",
+      "kind": "web",
+      "notes": "Developer report. The JavaScript timeline distinguishes estimated interim results from a final result involving multiple models.",
+      "path": "sources/src-openai2026-voyager.yml",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/"
     },
     {
       "citation": "https://arxiv.org/abs/2310.08560",
@@ -71670,6 +72220,16 @@
       "notes": "Reported view that deployed models do not robustly learn from mistakes in normal use, and that this limits autonomous improvement without system support.",
       "path": "sources/src-tworek2026-decoder.yml",
       "title": "tworek2026-decoder"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Vals AI (21 December 2026). Four task descriptions, scores and reference scales.",
+      "id": "SRC-VALS2026-RSI",
+      "kind": "web",
+      "notes": "Live index. The references mix published results, human agreement and model performance. The two OpenAI runs used restricted web access for post-training.",
+      "path": "sources/src-vals2026-rsi.yml",
+      "title": "Vals RSI Index Leaderboard and Methodology",
+      "url": "https://www.vals.ai/benchmarks/rsi_index"
     },
     {
       "citation": "van de Ven, G. M., Siegelmann, H. T., & Tolias, A. S. (2020). Brain-inspired replay for continual learning with artificial neural networks. Nature Communications, 11, 4069. https://doi.org/10.1038/s41467-020-17866-2",

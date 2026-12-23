@@ -1,0 +1,8 @@
+id: SRC-VALS2026-RSI
+title: Vals RSI Index Leaderboard and Methodology
+kind: web
+citation: Vals AI (21 December 2026). Four task descriptions, scores and reference scales.
+url: https://www.vals.ai/benchmarks/rsi_index
+accessed: '2026-12-23'
+notes: Live index. The references mix published results, human agreement and model performance.
+  The two OpenAI runs used restricted web access for post-training.
