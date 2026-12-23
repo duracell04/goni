@@ -1,0 +1,8 @@
+id: SRC-OPENAI2026-VOYAGER
+title: Introducing OpenAI Voyager
+kind: web
+citation: OpenAI (21 December 2026). Chip design, kernel optimization and software engineering.
+url: https://openai.com/index/voyager/
+accessed: '2026-12-23'
+notes: Developer report. The JavaScript timeline distinguishes estimated interim results from a
+  final result involving multiple models.
