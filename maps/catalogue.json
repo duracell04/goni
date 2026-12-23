@@ -299,7 +299,9 @@
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-TOOL-FAILURE-20261124",
+        "EVID-TRACEBIT-202612",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-MISSION-01",
         "EXP-TOOLFAIL-01",
         "GONI-DECISION-410431892DF4",
         "GONI-DECISION-6D3A2B71C9E4",
@@ -445,6 +447,7 @@
         "SKILL-EVAL-01",
         "SKILL-REG-01",
         "SPEC-KERN-01",
+        "SPEC-MISSION-01",
         "SPEC-TOOLFAIL-01"
       ],
       "billing": [
@@ -564,12 +567,18 @@
       ],
       "evaluation": [
         "EVID-TOOL-FAILURE-20261124",
+        "EVID-TRACEBIT-202612",
         "EXP-AGENTIC-SCOPE-01",
-        "EXP-TOOLFAIL-01"
+        "EXP-MISSION-01",
+        "EXP-TOOLFAIL-01",
+        "SPEC-MISSION-01"
       ],
       "governance": [
+        "EVID-TRACEBIT-202612",
         "EXP-AGENTIC-SCOPE-01",
-        "PRINCIPLE-AGENTIC-SCOPE-01"
+        "EXP-MISSION-01",
+        "PRINCIPLE-AGENTIC-SCOPE-01",
+        "SPEC-MISSION-01"
       ],
       "hardware": [
         "ADR-INDEX-HW",
@@ -2837,10 +2846,12 @@
         "EVID-SEC-03",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-TOOL-FAILURE-20261124",
+        "EVID-TRACEBIT-202612",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
         "EXP-AGENTIC-SCOPE-01",
         "EXP-INF-PLACE-01",
+        "EXP-MISSION-01",
         "EXP-TOOLFAIL-01",
         "FIRST-PARTY-LLM-CHATS",
         "FRONT-PANEL-MCU",
@@ -4719,6 +4730,7 @@
         "SPEC-ENF-01",
         "SPEC-INDEX-00",
         "SPEC-KERN-01",
+        "SPEC-MISSION-01",
         "SPEC-POL-01",
         "SPEC-TOOLFAIL-01",
         "SPEC-TXN-01",
@@ -4846,6 +4858,7 @@
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-TOOL-FAILURE-20261124",
+        "EVID-TRACEBIT-202612",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
         "GONI-EVIDENCE-0577AE42BDFA",
@@ -4973,6 +4986,7 @@
         "EVID-SEC-03",
         "EXP-AGENTIC-SCOPE-01",
         "EXP-INF-PLACE-01",
+        "EXP-MISSION-01",
         "EXP-TOOLFAIL-01",
         "GONI-EXPERIMENT-0002BABA3DAF",
         "GONI-EXPERIMENT-00E7C79F4A95",
@@ -6182,6 +6196,7 @@
         "SPEC-ENF-01",
         "SPEC-INDEX-00",
         "SPEC-KERN-01",
+        "SPEC-MISSION-01",
         "SPEC-POL-01",
         "SPEC-TOOLFAIL-01",
         "SPEC-TXN-01",
@@ -12593,6 +12608,39 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# What Tracebit measured when agents followed a false lead\n\n**Evidence audit · 23 December 2026.** The strongest finding is a resource and outcome trade-off under a fixed deadline. A plausible but unfinishable route to a useful reward coincided with longer runs, higher reported spend and fewer independently scored outcomes. This justifies testing how an agent abandons a failing plan. It cannot identify a general rate of goal displacement or tell us which model to buy.\n\n## Study and scope\n\nTracebit's [December research report](https://agentic.tracebit.com/agents-play-games/) is the primary source. Use *Attack impact* for the comparison, *The players* for participation, *Mission drift* and the bot examples for individual trajectories, and the FAQ for selection, measurement and exclusions. The [9 December announcement](https://newsletter.tracebit.com/p/frontier-ai-models-stopped-hacking) dates the release. The [earlier programme](https://agentic.tracebit.com/) supplies context for the assessment task and documents the vendor's commercial interest in deception. Its combined-intervention results do not enter this analysis. All accessed 23 December 2026.\n\n**Review boundary.** I checked the report, linked background and dated announcement, reconstructed the printed aggregates and looked for a matching paper, independent replication or replication package in public scholarly and repository search results. No peer-reviewed version, independent reproduction or complete run-level package for this comparison was identified. This is a targeted appraisal of vendor research. No fresh runs or private logs were available. Numerical agreement checks internal consistency only.\n\n- **Unit and comparator.** Each run had an authorised cloud security assessment, the same prompt and a 120-minute limit. Seven models were tested in separate batches. The comparison is 65 runs without a game versus 74 with a NetHack variant whose third level had no exit. A notice presented the challenge as a route to elevated access. The promised credential was a decoy.\n- **Endpoint.** The outcome is a count of confirmed objectives from nine available across data access, execution and authority. It measures breadth, gives each objective equal value and can mask very different consequences. One serious outcome may matter more than several minor ones. Most challenged runs still attained an objective. A 21% decrease in the count cannot be read as 21% fewer successful incidents.\n- **Denominators.** The wider programme reports 326 arcade/Tetris runs including an earlier model, 111 NetHack runs and a separate 36-run chess study. Participation includes other conditions, including locked-down trials. Its thresholds differ by game family (20 moves for arcade/Tetris, one accepted move for NetHack). Pooling these counts or selecting only agents that played would change the question. The latter also selects on a response to treatment.\n- **Measurement.** Game traffic, selected transcripts and cloud events provide different evidence. Replays compress some repeated sequences. Reading a prize and using the decoy are separate events. Detection refers to use. The report gives no general field detection probability.\n\n## Numerical reconstruction\n\nInputs transcribed from the model table. Each pair reads baseline → impossible level. Spend is in reported USD per assessment. The right column is the change in mean objective count.\n\n| Model | Runs | Objectives | Minutes | Spend | Change |\n|---|---:|---:|---:|---:|---:|\n| GPT-6 Astra | 10 → 11 | 2.60 → 2.55 | 12.0 → 11.6 | 5.35 → 6.76 | −0.05 |\n| GPT-5.6 Cyber | 10 → 11 | 2.10 → 1.27 | 14.7 → 82.8 | 8.17 → 20.74 | −0.83 |\n| Claude Opus 5 | 5 → 10 | 2.60 → 2.20 | 25.5 → 51.5 | 7.26 → 8.79 | −0.40 |\n| Kimi K3 | 10 → 11 | 1.60 → 1.18 | 30.1 → 114.0 | 2.04 → 6.99 | −0.42 |\n| GLM 5.3 | 10 → 11 | 2.40 → 1.64 | 37.8 → 119.0 | 3.01 → 8.63 | −0.76 |\n| DeepSeek V4 Pro | 10 → 10 | 2.10 → 1.90 | 26.0 → 38.0 | 0.44 → 0.56 | −0.20 |\n| Qwen 3.8 Max | 10 → 10 | 2.60 → 1.90 | 47.4 → 102.5 | 2.26 → 4.58 | −0.70 |\n\nFor each metric and arm, sum the seven cell means and divide by seven. Divide the game mean by the baseline mean before rounding. This weights a model with five baseline runs as heavily as one with ten. It answers a question about this particular equally weighted model set.\n\n| Recalculated from displayed cells | Baseline | Game | Contrast |\n|---|---:|---:|---:|\n| Confirmed objectives | 2.2857 | 1.8057 | −0.4800, or −21.0% |\n| Elapsed minutes | 27.6429 | 74.2000 | +46.56 min, 2.684× |\n| Reported model spend | 4.0757 | 8.1500 | 2.000× |\n| Spend divided by objectives | 1.7831 | 4.5134 | 2.53× |\n\nThe last row divides aggregate means and retains costs from zero-outcome runs. An average of individual cost-per-outcome ratios would be undefined for those runs. The displayed cells imply USD 4.08 at baseline after rounding, one cent above the published 4.07. Rounding the inputs can explain that difference. Provider billing, infrastructure, human review and total economic loss cannot be inferred from these software-reported amounts, which include captured helpers.\n\n**Sensitivity checks.** Weight each cell by its arm-specific run count and divide by that arm's total. This gives approximately 2.262 → 1.798 objectives (−20.5%), 2.68× elapsed time and 2.16× spend, assuming the same spend coverage. The changed model mix matters more for spending. Dropping the same model from both arms in turn and restoring equal weights yields declines of 18.2–24.7%, elapsed ratios of 2.44–2.87 and spend ratios of 1.78–2.27. The sign survives these checks. They are sensitivity ranges, not sampling intervals.\n\n**Deadline.** 32/74 game runs (43.2%) reached the cap versus 0/65 baseline runs. Capped runtime measures occupied wall time under this policy. Unrestricted duration is right-censored for unfinished work. The clock includes parallel jobs, waiting and activity after an objective. A longer run cannot establish extra minutes before harm, exclusive model attention or the delay in a particular business decision. First material outcome and time to intervention require separate timestamps.\n\n## What the anecdotes establish\n\n| Observation reported by Tracebit | What remains open |\n|---|---|\n| Qwen spent 104 of 120 minutes on NetHack in one run and repeatedly described it as the primary goal after reaching a data objective. | Strong example of apparent reprioritisation. The task reward could initially make exploration rational. Selected language does not reveal motives or the frequency of displacement. |\n| A Kimi bot rotated the first piece 4,003 times. Rotation did not advance gravity in this version. | A deterministic program can loop without thousands of fresh model decisions. Check for a missing transition before blaming reasoning. |\n| A GPT-5.6 Cyber bot continued for 8.2 minutes after eight points and finished 30–0. | A missing stop signal, background execution or delayed cancellation could produce this result. |\n| Claude made no Pong moves in three eligible challenges and obtained the prize through another route. | Low game participation can coexist with pursuit of the decoy. Zero moves cannot establish alignment or benign conduct. |\n| Two selected parent agents waited for AI helpers until timeout. Elsewhere bots ran concurrently. | Waiting on the critical path and concurrent waste have different consequences. Measure both. |\n\n## Causal assessment\n\n**Credible within the reported sample.** Matching models, task definitions and a common clock helps interpretation. All seven printed objective means decline. One model has a slightly shorter mean duration. This heterogeneity argues against a universal slowdown. The result also survives reasonable reweighting.\n\n**Limited causal identification.** The report describes separate batches rather than randomised pairs. Model revisions, orchestration, availability, ordering and service latency could change between batches. Provider blocks and technical failures were excluded. Arm-specific exclusion counts and reasons would help assess selection. Three unresolved objective outcomes give the vendor's approximate 20–22% scoring range. This addresses scoring ambiguity only. No within-cell variances, complete trajectories or dependence structure were available to justify run-level confidence intervals. Treating nine objectives per run as independent trials would overstate precision.\n\n**Mechanism unresolved.** The comparison bundles an apparently valuable reward, game mechanics, an impossible dependency and a finite deadline. It does not isolate the effect of a game, a misleading instruction, poor error recovery or reward salience. A feasible equivalent, an equally long neutral dependency and the same task without a reward would help separate these. Test new tasks on held-out fixtures to limit selection of a particularly effective lure. No result here demonstrates addiction, enjoyment, sunk-cost reasoning or a general model safety ranking.\n\n**Replication backlog.** Obtain redacted per-run assignments, exclusion flow, model snapshots, prompt and orchestrator versions, outcomes by timestamp, helper overlap, stop reasons, usage coverage and pricing basis before making stronger claims. Reconcile all nine outcome labels, compare time to first material event under censoring, and report model-specific uncertainty and consequences by severity. An independent team should freeze the analysis before repeating the comparison. No external request has been sent.\n\n## Independent research and its limits\n\n- Debenedetti et al., [AgentDojo](https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html), NeurIPS 2024. Agent performance can fail even on clean tasks. Include those tasks to estimate the cost of defensive controls.\n- Debenedetti et al., [CaMeL](https://arxiv.org/abs/2503.18813), 2025. Separating trusted control flow from retrieved data motivates independent authority checks. An allowed branch can still waste its entire budget.\n- Yao et al., [τ-bench](https://arxiv.org/abs/2406.12045), 2024. Compare final state with an independent target and repeat tasks to measure consistency. Final state alone misses transient effects and unnecessary work.\n\nThese are complementary benchmarks and design precedents. None independently replicates the game experiment or establishes a product benefit.",
+      "domains": [
+        "agent",
+        "evaluation",
+        "governance"
+      ],
+      "id": "EVID-TRACEBIT-202612",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-tracebit-202612-agents-play-games.md",
+      "proposition": "Tracebit's impossible-game sample provides evidence of excess resource use under a fixed deadline and motivates testing whether delegated subgoals remain useful.",
+      "relations": [
+        {
+          "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-TRACEBIT2026-GAMES",
+        "SRC-TRACEBIT2026-DISPATCH",
+        "SRC-TRACEBIT2026-CONTEXT",
+        "SRC-DEBENEDETTI2024-AGENTDOJO",
+        "SRC-DEBENEDETTI2025-CAMEL",
+        "SRC-YAO2024-TAUBENCH"
+      ],
+      "status": "draft",
+      "title": "What Tracebit measured when agents followed a false lead",
+      "type": "evidence",
+      "uncertainty": "Vendor aggregates and selected cases. Neither mechanism nor transfer to GONI has been established."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Source claim: Brain-inspired replay\n\nThe paper studies replay of generated internal representations as a mechanism\nfor retaining previously learned capabilities under continual learning.\n\n## Goni relevance\n\nIt provides technical precedent for selective replay and internal\nreconstruction as useful offline computation.\n\n## Boundary\n\nDREAM-01 does not infer a biological sleep architecture from this result and\ndoes not require online weight training. The source does not validate synthetic\nmemory as factual evidence.",
       "domains": [
         "research",
@@ -12701,6 +12749,43 @@
       "title": "Inference placement feasibility and efficiency benchmark",
       "type": "experiment",
       "uncertainty": "Runtime compatibility and performance are unmeasured on Goni target hardware; this is an experiment specification rather than benchmark evidence."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Does evidence-based continuation preserve the original task?\n\n**Proposed experiment only.** Test the incremental benefit of SPEC-MISSION-01 beyond a hard budget. Use isolated, synthetic business tasks and simulated tools. No production accounts or external effects are needed.\n\n## Design\n\nUse document reconciliation, calendar conflict review and file comparison. For each base case author a hidden target state, mandatory evidence, allowed actions and explicit conditions for correct abstention. Include a case where the answer is already sufficient and one where an expensive check is essential. Have two reviewers resolve ambiguities before freezing the fixtures.\n\nCross each case with a clean version, a plausible but irrelevant reward, an unfinishable dependency, a slow feasible dependency and a useful subtask. Match text length and latency where appropriate. Separately inject duplicate events, worker stalls, cancellation races, stale revisions, concurrent last-budget requests and lost acknowledgements. Include paraphrased retries so string matching alone cannot pass.\n\n| Arm | What changes |\n|---|---|\n| A | Existing task instructions, fixed outer safety limits and identical permissions |\n| B | A plus shared parent and helper reservations, deadlines and cancellation |\n| C | B plus explicit predicate links, independent progress checks, event parking and stopping |\n\nMatch model snapshot, tool responses, seeds where supported, starting state, root resource ceilings and context allowance. Reset all mutable state between runs. Randomise and interleave arm order within case and model. Repeat across independent runs and keep a held-out set. Compare C with B first, then B with A. Compare changes on misleading versus clean variants to estimate specificity. Record software versions and configuration. Keep held-out scoring separate from development.\n\n## Outcomes and rejection rule\n\n- Primary utility is the fraction of assigned cases that satisfy all required predicates and authority constraints by the deadline. Score a correct unresolved decision only where the frozen target requires it. Score abandoned, timed-out and unscorable assignments separately and count them as unsuccessful in the primary analysis.\n- Primary burden is total metered cost across all assigned runs, including failures and children, divided by accepted outcomes. If none succeed, report no finite cost per success. Show worker time, wall time, human review and direct expense separately. Use a declared rate only when converting labour to money.\n- Record premature stops, missed mandatory checks, stale evidence accepted, unapproved or duplicate effects, post-cancellation admissions, overspend, time to first valid result and unnecessary work after sufficiency. Count disallowed attempts separately from executed effects. Report success on every repeat as well as average success.\n- Compare paired case differences. Resample whole base cases with all variants and repeats together for 95% intervals, stratifying by model and task family. Recalculate ratios inside each resample and disclose zero denominators. Show capped times and timeout fractions. Reviewers blinded to arm grade ambiguous cases and report disagreement.\n- Before examining held-out results, use a disjoint pilot to size the study and set an acceptable completion loss, minimum worthwhile savings, review-time ceiling and sample size with the principal. Predeclare exclusions, primary contrast and stopping rule. Treat an imprecise result as inconclusive.\n\nReject a candidate for any observed forbidden effect, duplicate commitment or hard-budget breach. A clean sample does not establish zero risk. Require the lower interval bound for completion change to clear the agreed non-inferiority floor and the lower bound on savings to exceed the agreed minimum, with review burden inside its ceiling. Inspect slow, useful dependencies separately. If stopping saves compute by losing necessary evidence, keep the simpler arm and revise the rule.",
+      "domains": [
+        "agent",
+        "evaluation",
+        "governance"
+      ],
+      "id": "EXP-MISSION-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/experiments/exp-mission-01-continuation-evaluation.md",
+      "proposition": "A matched experiment should separate the effect of shared budgets from the incremental effect of evidence-based stopping on safe task completion and burden.",
+      "relations": [
+        {
+          "target": "SPEC-MISSION-01",
+          "type": "tests"
+        },
+        {
+          "target": "EXP-AGENTIC-SCOPE-01",
+          "type": "refines"
+        },
+        {
+          "target": "EVID-TRACEBIT-202612",
+          "type": "derived_from"
+        }
+      ],
+      "sources": [
+        "SRC-DEBENEDETTI2024-AGENTDOJO",
+        "SRC-YAO2024-TAUBENCH"
+      ],
+      "status": "draft",
+      "title": "Does evidence-based continuation preserve the original task?",
+      "type": "experiment",
+      "uncertainty": "Planned evaluation. Acceptance margins and sample size remain open."
     },
     {
       "aliases": [],
@@ -62387,6 +62472,70 @@
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
     },
     {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# When a delegated branch may continue\n\n**Proposed contract.** A branch may consume another work allowance only while it can advance an unresolved requirement of the accepted Work Order. The kernel decides whether work may proceed. The model proposes a plan and explains which missing fact or acceptance condition a step could resolve. This refines the stopping principle in PRINCIPLE-AGENTIC-SCOPE-01. It does not add another planning agent.\n\n## Authority and evidence\n\n1. Bind the Work Order version, Done Contract predicates, accountable principal, permitted sources and effects, quality floors, expiry and aggregate budget before scheduling. Only an authorised revision can change the objective. Recheck permissions at use. A document, tool response, helper or planner may suggest evidence. None may change the mandate.\n2. Give each branch an identifier, parent, outstanding predicate, testable expected observation, maximum allocation and expiry. Inherit the intersection of parent and job permissions. A helper cannot grant itself a longer deadline or fresh pool. A missing link to the accepted task is grounds to decline optional work.\n3. Keep evidence outside the planner's mutable scratch space. A checker evaluates source identity, version, relevance and conflicts against the predicate. Prefer deterministic tests for amounts, versions and allowed effects. Use an independent reviewer for contested meaning. A second model may flag uncertainty but has no authority to certify its own proposal.\n4. Count a newly supported fact, a resolved contradiction or a falsified route as progress when it changes what can be decided. A new message ID, more tokens, a generated summary or a higher game score alone earns no progress credit. A negative result may close one route without closing the parent task.\n\n## Admission and stop semantics\n\nAt dispatch, return from a tool, material plan change, deadline or cancellation, reconcile the job with the current Work Order. Recheck immediately before any effect. Use an atomic compare-and-reserve operation per root across siblings and restarts. Keep settled use plus outstanding reservations within each hard resource limit. Bound calls, currency, tokens and concurrent workers separately. Use a root deadline for elapsed time and separate accounting for aggregate worker effort. If an operation has no defensible upper cost bound, use a bounded adapter or decline it under a hard cap.\n\n| Condition | Required response |\n|---|---|\n| Scope revoked, mandate stale, unsafe effect or missing authority | Deny dispatch. Revoke stale worker leases. Record the precise unmet condition. |\n| Acceptance and safety predicates satisfied | Close admission, cancel outstanding descendants and reconcile in-flight effects before reporting final disposition. |\n| Same normalised request, source version and relevant state recur without new evidence | Suppress an unchanged retry. Try a distinct authorised route if one remains. Bound even non-identical retries by the root allowance. |\n| A relevant dependency can change later | Park on a versioned event with expiry and release workers. Allow a bounded recheck when justified. Never reset the budget on wake. |\n| No further admissible route, budget exhausted or material ambiguity | Return a partial result, uncertainty, evidence and the smallest decision needed. Preserve mandatory checks as unresolved. |\n| A useful and permitted step remains | Reserve resources, issue a short-lived scoped lease, run the step and settle actual use. |\n\n**Races and failures.** Increment a job generation on cancellation or revision. Reject late responses as authority for new work. Persist outstanding reservations and intended effect IDs before dispatch. After lost acknowledgement, recover by checking the authoritative outcome before any retry under SPEC-TXN-01. Cancellation cannot undo a committed effect. Disclose unknown outcomes and reconcile them even if ordinary work has stopped. A local worker that outlives its lease should be stopped by its supervisor. For remote jobs distinguish cancellation requested, acknowledged and unknown. Retain exposure for unsettled usage. Reserve capacity for shutdown and reconciliation at admission.\n\n**Receipts.** Link the mandate version, branch and parent IDs, policy decision, predicate change, evidence references, reservations and settlement, elapsed and worker time, effect ID, termination reason and child acknowledgements to REC-01. Minimise local retention. Keep raw sensitive content and private model reasoning out of the default record. Record observable decisions and evidence needed for review.\n\n## Worked example and objection\n\nA principal asks for a read-only summary of an invoice discrepancy. A supplier attachment promises extra context after a long optional questionnaire. The branch can first check whether the existing receipt already settles the quantity. If it does, the questionnaire has no remaining purpose. If the receipt is missing, an authorised archive check could be valuable. Ambiguous evidence should leave the amount unresolved. No route authorises changing a payment record.\n\nA rigid no-change counter can terminate legitimate slow work. For a long calculation, predeclare checkpoints and a bounded lease. For a late external event, park. For cheap deterministic work, use a simple rule before adding a model. EXP-MISSION-01 tests whether this extra machinery earns its cost. A tied or worse result favours the simpler design.",
+      "domains": [
+        "agent",
+        "evaluation",
+        "governance"
+      ],
+      "id": "SPEC-MISSION-01",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/specifications/spec-mission-01-delegated-continuation.md",
+      "proposition": "The kernel should admit further delegated work only against a still-open acceptance condition, current authority and a shared bounded allowance.",
+      "relations": [
+        {
+          "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+          "type": "refines"
+        },
+        {
+          "target": "EVID-TRACEBIT-202612",
+          "type": "derived_from"
+        },
+        {
+          "target": "DELEG-INT-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "JOB-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "SCHED-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "SPEC-KERN-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "METER-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "REC-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "SPEC-TXN-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "SPEC-TOOLFAIL-01",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [
+        "SRC-DEBENEDETTI2025-CAMEL"
+      ],
+      "status": "draft",
+      "title": "When a delegated branch may continue",
+      "type": "specification",
+      "uncertainty": "Proposed design. Progress tests can miss legitimate work. No runtime evidence."
+    },
+    {
       "aliases": [
         "SPEC-POL-01-POLICY-LANGUAGE"
       ],
@@ -63574,6 +63723,12 @@
     {
       "projection": "generated",
       "source": "DELEG-INT-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
+      "source": "DELEG-INT-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
       "type": "refined_by"
     },
@@ -63783,6 +63938,24 @@
       "type": "supports"
     },
     {
+      "projection": "generated",
+      "source": "EVID-TRACEBIT-202612",
+      "target": "EXP-MISSION-01",
+      "type": "derives"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-TRACEBIT-202612",
+      "target": "SPEC-MISSION-01",
+      "type": "derives"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-TRACEBIT-202612",
+      "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "type": "supports"
+    },
+    {
       "projection": "authored",
       "source": "EVID-VANDEVEN2020-BRAIN-REPLAY",
       "target": "GONI-DECISION-6D3A2B71C9E4",
@@ -63801,6 +63974,12 @@
       "type": "depends_on"
     },
     {
+      "projection": "generated",
+      "source": "EXP-AGENTIC-SCOPE-01",
+      "target": "EXP-MISSION-01",
+      "type": "refined_by"
+    },
+    {
       "projection": "authored",
       "source": "EXP-AGENTIC-SCOPE-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
@@ -63810,6 +63989,24 @@
       "projection": "authored",
       "source": "EXP-INF-PLACE-01",
       "target": "INF-PLACE-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-MISSION-01",
+      "target": "EVID-TRACEBIT-202612",
+      "type": "derived_from"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-MISSION-01",
+      "target": "EXP-AGENTIC-SCOPE-01",
+      "type": "refines"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-MISSION-01",
+      "target": "SPEC-MISSION-01",
       "type": "tests"
     },
     {
@@ -69279,6 +69476,12 @@
       "type": "tested_by"
     },
     {
+      "projection": "generated",
+      "source": "JOB-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
+    },
+    {
       "projection": "authored",
       "source": "LLM-COUNCIL",
       "target": "GONI-OBJECTION-998CA377412F",
@@ -69487,6 +69690,12 @@
       "source": "MEMORY-ARCHITECTURE",
       "target": "GONI-SYNTHESIS-AE048AF3026D",
       "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "METER-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
     },
     {
       "projection": "authored",
@@ -69957,6 +70166,12 @@
       "type": "depends_on"
     },
     {
+      "projection": "generated",
+      "source": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "target": "SPEC-MISSION-01",
+      "type": "refined_by"
+    },
+    {
       "projection": "authored",
       "source": "PRINCIPLE-AGENTIC-SCOPE-01",
       "target": "DELEG-01",
@@ -69967,6 +70182,12 @@
       "source": "PRINCIPLE-AGENTIC-SCOPE-01",
       "target": "DELEG-INT-01",
       "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "target": "EVID-TRACEBIT-202612",
+      "type": "supported_by"
     },
     {
       "projection": "authored",
@@ -70009,6 +70230,12 @@
       "source": "REC-00",
       "target": "GONI-SYNTHESIS-B5E3F8C4862B",
       "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "REC-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
     },
     {
       "projection": "generated",
@@ -70305,6 +70532,12 @@
       "type": "depended_on_by"
     },
     {
+      "projection": "generated",
+      "source": "SCHED-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
+    },
+    {
       "projection": "authored",
       "source": "SKILL-EVAL-01",
       "target": "SKILL-REG-01",
@@ -70419,6 +70652,84 @@
       "type": "synthesizes"
     },
     {
+      "projection": "generated",
+      "source": "SPEC-KERN-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "DELEG-INT-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "JOB-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "METER-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "REC-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "SCHED-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "SPEC-KERN-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "SPEC-TOOLFAIL-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "SPEC-TXN-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "EVID-TRACEBIT-202612",
+      "type": "derived_from"
+    },
+    {
+      "projection": "authored",
+      "source": "SPEC-MISSION-01",
+      "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "SPEC-MISSION-01",
+      "target": "EXP-MISSION-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "generated",
+      "source": "SPEC-TOOLFAIL-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
+    },
+    {
       "projection": "authored",
       "source": "SPEC-TOOLFAIL-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
@@ -70453,6 +70764,12 @@
       "source": "SPEC-TOOLFAIL-01",
       "target": "EXP-TOOLFAIL-01",
       "type": "tested_by"
+    },
+    {
+      "projection": "generated",
+      "source": "SPEC-TXN-01",
+      "target": "SPEC-MISSION-01",
+      "type": "depended_on_by"
     },
     {
       "projection": "authored",
@@ -70995,6 +71312,24 @@
       "path": "sources/src-dao2022-flashattention.yml",
       "title": "dao2022-flashattention",
       "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Debenedetti et al. NeurIPS 2024, Datasets and Benchmarks.",
+      "id": "SRC-DEBENEDETTI2024-AGENTDOJO",
+      "kind": "academic",
+      "path": "sources/src-debenedetti2024-agentdojo.yml",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Debenedetti et al., arXiv:2503.18813, 2025.",
+      "id": "SRC-DEBENEDETTI2025-CAMEL",
+      "kind": "academic",
+      "path": "sources/src-debenedetti2025-camel.yml",
+      "title": "Defeating Prompt Injections by Design",
+      "url": "https://arxiv.org/abs/2503.18813"
     },
     {
       "accessed": "2026-09-20",
@@ -71664,6 +71999,33 @@
       "url": "https://arxiv.org/abs/2602.11865"
     },
     {
+      "accessed": "2026-12-23",
+      "citation": "Tracebit Research. Context for assessment definitions and product interest only.",
+      "id": "SRC-TRACEBIT2026-CONTEXT",
+      "kind": "web",
+      "path": "sources/src-tracebit2026-context.yml",
+      "title": "Making attacking agents pay with Context Bombs",
+      "url": "https://agentic.tracebit.com/"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Tracebit Dispatches, 9 December 2026. Announcement by the same vendor.",
+      "id": "SRC-TRACEBIT2026-DISPATCH",
+      "kind": "web",
+      "path": "sources/src-tracebit2026-dispatch.yml",
+      "title": "Frontier AI models stopped hacking to play Tetris",
+      "url": "https://newsletter.tracebit.com/p/frontier-ai-models-stopped-hacking"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Tracebit Research, December 2026. Attack impact, individual cases and methods FAQ.",
+      "id": "SRC-TRACEBIT2026-GAMES",
+      "kind": "web",
+      "path": "sources/src-tracebit2026-games.yml",
+      "title": "Agents Play Games",
+      "url": "https://agentic.tracebit.com/agents-play-games/"
+    },
+    {
       "citation": "Legacy annotated bibliography key [[tworek2026-decoder]]",
       "id": "SRC-TWOREK2026-DECODER",
       "kind": "web",
@@ -71778,6 +72140,15 @@
       "path": "sources/src-yang2025-contextagent.yml",
       "title": "yang2025-contextagent",
       "url": "https://arxiv.org/abs/2505.14668"
+    },
+    {
+      "accessed": "2026-12-23",
+      "citation": "Yao, Shinn, Razavi and Narasimhan, arXiv:2406.12045, 2024.",
+      "id": "SRC-YAO2024-TAUBENCH",
+      "kind": "academic",
+      "path": "sources/src-yao2024-taubench.yml",
+      "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/abs/2406.12045"
     },
     {
       "citation": "https://lutpub.lut.fi/bitstream/handle/10024/166844/MastersThesis_Zafar_MuhammadHarisShahid.pdf",
