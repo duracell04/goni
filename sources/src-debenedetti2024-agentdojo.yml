@@ -1,0 +1,6 @@
+id: SRC-DEBENEDETTI2024-AGENTDOJO
+title: "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents"
+kind: academic
+citation: "Debenedetti et al. NeurIPS 2024, Datasets and Benchmarks."
+url: https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html
+accessed: '2026-12-23'
