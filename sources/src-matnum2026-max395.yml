@@ -1,0 +1,8 @@
+id: SRC-MATNUM2026-MAX395
+title: "Local LLM Benchmark Suite on Ryzen AI Max+ 395"
+kind: repository
+citation: "Matias Nummenpää. matnum/local-llm-benchmarks. README and results/consolidated.csv, runs run-20261022-2042 and run-20261022-2124."
+url: https://github.com/matnum/local-llm-benchmarks/blob/b470039117be64ba12ec4794af1d05eb9245ff8d/results/consolidated.csv
+revision: "b470039117be64ba12ec4794af1d05eb9245ff8d"
+accessed: "2026-12-29"
+notes: "Third-party single-machine llama.cpp results. The MXFP4 generation and prompt metrics refer to a separate 128 GB reference system."

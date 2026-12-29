@@ -10,6 +10,8 @@ domains:
 aliases: []
 relations:
 - type: synthesizes
+  target: EVID-AGENTPOD-20261229
+- type: synthesizes
   target: GONI-SYNTHESIS-359AC0528015
 sources: []
 artifacts: []
@@ -28,6 +30,7 @@ legacy:
 
 - TECH-INTEL-RULES.md
 - competitors/
+- [AgentPod due diligence · 29 December 2026](../evidence/evid-agentpod-20261229.md)
 - competitors/openclaw.md
 - competitors/umbrel.md
 - competitors/picoclaw.md
