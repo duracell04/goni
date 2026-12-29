@@ -27,5 +27,6 @@ legacy:
 - OpenClaw: local-run personal assistant + skills ecosystem. [6]
 - NanoClaw: reaction to OpenClaw risk posture; containerized. [7]
 - nanobot: ultra-lightweight Clawdbot-inspired alternative. [8]
+- [AgentPod](../evidence/evid-agentpod-20261229.md) pairs a desktop assistant with a dedicated home computer for scheduled work. Pre-launch as of 29 December 2026.
 
 Goni wedge: governed delegation + receipts-first + explicit network gating by design. [1]

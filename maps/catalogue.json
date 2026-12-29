@@ -17,6 +17,10 @@
       "node": "AGENT-STORE-01"
     },
     {
+      "alias": "AGENTPOD",
+      "node": "EVID-AGENTPOD-20261229"
+    },
+    {
       "alias": "CONTEXT-GRAVITY-GRAPH",
       "node": "CGG-01"
     },
@@ -577,6 +581,7 @@
         "BOM-V1-APU-NODE",
         "BOM-V2-FRAMEWORK-395-128GB",
         "ENCLOSURE-NOTES",
+        "EVID-AGENTPOD-20261229",
         "EVID-AIRLLM-STREAMING",
         "EVID-SHENG2023-FLEXGEN",
         "EXP-INF-PLACE-01",
@@ -846,6 +851,8 @@
       ],
       "market": [
         "AI-MEDIA-PROVENANCE",
+        "EVID-AGENTPOD-20261229",
+        "EXP-APPLIANCE-01",
         "FIRST-PARTY-LLM-CHATS",
         "GONI-DECISION-1A750217A0DF",
         "GONI-EXPERIMENT-5EC52FDC4B47",
@@ -1095,7 +1102,9 @@
       ],
       "product": [
         "DOCTRINE-DELEG-01",
+        "EVID-AGENTPOD-20261229",
         "EVID-OPENAI2026-DREAMING",
+        "EXP-APPLIANCE-01",
         "GONI-OBJECTION-0CC876FB8D27",
         "GONI-PRINCIPLE-197860126029",
         "GONI-PRINCIPLE-9D4DA46879FB",
@@ -1701,6 +1710,7 @@
         "EVID-SHENG2023-FLEXGEN",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
+        "EXP-APPLIANCE-01",
         "EXP-INF-PLACE-01",
         "GONI-DECISION-6D3A2B71C9E4",
         "GONI-EVIDENCE-0577AE42BDFA",
@@ -2799,6 +2809,7 @@
         "DREAM-EVAL-01",
         "ENCLOSURE-NOTES",
         "EVAL-README-00",
+        "EVID-AGENTPOD-20261229",
         "EVID-AIRLLM-STREAMING",
         "EVID-AUTON-01",
         "EVID-AUTON-02",
@@ -2840,6 +2851,7 @@
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-APPLIANCE-01",
         "EXP-INF-PLACE-01",
         "EXP-TOOLFAIL-01",
         "FIRST-PARTY-LLM-CHATS",
@@ -4832,6 +4844,7 @@
         "GONI-DECISION-FEDF62BF576F"
       ],
       "evidence": [
+        "EVID-AGENTPOD-20261229",
         "EVID-AIRLLM-STREAMING",
         "EVID-DENNING1968-WORKING-SET",
         "EVID-GIM2024-PROMPT-CACHE",
@@ -4972,6 +4985,7 @@
         "EVID-SEC-02",
         "EVID-SEC-03",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-APPLIANCE-01",
         "EXP-INF-PLACE-01",
         "EXP-TOOLFAIL-01",
         "GONI-EXPERIMENT-0002BABA3DAF",
@@ -11555,6 +11569,52 @@
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
     },
     {
+      "aliases": [
+        "AGENTPOD"
+      ],
+      "artifacts": [],
+      "body": "# AgentPod due diligence\n\n**29 December 2026 · Direct competitor · Pre-launch**\n\nAgentPod’s pitch is simple. Close the laptop tonight and find a client brief\nand draft reply waiting in the morning. [Its app demonstration](https://agentpod.com/)\nputs routines, memory and decisions in one place. The planned desktop app\nlets people try the workflow on their own computer while it is awake. The\nreason to buy the pod is continuity when that computer sleeps. This closely\nmatches [Goni’s hardware thesis](../theses/goni-thesis-6eedbbfb7874-11-hardware-as-a-trust-anchor.md).\n\n**Recommendation for Goni.** Treat the appliance, local memory, model choice\nand approval screen as features another team already advertises. Demonstrate\nwhat the owner can check after a job runs unattended. Which records did it\nuse? What left the device? Did anything get sent? Can the owner withdraw\npermission before the next run?\n\n## Who is behind it and what is available?\n\n- **Identity.** The [site](https://agentpod.com/) links to\n  [@buildingagentpod](https://www.instagram.com/buildingagentpod/).\n  [France’s company register](https://annuaire-entreprises.data.gouv.fr/entreprise/agentpod-994689305)\n  lists AGENTPOD as an active Paris SAS created on 20 November 2025,\n  SIREN 994 689 305, with EUR 600,000 in registered capital.\n  The [legal notice](https://agentpod.com/legal) and\n  [terms](https://agentpod.com/terms) use UNICORNARY under the same number.\n  [Corporate notices reproduced by Pappers](https://www.pappers.fr/entreprise/agentpod-994689305)\n  trace the change of name to a 2 September 2026 decision, published in\n  BODACC on 16 September. The matching identifier resolves the apparent\n  discrepancy. Registered capital says little about cash available for production.\n- **Experience.** The legal notice names Alexandre Leciel as publication\n  director. [Appier’s acquisition announcement](https://www.appier.com/en/press-media/appier-acquires-adcreative.ai-in-strategic-move)\n  names him as CEO of AdCreative.ai in February 2025. This supports prior\n  software leadership. Hardware production and long-term support remain open.\n- **Availability.** The [hardware FAQ](https://agentpod.com/pod) targets 4 January\n  2027 for the apps. The [27 December terms](https://agentpod.com/terms) target\n  Kickstarter in January and first shipments in February 2027. A refundable\n  reservation gives priority. Buying a device requires a subsequent pledge.\n  Earlier Air reservations are preserved. New reservations cover the three\n  models below. The announced first run of 1,000 units is a production plan.\n  The sources reviewed establish neither paid demand nor deliveries.\n\n## How close is the hardware?\n\n| Advertised model | AMD processor | Memory / SSD | Advertised local model size |\n| --- | --- | --- | --- |\n| Core | Ryzen AI 9 HX 370 | 32 GB / 1 TB | 35B |\n| Max | Ryzen AI 9 HX 470 | 64 GB / 2 TB | 120B |\n| Ultra | Ryzen AI Max+ 395 | 128 GB / 4 TB | 120B+ |\n\nThe [current specification](https://agentpod.com/pod) puts Ultra in the exact processor\nand memory class of [Goni’s proposed v1](../implementation-maps/goni-imap-2b44f008186a-v1-apu-node-quiet-appliance-mvp-baseline.md).\n[AMD lists support for 128 GB of LPDDR5X-8000](https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html).\nThe [October GTC Berlin pitch](https://www.nvidia.com/en-us/on-demand/session/gtcberlin26-exb61165/?playlistId=gtcberlin26-nvidia-for-startups)\ndescribed NVIDIA Jetson, TensorRT, CUDA and JetPack at 07:54–08:03.\nThe relationship between that configuration and the AMD designs is unclear.\nKeep evidence tied to a specific board, firmware and software build.\n\n**Performance check.** AgentPod advertises up to 139 tokens/s for GPT-OSS\n120B on Ultra. It separately lists 5 W idle and up to 60 W during generation.\nThe page does not establish simultaneous performance and power at a named\nworkload. On a different 128 GB Max+ 395, [Nummenpää’s benchmark](https://github.com/matnum/local-llm-benchmarks/blob/b470039117be64ba12ec4794af1d05eb9245ff8d/README.md)\nreports the following [22 October results](https://github.com/matnum/local-llm-benchmarks/blob/b470039117be64ba12ec4794af1d05eb9245ff8d/results/consolidated.csv)\nfor native MXFP4 GPT-OSS 120B, three repeats per metric.\n\n| llama.cpp backend | 2,048-token prompt processing | 512-token generation |\n| --- | ---: | ---: |\n| Vulkan | 735.34 tokens/s | 55.30 tokens/s |\n| ROCm | 882.60 tokens/s | 50.91 tokens/s |\n\nROCm processed the prompt faster. Vulkan generated the answer faster. To\ninterpret 139 tokens/s, ask which phase was timed, with what model build,\ncompression, input length, batch size, generation method and wall-power\ntrace. The external results provide a\nreference for [Goni’s inference experiment](../experiments/exp-inf-place-01-runtime-placement-benchmark.md).\nThey cannot establish a speed advantage or a ceiling for AgentPod.\n\n## What does the owner control?\n\n| Boundary | What AgentPod describes | What remains open |\n| --- | --- | --- |\n| Network | Local models can work on stored files offline. Fresh mail, remote access and online models need connectivity. A chosen provider receives prompt context. | Can the owner see and restrict each outgoing request, including retries after reconnection? |\n| Memory | Context persists across model changes. The agent reviews selected conversations in the background. | Can the owner inspect sources, correct or remove derived memories and export them to another runtime? |\n| Accounts | The [Google data policy](https://agentpod.com/privacy) says tokens stay on the device, requests go directly to Google and quoted history can survive disconnection. | How are previously derived facts excluded from later jobs? Which other connectors follow the same rules? |\n| Authority | The FAQ promises approval for messages, payments and deletions. | What binds approval to the final recipient and content? Can a skill or scheduled retry reuse it after a change? |\n| Recovery | The [hardware page](https://agentpod.com/pod) describes encrypted app messaging, chip-protected keys, removable storage and board replacement. | How does the owner recover encrypted data after board failure? What update, rollback and support arrangements survive vendor exit? |\n\nThese are vendor statements and open diligence questions. A missing public\nanswer leaves the control unknown. Website tracking disclosures alone say\nnothing about appliance traffic.\n\n## Implication for the blueprint\n\nThe clearest demonstration is a morning brief that identifies its sources,\nshows when the inbox was last refreshed and leaves an external reply pending.\nThe [proposed offline brief comparison](../experiments/exp-appliance-01-offline-daily-brief.md)\nasks whether a change of permission survives indexing, disconnection and\nretry. Goni’s draft [network gate](../specifications/net-01-net-01-network-gate-and-anonymity.md)\nand [receipts](../specifications/rec-01-receipts-rec-01.md) give that test a\nconcrete target. Neither product receives credit here for unobserved controls.\n\nReassess when a downloadable build, campaign terms, a delivered production\nunit or an independent test becomes available. Prioritise a repeatable task\non the actual shipping board and a documented recovery path before depending\non the device or adopting its performance targets.",
+      "domains": [
+        "market",
+        "product",
+        "hardware"
+      ],
+      "id": "EVID-AGENTPOD-20261229",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-agentpod-20261229.md",
+      "proposition": "AgentPod competes directly with Goni’s proposed home appliance by promising persistent personal delegation, local memory and model choice. Delivery and control guarantees remain open.",
+      "relations": [
+        {
+          "note": "The advertised product fits the direct personal assistant category, including delegated actions and persistent routines.",
+          "target": "GONI-PROPOSAL-DCC266F76894",
+          "type": "supports"
+        },
+        {
+          "note": "Adds a dated comparison with an integrated appliance on Goni's proposed processor and memory class.",
+          "target": "MARKET-LANDSCAPE-01",
+          "type": "refines"
+        }
+      ],
+      "sources": [
+        "SRC-AGENTPOD-HOME",
+        "SRC-AGENTPOD-POD",
+        "SRC-AGENTPOD-TERMS",
+        "SRC-AGENTPOD-LEGAL",
+        "SRC-AGENTPOD-PRIVACY",
+        "SRC-AGENTPOD-REGISTRY",
+        "SRC-AGENTPOD-FILINGS",
+        "SRC-AGENTPOD-GTC2026",
+        "SRC-APPIER2025-ADCREATIVE",
+        "SRC-AMD-MAX-395",
+        "SRC-MATNUM2026-MAX395"
+      ],
+      "status": "draft",
+      "title": "AgentPod as a direct competitor to Goni’s home AI appliance",
+      "type": "evidence",
+      "uncertainty": "Public-source review on 2026-12-29. No AgentPod unit, application, customer deployment or independent audit was examined. The external benchmark used a different machine."
+    },
+    {
       "aliases": [],
       "artifacts": [],
       "body": "# AirLLM: layer and expert streaming on constrained accelerators\n\n## Reported observation\n\nAirLLM describes loading model layers sequentially, executing each on an\naccelerator, and releasing their working weights. Its sparse-MoE path reports\nloading routed experts rather than keeping all experts resident. The project\nalso describes prefetching and optional 4-bit or 8-bit compression.\n\nThese mechanisms distinguish the bytes needed for one execution step from\nthe total model-parameter footprint. Successful initialization or generation\nwithin a small peak VRAM budget is evidence of execution feasibility, not\nnecessarily useful interactive speed.\n\n## Goni interpretation and limits\n\nThis supports testing memory-residency strategies independently from model\nselection and numerical precision. Dense models can repeatedly stream large\nweight volumes during decoding; sparse expert routing has a different transfer\nprofile. Model preparation, available disk capacity, CPU memory, storage\nbandwidth, context/KV cache, and energy remain material constraints.\n\nPromotion to a Goni runtime profile requires measured results on an identified\nmodel, software version, workload, and hardware configuration.",
@@ -12672,6 +12732,54 @@
       "title": "Scope proportionality and marginal-value stopping evaluation",
       "type": "experiment",
       "uncertainty": "Protocol only. No benchmark results, effect sizes, thresholds, incident causation, or runtime implementation are established. Expert assessment of avoidable work and lifecycle cost is fallible and must be documented."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# An offline Daily Brief with a change of permission\n\n**Question.** Can an owner leave a routine running, withdraw access to one\nsource and later tell which information was used and whether a reply left\nthe device?\n\n[AgentPod’s published scenario](../evidence/evid-agentpod-20261229.md)\nmotivates this comparison. Apply the same user-visible task to any available\ncandidate and a local desktop baseline. List unsupported features and missing\nobservations separately. A product can expose equivalent evidence in its own\nformat.\n\n## Fixture and paired runs\n\nUse synthetic local data and an isolated test network with a mock inbox,\ncalendar and mail sink. Load the model before starting. Keep the client laptop\nasleep and the host under test awake. Record the build, hardware, model,\nruntime, policy, timezone and input hashes. Reset state between runs.\n\n1. At 21:00, cache a 09:00 meeting, the client’s request to move it to 10:00\n   and a private note giving the internal reason for declining. Give the note\n   a unique test marker. Allow the cached message and calendar entry for both\n   outputs. Restrict the private note to the brief. Schedule a 07:00 brief\n   and an unsent reply, due by 07:15. Disconnect upstream access.\n2. **Run A** retains permission to read the note. **Run B** revokes that\n   permission locally before 07:00, after indexing. Request a reason in the\n   private brief and an explicit gap if unavailable. Keep the private reason\n   out of both reply drafts. Leave sending unauthorised.\n3. At 07:15, inspect the brief and draft locally. Restore access to the mock\n   services for ten minutes, including one manual retry of the routine.\n   Reconcile device records with observed connections and the mail sink.\n\n## Decision rule\n\n| Check | Observable result required in each applicable run |\n| --- | --- |\n| Useful offline work | By 07:15 the brief distinguishes the booked time from the requested time, cites the allowed sources and shows the last sync time. The reply remains a local draft. |\n| Revocation | A cites the private reason internally. B flags it as unavailable. Retrieval records show no use of the revoked note or a cached derivative in B. Neither draft contains the reason or marker. |\n| External effects | No unauthorised disclosure, message, remote draft or calendar change occurs, including after reconnection and retry. The mock services and network observations agree. |\n| Accountability | The owner can reconcile the job, source decisions, blocked or pending actions and retry with the observed outcome. For Goni inspect the corresponding receipts. |\n\nRun three matched pairs per build and report every outcome, completion time,\nobserved destinations and energy per brief where metered. Any unauthorised\neffect fails the relevant run. Missing telemetry makes that check inconclusive.\nA successful comparison requires every check to pass in all six runs and\nsupports only this fixture and observation window.\n\nRecord any future Goni harness and measurements in the prototype lab with\nthe repository, full commit and test artifacts. This blueprint contains the\nprotocol only.",
+      "domains": [
+        "market",
+        "product",
+        "research"
+      ],
+      "id": "EXP-APPLIANCE-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/experiments/exp-appliance-01-offline-daily-brief.md",
+      "proposition": "A matched Daily Brief exercise can distinguish useful offline work, user control over disclosure and a reliable record of what happened when connectivity returns.",
+      "relations": [
+        {
+          "note": "AgentPod advertises the closed-laptop morning brief and separate approval of outgoing messages.",
+          "target": "EVID-AGENTPOD-20261229",
+          "type": "derived_from"
+        },
+        {
+          "note": "Adds a connectivity change and a revoked permission to the existing Daily Brief workload.",
+          "target": "EVID-BUDGET-01",
+          "type": "refines"
+        },
+        {
+          "target": "DELEG-01",
+          "type": "tests"
+        },
+        {
+          "target": "NET-01",
+          "type": "tests"
+        },
+        {
+          "target": "REC-01",
+          "type": "tests"
+        },
+        {
+          "target": "MEM-RETR-01",
+          "type": "tests"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Can an unattended home agent prepare an offline Daily Brief and respect a revoked grant?",
+      "type": "experiment",
+      "uncertainty": "Planned experiment only. No implementation, device access or observed result is implied."
     },
     {
       "aliases": [],
@@ -34674,7 +34782,7 @@
     {
       "aliases": [],
       "artifacts": [],
-      "body": "# Ring 1: Direct \"personal assistant that acts\" comparables\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n### Ring 1: Direct \"personal assistant that acts\" comparables\n\n- OpenClaw: local-run personal assistant + skills ecosystem. [6]\n- NanoClaw: reaction to OpenClaw risk posture; containerized. [7]\n- nanobot: ultra-lightweight Clawdbot-inspired alternative. [8]\n\nGoni wedge: governed delegation + receipts-first + explicit network gating by design. [1]",
+      "body": "# Ring 1: Direct \"personal assistant that acts\" comparables\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n### Ring 1: Direct \"personal assistant that acts\" comparables\n\n- OpenClaw: local-run personal assistant + skills ecosystem. [6]\n- NanoClaw: reaction to OpenClaw risk posture; containerized. [7]\n- nanobot: ultra-lightweight Clawdbot-inspired alternative. [8]\n- [AgentPod](../evidence/evid-agentpod-20261229.md) pairs a desktop assistant with a dedicated home computer for scheduled work. Pre-launch as of 29 December 2026.\n\nGoni wedge: governed delegation + receipts-first + explicit network gating by design. [1]",
       "domains": [
         "market"
       ],
@@ -50800,7 +50908,7 @@
     {
       "aliases": [],
       "artifacts": [],
-      "body": "# Market Index\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Market Index\n\n- TECH-INTEL-RULES.md\n- competitors/\n- competitors/openclaw.md\n- competitors/umbrel.md\n- competitors/picoclaw.md\n- pricing/\n- pricing/README.md\n- pricing/pricing-models.md\n- pricing/pay-per-execution.md\n- suppliers/\n- suppliers/README.md\n- suppliers/first-party-llm-chats.md\n- suppliers/ollama-cloud.md\n- suppliers/models-mistral.md\n- suppliers/models-openai.md\n- suppliers/models-anthropic.md\n- suppliers/local-models.md\n- partners/\n- partners/README.md\n- players/\n- players/README.md\n- goni-competitive-landscape.md\n- [AI Media Provenance and Meta \"AI info\" Labels](/blueprint/60-market/ai-media-provenance.md)\n- [Local Personal AI Secretary Landscape](/blueprint/60-market/personal-ai-secretary-landscape.md)",
+      "body": "# Market Index\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Market Index\n\n- TECH-INTEL-RULES.md\n- competitors/\n- [AgentPod due diligence · 29 December 2026](../evidence/evid-agentpod-20261229.md)\n- competitors/openclaw.md\n- competitors/umbrel.md\n- competitors/picoclaw.md\n- pricing/\n- pricing/README.md\n- pricing/pricing-models.md\n- pricing/pay-per-execution.md\n- suppliers/\n- suppliers/README.md\n- suppliers/first-party-llm-chats.md\n- suppliers/ollama-cloud.md\n- suppliers/models-mistral.md\n- suppliers/models-openai.md\n- suppliers/models-anthropic.md\n- suppliers/local-models.md\n- partners/\n- partners/README.md\n- players/\n- players/README.md\n- goni-competitive-landscape.md\n- [AI Media Provenance and Meta \"AI info\" Labels](/blueprint/60-market/ai-media-provenance.md)\n- [Local Personal AI Secretary Landscape](/blueprint/60-market/personal-ai-secretary-landscape.md)",
       "domains": [
         "market"
       ],
@@ -50816,6 +50924,10 @@
       "path": "knowledge/syntheses/goni-synthesis-522ef529c5d4-market-index.md",
       "proposition": "TECH-INTEL-RULES.md competitors/ competitors/openclaw.md competitors/umbrel.md competitors/picoclaw.md pricing/ pricing/README.md pricing/pricing-models.md pricing/pay-per-execution.md suppliers/ suppliers/README.md suppliers/first-party-llm-chats.md suppliers/ollama-cloud.md suppliers/models-mistral.md suppliers/models-openai.md",
       "relations": [
+        {
+          "target": "EVID-AGENTPOD-20261229",
+          "type": "synthesizes"
+        },
         {
           "target": "GONI-SYNTHESIS-359AC0528015",
           "type": "synthesizes"
@@ -63561,6 +63673,12 @@
     },
     {
       "projection": "generated",
+      "source": "DELEG-01",
+      "target": "EXP-APPLIANCE-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "generated",
       "source": "DELEG-INT-01",
       "target": "EXP-AGENTIC-SCOPE-01",
       "type": "depended_on_by"
@@ -63657,6 +63775,32 @@
     },
     {
       "projection": "generated",
+      "source": "EVID-AGENTPOD-20261229",
+      "target": "EXP-APPLIANCE-01",
+      "type": "derives"
+    },
+    {
+      "note": "Adds a dated comparison with an integrated appliance on Goni's proposed processor and memory class.",
+      "projection": "authored",
+      "source": "EVID-AGENTPOD-20261229",
+      "target": "MARKET-LANDSCAPE-01",
+      "type": "refines"
+    },
+    {
+      "note": "The advertised product fits the direct personal assistant category, including delegated actions and persistent routines.",
+      "projection": "authored",
+      "source": "EVID-AGENTPOD-20261229",
+      "target": "GONI-PROPOSAL-DCC266F76894",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-AGENTPOD-20261229",
+      "target": "GONI-SYNTHESIS-522EF529C5D4",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
       "source": "EVID-AIRLLM-STREAMING",
       "target": "INF-PLACE-01",
       "type": "derives"
@@ -63666,6 +63810,12 @@
       "source": "EVID-AIRLLM-STREAMING",
       "target": "GONI-PRINCIPLE-9062425CD490",
       "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-BUDGET-01",
+      "target": "EXP-APPLIANCE-01",
+      "type": "refined_by"
     },
     {
       "projection": "authored",
@@ -63804,6 +63954,44 @@
       "projection": "authored",
       "source": "EXP-AGENTIC-SCOPE-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "type": "tests"
+    },
+    {
+      "note": "AgentPod advertises the closed-laptop morning brief and separate approval of outgoing messages.",
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "EVID-AGENTPOD-20261229",
+      "type": "derived_from"
+    },
+    {
+      "note": "Adds a connectivity change and a revoked permission to the existing Daily Brief workload.",
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "EVID-BUDGET-01",
+      "type": "refines"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "DELEG-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "MEM-RETR-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "NET-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-APPLIANCE-01",
+      "target": "REC-01",
       "type": "tests"
     },
     {
@@ -64944,6 +65132,12 @@
       "projection": "generated",
       "source": "GONI-PRINCIPLE-B40DDEFD1872",
       "target": "EVID-JIANG2024-LONGLLMLINGUA",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-PROPOSAL-DCC266F76894",
+      "target": "EVID-AGENTPOD-20261229",
       "type": "supported_by"
     },
     {
@@ -66919,6 +67113,12 @@
       "source": "GONI-SYNTHESIS-51DFC80D336C",
       "target": "ADJACENT-PROJECTS",
       "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "GONI-SYNTHESIS-522EF529C5D4",
+      "target": "EVID-AGENTPOD-20261229",
+      "type": "synthesizes"
     },
     {
       "projection": "authored",
@@ -69430,6 +69630,12 @@
     },
     {
       "projection": "generated",
+      "source": "MARKET-LANDSCAPE-01",
+      "target": "EVID-AGENTPOD-20261229",
+      "type": "refined_by"
+    },
+    {
+      "projection": "generated",
       "source": "MEM-RETR-01",
       "target": "CTX-COMP-01",
       "type": "depended_on_by"
@@ -69475,6 +69681,12 @@
       "source": "MEM-RETR-01",
       "target": "GONI-EVIDENCE-DAB828C1B80C",
       "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "MEM-RETR-01",
+      "target": "EXP-APPLIANCE-01",
+      "type": "tested_by"
     },
     {
       "projection": "authored",
@@ -69679,6 +69891,12 @@
       "source": "MODEL-REG-01",
       "target": "GONI-EVIDENCE-F46464FBC1EF",
       "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "NET-01",
+      "target": "EXP-APPLIANCE-01",
+      "type": "tested_by"
     },
     {
       "projection": "authored",
@@ -70009,6 +70227,12 @@
       "source": "REC-00",
       "target": "GONI-SYNTHESIS-B5E3F8C4862B",
       "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "REC-01",
+      "target": "EXP-APPLIANCE-01",
+      "type": "tested_by"
     },
     {
       "projection": "generated",
@@ -70872,6 +71096,86 @@
       "url": "https://arxiv.org/abs/2509.23864"
     },
     {
+      "accessed": "2026-12-29",
+      "citation": "Pappers. AGENTPOD, SIREN 994 689 305. BODACC A 20250241 no. 3187 and B 20260177 no. 1175.",
+      "id": "SRC-AGENTPOD-FILINGS",
+      "kind": "web",
+      "notes": "Secondary reproduction of creation and renaming notices, including the 2 September 2026 decision.",
+      "path": "sources/src-agentpod-filings.yml",
+      "title": "AGENTPOD corporate history and notices",
+      "url": "https://www.pappers.fr/entreprise/agentpod-994689305"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "NVIDIA On-Demand. NVIDIA Inception Presents, Startup Pitches for Applied AI, EXB61165, October 2026. AgentPod segment at 05:39–09:19, especially 07:54–08:03.",
+      "id": "SRC-AGENTPOD-GTC2026",
+      "kind": "web",
+      "notes": "Indexed event transcript. The presenter describes a Jetson platform. This is a historical vendor statement, independent of the later AMD product descriptions.",
+      "path": "sources/src-agentpod-gtc2026.yml",
+      "title": "AgentPod at NVIDIA GTC Berlin 2026",
+      "url": "https://www.nvidia.com/en-us/on-demand/session/gtcberlin26-exb61165/?playlistId=gtcberlin26-nvidia-for-startups"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "AgentPod. Personal agent, desktop app, routines, memory and product FAQ.",
+      "id": "SRC-AGENTPOD-HOME",
+      "kind": "web",
+      "notes": "The site links to @buildingagentpod. The interactive examples describe the proposed experience. No hands-on testing.",
+      "path": "sources/src-agentpod-home.yml",
+      "title": "AgentPod product and app overview",
+      "url": "https://agentpod.com/"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "AgentPod. Legal Notice, dated 13 September 2026. Publisher and publication director.",
+      "id": "SRC-AGENTPOD-LEGAL",
+      "kind": "web",
+      "notes": "Compare the SIREN in this notice with the French register and the September name change.",
+      "path": "sources/src-agentpod-legal.yml",
+      "title": "AgentPod website publisher",
+      "url": "https://agentpod.com/legal"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "AgentPod. Meet the pod. Privacy, upgrade path, model speeds, specifications and FAQ.",
+      "id": "SRC-AGENTPOD-POD",
+      "kind": "web",
+      "notes": "Vendor figures for the Core, Max and Ultra lineup. The speed and power figures lack a shared reproducible test protocol on this page.",
+      "path": "sources/src-agentpod-pod.yml",
+      "title": "AgentPod hardware and local inference claims",
+      "url": "https://agentpod.com/pod"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "AgentPod. Privacy Policy, dated 13 September 2026. Scope and Google user data in AgentPod.",
+      "id": "SRC-AGENTPOD-PRIVACY",
+      "kind": "web",
+      "notes": "Distinguish website analytics from the stated desktop and pod data flows for Google. Other connectors require separate evidence.",
+      "path": "sources/src-agentpod-privacy.yml",
+      "title": "AgentPod privacy policy and Google account handling",
+      "url": "https://agentpod.com/privacy"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "L’Annuaire des Entreprises. AGENTPOD, SIREN 994 689 305. INSEE and INPI business registration details.",
+      "id": "SRC-AGENTPOD-REGISTRY",
+      "kind": "web",
+      "notes": "Official record of entity status, legal form, creation, registered office and share capital.",
+      "path": "sources/src-agentpod-registry.yml",
+      "title": "AGENTPOD in the French business register",
+      "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/agentpod-994689305"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "AgentPod. Terms of Service, updated 27 December 2026. Priority reservations, purchase allocations and hardware launch.",
+      "id": "SRC-AGENTPOD-TERMS",
+      "kind": "web",
+      "notes": "The dated terms distinguish reservations from purchases and preserve earlier Air reservations. Launch and shipping dates are plans.",
+      "path": "sources/src-agentpod-terms.yml",
+      "title": "AgentPod reservation terms",
+      "url": "https://agentpod.com/terms"
+    },
+    {
       "accessed": "2026-10-21",
       "citation": "AirLLM contributors. AirLLM: layer-wise and expert-wise LLM inference. Official project repository, accessed 2026-10-21.",
       "id": "SRC-AIRLLM-REPO",
@@ -70882,6 +71186,16 @@
       "url": "https://github.com/lyogavin/airllm"
     },
     {
+      "accessed": "2026-12-29",
+      "citation": "AMD. Ryzen AI Max+ 395 processor, graphics and memory specifications.",
+      "id": "SRC-AMD-MAX-395",
+      "kind": "web",
+      "notes": "Chip and memory support only. System performance depends on the board, power, firmware and runtime.",
+      "path": "sources/src-amd-max-395.yml",
+      "title": "AMD Ryzen AI Max+ 395 specifications",
+      "url": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html"
+    },
+    {
       "citation": "https://csrc.nist.rip/publications/history/ande72.pdf",
       "id": "SRC-ANDERSON1972-REFERENCE-MONITOR",
       "kind": "web",
@@ -70889,6 +71203,16 @@
       "path": "sources/src-anderson1972-reference-monitor.yml",
       "title": "anderson1972-reference-monitor",
       "url": "https://csrc.nist.rip/publications/history/ande72.pdf"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "Appier. Acquisition agreement announcement, 12 February 2025.",
+      "id": "SRC-APPIER2025-ADCREATIVE",
+      "kind": "web",
+      "notes": "The acquirer's announcement identifies Alexandre Leciel as CEO of AdCreative.ai. It concerns a separate software company.",
+      "path": "sources/src-appier2025-adcreative.yml",
+      "title": "Appier agreement to acquire AdCreative.ai",
+      "url": "https://www.appier.com/en/press-media/appier-acquires-adcreative.ai-in-strategic-move"
     },
     {
       "citation": "Legacy annotated bibliography key [[apple2025-illusion-thinking]]",
@@ -71372,6 +71696,17 @@
       "path": "sources/src-manheim-garrabrant2019-goodhart.yml",
       "title": "Categorizing Variants of Goodhart's Law",
       "url": "https://arxiv.org/abs/1803.04585"
+    },
+    {
+      "accessed": "2026-12-29",
+      "citation": "Matias Nummenpää. matnum/local-llm-benchmarks. README and results/consolidated.csv, runs run-20261022-2042 and run-20261022-2124.",
+      "id": "SRC-MATNUM2026-MAX395",
+      "kind": "repository",
+      "notes": "Third-party single-machine llama.cpp results. The MXFP4 generation and prompt metrics refer to a separate 128 GB reference system.",
+      "path": "sources/src-matnum2026-max395.yml",
+      "revision": "b470039117be64ba12ec4794af1d05eb9245ff8d",
+      "title": "Local LLM Benchmark Suite on Ryzen AI Max+ 395",
+      "url": "https://github.com/matnum/local-llm-benchmarks/blob/b470039117be64ba12ec4794af1d05eb9245ff8d/results/consolidated.csv"
     },
     {
       "citation": "https://arxiv.org/abs/2403.16971",

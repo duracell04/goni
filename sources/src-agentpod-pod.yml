@@ -1,0 +1,7 @@
+id: SRC-AGENTPOD-POD
+title: "AgentPod hardware and local inference claims"
+kind: web
+citation: "AgentPod. Meet the pod. Privacy, upgrade path, model speeds, specifications and FAQ."
+url: https://agentpod.com/pod
+accessed: "2026-12-29"
+notes: "Vendor figures for the Core, Max and Ultra lineup. The speed and power figures lack a shared reproducible test protocol on this page."
