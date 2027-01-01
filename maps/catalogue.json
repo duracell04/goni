@@ -12479,16 +12479,16 @@
       "proposition": "Existing systems cover different stages of a contribution, from signing and review to choosing a branch or recognising work.",
       "relations": [
         {
-          "type": "supports",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "PROP-OSS-02"
+          "target": "PROP-OSS-02",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "PROP-OSS-04"
+          "target": "PROP-OSS-04",
+          "type": "supports"
         }
       ],
       "sources": [
@@ -12527,12 +12527,12 @@
       "proposition": "Published systems offer ways to inspect repository policy, software production steps or shared records without settling the engineering merit of a patch.",
       "relations": [
         {
-          "type": "supports",
-          "target": "PROP-OSS-04"
+          "target": "PROP-OSS-04",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "supports"
         }
       ],
       "sources": [
@@ -12563,12 +12563,12 @@
       "proposition": "Research on open-source DAOs and voting power gives separate reasons to examine membership, actual influence and who controls apparently distinct voters.",
       "relations": [
         {
-          "type": "supports",
-          "target": "OBJ-OSS-01"
+          "target": "OBJ-OSS-01",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "supports"
         }
       ],
       "sources": [
@@ -12598,12 +12598,12 @@
       "proposition": "Research supports testing automated review on bounded tasks while separately measuring common errors and functional regressions.",
       "relations": [
         {
-          "type": "supports",
-          "target": "OBJ-OSS-01"
+          "target": "OBJ-OSS-01",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "EXP-OSS-01"
+          "target": "EXP-OSS-01",
+          "type": "supports"
         }
       ],
       "sources": [
@@ -12632,12 +12632,12 @@
       "proposition": "Studies of contributor acknowledgement and issue bounties give distinct reasons to evaluate visible credit and the effect of incentives separately.",
       "relations": [
         {
-          "type": "supports",
-          "target": "PROP-OSS-02"
+          "target": "PROP-OSS-02",
+          "type": "supports"
         },
         {
-          "type": "supports",
-          "target": "PROP-OSS-03"
+          "target": "PROP-OSS-03",
+          "type": "supports"
         }
       ],
       "sources": [
@@ -12975,24 +12975,24 @@
       "proposition": "A read-only replay could compare staged acceptance decisions, independently varied reviewer panels, attribution rules and ledger choices on matched cases.",
       "relations": [
         {
-          "type": "tests",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "tests"
         },
         {
-          "type": "tests",
-          "target": "PROP-OSS-02"
+          "target": "PROP-OSS-02",
+          "type": "tests"
         },
         {
-          "type": "tests",
-          "target": "PROP-OSS-03"
+          "target": "PROP-OSS-03",
+          "type": "tests"
         },
         {
-          "type": "tests",
-          "target": "PROP-OSS-04"
+          "target": "PROP-OSS-04",
+          "type": "tests"
         },
         {
-          "type": "tests",
-          "target": "OBJ-OSS-01"
+          "target": "OBJ-OSS-01",
+          "type": "tests"
         }
       ],
       "sources": [],
@@ -61421,16 +61421,16 @@
       "proposition": "Counting positive evaluations can overstate both the independence of the reviewers and the quality of their evidence.",
       "relations": [
         {
-          "type": "objects_to",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "objects_to"
         },
         {
-          "type": "depends_on",
-          "target": "EVID-OSS-03"
+          "target": "EVID-OSS-03",
+          "type": "depends_on"
         },
         {
-          "type": "depends_on",
-          "target": "EVID-OSS-04"
+          "target": "EVID-OSS-04",
+          "type": "depends_on"
         }
       ],
       "sources": [],
@@ -61841,28 +61841,28 @@
       "proposition": "An open-source community could delegate a narrow class of merges to a policy-controlled executor while retaining authority over objectives, high-impact changes and the rules themselves.",
       "relations": [
         {
-          "type": "refines",
-          "target": "GONI-THESIS-7BFB74017D50"
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "refines"
         },
         {
-          "type": "refines",
-          "target": "GONI-SPEC-EDCF41FBC03B"
+          "target": "GONI-SPEC-EDCF41FBC03B",
+          "type": "refines"
         },
         {
-          "type": "depends_on",
-          "target": "DELEG-INT-01"
+          "target": "DELEG-INT-01",
+          "type": "depends_on"
         },
         {
-          "type": "depends_on",
-          "target": "SPEC-POL-01"
+          "target": "SPEC-POL-01",
+          "type": "depends_on"
         },
         {
-          "type": "depends_on",
-          "target": "TOOL-01"
+          "target": "TOOL-01",
+          "type": "depends_on"
         },
         {
-          "type": "depends_on",
-          "target": "REC-01"
+          "target": "REC-01",
+          "type": "depends_on"
         }
       ],
       "sources": [],
@@ -61887,12 +61887,12 @@
       "proposition": "A project could issue a unique, correctable record for each recognised contributor role, with an optional non-transferable NFT as a public representation.",
       "relations": [
         {
-          "type": "refines",
-          "target": "REC-01"
+          "target": "REC-01",
+          "type": "refines"
         },
         {
-          "type": "depends_on",
-          "target": "GONI-SPEC-67C20FD1E8A7"
+          "target": "GONI-SPEC-67C20FD1E8A7",
+          "type": "depends_on"
         }
       ],
       "sources": [
@@ -61919,12 +61919,12 @@
       "proposition": "A sponsor could fund several categories of contribution and reassess their usefulness before assigning rewards, independently of the merge decision.",
       "relations": [
         {
-          "type": "depends_on",
-          "target": "PROP-OSS-02"
+          "target": "PROP-OSS-02",
+          "type": "depends_on"
         },
         {
-          "type": "refines",
-          "target": "PRINCIPLE-AGENTIC-SCOPE-01"
+          "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+          "type": "refines"
         }
       ],
       "sources": [],
@@ -61950,16 +61950,16 @@
       "proposition": "A shared ledger could anchor selected decisions across organisations once signed Git history and independent receipts leave a specific ordering or settlement dispute unresolved.",
       "relations": [
         {
-          "type": "refines",
-          "target": "GONI-IMAP-A1A90A190EB2"
+          "target": "GONI-IMAP-A1A90A190EB2",
+          "type": "refines"
         },
         {
-          "type": "refines",
-          "target": "GONI-IMAP-ED288DB4EAF5"
+          "target": "GONI-IMAP-ED288DB4EAF5",
+          "type": "refines"
         },
         {
-          "type": "depends_on",
-          "target": "REC-01"
+          "target": "REC-01",
+          "type": "depends_on"
         }
       ],
       "sources": [],
@@ -63134,56 +63134,56 @@
       "proposition": "Open-source projects could share control over an official Git branch while keeping technical assessment, contribution credit and payment independently reviewable.",
       "relations": [
         {
-          "type": "synthesizes",
-          "target": "PROP-OSS-01"
+          "target": "PROP-OSS-01",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "PROP-OSS-02"
+          "target": "PROP-OSS-02",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "PROP-OSS-03"
+          "target": "PROP-OSS-03",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "PROP-OSS-04"
+          "target": "PROP-OSS-04",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "OBJ-OSS-01"
+          "target": "OBJ-OSS-01",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EVID-OSS-01"
+          "target": "EVID-OSS-01",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EVID-OSS-02"
+          "target": "EVID-OSS-02",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EVID-OSS-03"
+          "target": "EVID-OSS-03",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EVID-OSS-04"
+          "target": "EVID-OSS-04",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EVID-OSS-05"
+          "target": "EVID-OSS-05",
+          "type": "synthesizes"
         },
         {
-          "type": "synthesizes",
-          "target": "EXP-OSS-01"
+          "target": "EXP-OSS-01",
+          "type": "synthesizes"
         },
         {
-          "type": "derived_from",
-          "target": "GONI-THESIS-7BFB74017D50"
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "derived_from"
         },
         {
-          "type": "derived_from",
-          "target": "GONI-IMAP-ED288DB4EAF5"
+          "target": "GONI-IMAP-ED288DB4EAF5",
+          "type": "derived_from"
         }
       ],
       "sources": [],
