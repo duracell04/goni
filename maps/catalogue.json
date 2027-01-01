@@ -297,6 +297,7 @@
         "EVID-DESK-01",
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
+        "EVID-OSS-04",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-TOOL-FAILURE-20261124",
         "EXP-AGENTIC-SCOPE-01",
@@ -442,6 +443,7 @@
         "GONI-SYNTHESIS-DF627E719B9D",
         "GONI-SYNTHESIS-E2FB2167D274",
         "PRINCIPLE-AGENTIC-SCOPE-01",
+        "PROP-OSS-01",
         "SKILL-EVAL-01",
         "SKILL-REG-01",
         "SPEC-KERN-01",
@@ -449,10 +451,17 @@
       ],
       "billing": [
         "BILL-01",
-        "BILL-02"
+        "BILL-02",
+        "PROP-OSS-03"
       ],
       "community": [
-        "GONI-PROPOSAL-9D10D978BDC3"
+        "EVID-OSS-01",
+        "EVID-OSS-03",
+        "EVID-OSS-05",
+        "GONI-PROPOSAL-9D10D978BDC3",
+        "PROP-OSS-02",
+        "PROP-OSS-03",
+        "SYN-OSS-01"
       ],
       "crdt": [
         "CRDT-AUDIT-01",
@@ -563,13 +572,26 @@
         "ZCO-01"
       ],
       "evaluation": [
+        "EVID-OSS-04",
         "EVID-TOOL-FAILURE-20261124",
         "EXP-AGENTIC-SCOPE-01",
-        "EXP-TOOLFAIL-01"
+        "EXP-OSS-01",
+        "EXP-TOOLFAIL-01",
+        "OBJ-OSS-01"
       ],
       "governance": [
+        "EVID-OSS-01",
+        "EVID-OSS-02",
+        "EVID-OSS-03",
+        "EVID-OSS-05",
         "EXP-AGENTIC-SCOPE-01",
-        "PRINCIPLE-AGENTIC-SCOPE-01"
+        "OBJ-OSS-01",
+        "PRINCIPLE-AGENTIC-SCOPE-01",
+        "PROP-OSS-01",
+        "PROP-OSS-02",
+        "PROP-OSS-03",
+        "PROP-OSS-04",
+        "SYN-OSS-01"
       ],
       "hardware": [
         "ADR-INDEX-HW",
@@ -1067,7 +1089,8 @@
         "GONI-SPEC-EE5DB5BEFADE",
         "GONI-SPEC-F558CFB6C817",
         "GONI-SPEC-FC72CAAED1BC",
-        "NET-01"
+        "NET-01",
+        "PROP-OSS-04"
       ],
       "policy": [
         "EVID-AUTON-03",
@@ -1091,6 +1114,7 @@
         "GONI-SPEC-E51871F72C7C",
         "GONI-SPEC-F23D7DFBD81D",
         "GONI-SPEC-F58CCAA78BFD",
+        "PROP-OSS-01",
         "SPEC-POL-01"
       ],
       "product": [
@@ -1194,9 +1218,12 @@
         "EVID-LONGCTX-01",
         "EVID-LONGCTX-02",
         "EVID-LONGCTX-03",
+        "EVID-OSS-01",
+        "EVID-OSS-02",
         "EVID-ROUTE-01",
         "EVID-SEC-01",
         "EVID-SEC-03",
+        "EXP-OSS-01",
         "GONI-AGILITY-RULES",
         "GONI-DECISION-018F661C4EFA",
         "GONI-DECISION-05A8056FB235",
@@ -1667,6 +1694,9 @@
         "NONBYPASS-INTEGRATION-METRICS",
         "PERSONAL-TWIN-AUTONOMY-MAP",
         "PLANE-00",
+        "PROP-OSS-01",
+        "PROP-OSS-02",
+        "PROP-OSS-04",
         "REC-00",
         "RECEIPT-SCHEMA",
         "RELATED-PROJECTS",
@@ -1677,6 +1707,7 @@
         "SCHEDULER-SPEC",
         "SCOPE-CONTRACT",
         "SPEC-00",
+        "SYN-OSS-01",
         "SYS-01",
         "THREAT-MODEL"
       ],
@@ -1697,11 +1728,17 @@
         "EVID-LI2021-PREFIX-TUNING",
         "EVID-LI2023-SELECTIVE-CONTEXT",
         "EVID-OPENAI2026-DREAMING",
+        "EVID-OSS-01",
+        "EVID-OSS-02",
+        "EVID-OSS-03",
+        "EVID-OSS-04",
+        "EVID-OSS-05",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
         "EXP-INF-PLACE-01",
+        "EXP-OSS-01",
         "GONI-DECISION-6D3A2B71C9E4",
         "GONI-EVIDENCE-0577AE42BDFA",
         "GONI-EVIDENCE-074976FCCFF9",
@@ -1805,9 +1842,11 @@
         "GONI-SYNTHESIS-D5A359AF7D66",
         "GONI-SYNTHESIS-F0626F7EFE2C",
         "REF-GONIOS-NEIGHBOR-01",
-        "SKILL-EVAL-01"
+        "SKILL-EVAL-01",
+        "SYN-OSS-01"
       ],
       "security": [
+        "EVID-OSS-02",
         "GONI-DECISION-9AF49466170D",
         "GONI-PROPOSAL-05B21F15B3C6",
         "GONI-PROPOSAL-7BFF3F4092F3",
@@ -1817,6 +1856,8 @@
         "GONI-PROPOSAL-CDD41DCB1675",
         "GONI-PROPOSAL-D5CAF2848771",
         "GONI-SYNTHESIS-0DA7F9796947",
+        "OBJ-OSS-01",
+        "PROP-OSS-04",
         "SEC-00",
         "SEC-10",
         "SEC-20"
@@ -1840,6 +1881,7 @@
         "EVID-JIANG2024-LONGLLMLINGUA",
         "EVID-LI2021-PREFIX-TUNING",
         "EVID-LI2023-SELECTIVE-CONTEXT",
+        "EVID-OSS-04",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-ZHENG2024-SGLANG",
         "EXP-INF-PLACE-01",
@@ -2830,6 +2872,11 @@
         "EVID-LONGCTX-02",
         "EVID-LONGCTX-03",
         "EVID-OPENAI2026-DREAMING",
+        "EVID-OSS-01",
+        "EVID-OSS-02",
+        "EVID-OSS-03",
+        "EVID-OSS-04",
+        "EVID-OSS-05",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-ROUTE-01",
         "EVID-SEC-01",
@@ -2841,6 +2888,7 @@
         "EVID-ZHENG2024-SGLANG",
         "EXP-AGENTIC-SCOPE-01",
         "EXP-INF-PLACE-01",
+        "EXP-OSS-01",
         "EXP-TOOLFAIL-01",
         "FIRST-PARTY-LLM-CHATS",
         "FRONT-PANEL-MCU",
@@ -4681,6 +4729,7 @@
         "MODELS-OPENAI",
         "NET-01",
         "NONBYPASS-INTEGRATION-METRICS",
+        "OBJ-OSS-01",
         "OLLAMA-CLOUD",
         "OS-AND-BASE-IMAGE",
         "OS-COMPLETENESS-CHECKLIST",
@@ -4693,6 +4742,10 @@
         "PRICING-MODELS",
         "PRINCIPLE-AGENTIC-SCOPE-01",
         "PRIV-01",
+        "PROP-OSS-01",
+        "PROP-OSS-02",
+        "PROP-OSS-03",
+        "PROP-OSS-04",
         "REC-00",
         "REC-01",
         "RECEIPT-SCHEMA",
@@ -4727,6 +4780,7 @@
         "SS-01",
         "SUB-INDEX-00",
         "SURF-00",
+        "SYN-OSS-01",
         "SYNC-01",
         "SYS-00",
         "SYS-01",
@@ -4843,6 +4897,11 @@
         "EVID-LI2021-PREFIX-TUNING",
         "EVID-LI2023-SELECTIVE-CONTEXT",
         "EVID-OPENAI2026-DREAMING",
+        "EVID-OSS-01",
+        "EVID-OSS-02",
+        "EVID-OSS-03",
+        "EVID-OSS-04",
+        "EVID-OSS-05",
         "EVID-PARK2023-GENERATIVE-AGENTS",
         "EVID-SHENG2023-FLEXGEN",
         "EVID-TOOL-FAILURE-20261124",
@@ -4973,6 +5032,7 @@
         "EVID-SEC-03",
         "EXP-AGENTIC-SCOPE-01",
         "EXP-INF-PLACE-01",
+        "EXP-OSS-01",
         "EXP-TOOLFAIL-01",
         "GONI-EXPERIMENT-0002BABA3DAF",
         "GONI-EXPERIMENT-00E7C79F4A95",
@@ -5498,7 +5558,8 @@
         "GONI-OBJECTION-BD867F03E1CC",
         "GONI-OBJECTION-D6A214F75206",
         "GONI-OBJECTION-D765A0BC3636",
-        "GONI-OBJECTION-EEC5A603DDFE"
+        "GONI-OBJECTION-EEC5A603DDFE",
+        "OBJ-OSS-01"
       ],
       "principle": [
         "AXIOMS-01",
@@ -5715,6 +5776,10 @@
         "PAY-PER-EXECUTION",
         "PERSONAL-AI-SECRETARY-LANDSCAPE",
         "PRICING-MODELS",
+        "PROP-OSS-01",
+        "PROP-OSS-02",
+        "PROP-OSS-03",
+        "PROP-OSS-04",
         "RUNTIME-00",
         "SCOPE-CONTRACT",
         "SEC-00",
@@ -6717,6 +6782,7 @@
         "SOV-AUDIT-01",
         "SPEC-00",
         "SURF-00",
+        "SYN-OSS-01",
         "SYS-00",
         "SYS-01",
         "SYS-02",
@@ -6747,7 +6813,10 @@
         "THESIS-SOVEREIGN-DELEG-OS-01"
       ]
     },
-    "contested": []
+    "contested": [
+      "OBJ-OSS-01",
+      "PROP-OSS-01"
+    ]
   },
   "legacy_routes": [
     {
@@ -12396,6 +12465,194 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Who controls main? A comparison of existing projects\n\n## Reading the comparison\n\nThis targeted review covers the systems raised in the design discussion and two baselines. It uses first-party documentation available by 1 January 2027. Repository links fix a documentation revision where available. Service pages can change. The [academic analysis](../evidence/evid-oss-02-git-and-ledger-research.md) treats research results separately.\n\n| System | Documented mechanism | Question left for Goni |\n| --- | --- | --- |\n| [Git metadata](https://git-scm.com/docs/git-commit) and [signed commits](https://git-scm.com/docs/git-verify-commit) | Author and committer fields can differ. A signature covers the commit under a key. | Who commissioned the work, contributed ideas, controlled the key or authorised this operation? |\n| [GitHub auto-merge](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request) | A repository can merge a pull request once required reviews and checks pass. | What assurance would an external verifier add to this baseline? |\n| [Radicle](https://radicle.dev/guides/protocol) | Peers derive a canonical default branch from delegates’ signed references. The guide illustrates two of three delegates publishing the same commit. | How are delegates chosen, removed and distinguished from technical reviewers? |\n| [Gitopia governance](https://docs.gitopia.com/dao-tutorial/index.html) and [merge flow](https://docs.gitopia.com/pull-request/index.html) | A DAO can require weighted approval to merge. The Git server documentation describes broadcasting the transaction after a successful merge. | What happens when Git changes and the broadcast fails? |\n| [GOSH](https://docs.gosh.sh/on-chain-architecture/organizations-gosh-dao-and-smv/) | A DAO can lock branches and use soft-majority votes on proposals. | Which changes warrant a community decision? |\n| [GitConsensus](https://www.gitconsensus.com/) | A repository configures voting rules. Reactions on a pull request can drive merge or closure. | Can an eligible voter approve only the exact revision reviewed? |\n| [GitPOAP overview](https://docs.gitpoap.io/) and [bot README](https://github.com/gitpoap/gitpoap-bot/blob/d4036d275cd3943cc470fab6867bd444a900f173/README.md) | Qualifying merged pull requests and maintainer nominations can earn contributor recognition. | How can a contributor contest attribution or keep their identity private? |\n| [ERC-5192](https://eips.ethereum.org/EIPS/eip-5192) | An ERC-721 token signals a locked state during which transfers must fail. | Who issues a credential, keeps it locked, corrects it or handles a lost key? |\n| [Tau Ceti, Review and Merging](https://github.com/TauCetiProject/TauCeti/blob/a393eeb37b51ae575c0bb31ba7eb771b79fa3af4/README.md) | Humans direct a Lean mathematics roadmap. Eligible AI reviews and CI admit ordinary changes to a staging queue. Human infrastructure review stays separate. | Which results would transfer to software without a formal proof checker? |\n\n## Interpretation\n\nA project could start with ordinary Git and a protected branch. Radicle addresses shared recognition of the official version. Gitopia and GOSH address collective decision rights. Tau Ceti shows a concrete way to handle routine changes under a bounded rubric. These are different choices a project can evaluate independently.\n\nThe sources provide precedents for parts of the proposal. They leave the combined error rate, participation costs and value of adding a blockchain unresolved. This comparison makes no claim of market uniqueness.",
+      "domains": [
+        "repository",
+        "community",
+        "governance",
+        "research"
+      ],
+      "id": "EVID-OSS-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-oss-01-existing-projects.md",
+      "proposition": "Existing systems cover different stages of a contribution, from signing and review to choosing a branch or recognising work.",
+      "relations": [
+        {
+          "target": "PROP-OSS-01",
+          "type": "supports"
+        },
+        {
+          "target": "PROP-OSS-02",
+          "type": "supports"
+        },
+        {
+          "target": "PROP-OSS-04",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-GIT-COMMIT-IDENTITY",
+        "SRC-GIT-VERIFY-COMMIT",
+        "SRC-GITHUB-AUTOMERGE",
+        "SRC-RADICLE-CANONICAL",
+        "SRC-GITOPIA-DAO",
+        "SRC-GITOPIA-PR",
+        "SRC-GOSH-SMV",
+        "SRC-GITCONSENSUS-VOTES",
+        "SRC-GITPOAP-OVERVIEW",
+        "SRC-GITPOAP-BOT",
+        "SRC-ERC5192-LOCK",
+        "SRC-TAUCETI-REVIEW"
+      ],
+      "status": "draft",
+      "title": "Who controls main? A comparison of existing projects",
+      "type": "evidence",
+      "uncertainty": "First-party descriptions, including two pinned READMEs, establish design precedents only. No availability, security, adoption or completeness audit was performed."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# What a Git policy or blockchain record can establish\n\n## Two ways to examine the same merge\n\nA reviewer asks whether an authorised operator approved revision H under policy P. A second reviewer asks whether an independently run build used H. These questions have different evidence requirements.\n\n| Academic source | Reported contribution | Relevance and limit |\n| --- | --- | --- |\n| [Yelgundhalli et al., NDSS 2025](https://www.ndss-symposium.org/ndss-paper/rethinking-trust-in-forge-based-git-security/) | **gittuf** distributes policy management and records Git reference activity so repository users can check authorisation independently of a hosting service. The paper evaluates Git and Kubernetes histories. | A strong baseline for reconstructing who could update a branch. A permitted change can still contain a defect. |\n| [Torres-Arias et al., USENIX Security 2019](https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias) | **in-toto** connects authorised supply-chain steps with signed records of inputs and outputs. The authors examine 30 historical compromises. | Useful for binding a check to what was actually built. The project still selects tests and trusts the designated actors. |\n| [Kokila et al., ICRDICCT 2025](https://doi.org/10.5220/0013869800004919) | The authors describe Git and CI/CD integration with smart-contract checks and IPFS-backed storage. | Direct precedent for a hybrid version-control architecture. Its evaluation does not establish an advantage for an AI merge panel. |\n| [Alimoglu & Ozturan, 2026](https://doi.org/10.1016/j.bcra.2026.100493) | **AutonomousSoftwareOrg** combines software funding, votes, citations and execution history. The authors report deploying and testing a contract on Bloxberg. | A close organisational precedent. Reconstructing an execution graph leaves open whether a proposed change deserves acceptance. |\n| [Castro & Liskov, OSDI 1999](https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance) | Practical Byzantine fault tolerance addresses state-machine replication under a stated fault model. | Replicas can agree on the order of recorded votes even when the reviewers misjudge a patch. A replication quorum supplies no measured accuracy for an AI reviewer. |\n\n## Interpretation for Goni\n\nThe first comparison for [the ledger proposal](../proposals/prop-oss-04-ledger-boundary.md) is a signed, independently checkable Git history with build records. An additional ledger earns its place if independent organisations need a common record of ordering or settlement and the simpler arrangement leaves a demonstrated dispute unresolved. No comparison ran here.",
+      "domains": [
+        "research",
+        "repository",
+        "security",
+        "governance"
+      ],
+      "id": "EVID-OSS-02",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-oss-02-git-and-ledger-research.md",
+      "proposition": "Published systems offer ways to inspect repository policy, software production steps or shared records without settling the engineering merit of a patch.",
+      "relations": [
+        {
+          "target": "PROP-OSS-04",
+          "type": "supports"
+        },
+        {
+          "target": "PROP-OSS-01",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-YELGUNDHALLI2025-GITTUF",
+        "SRC-TORRESARIAS2019-INTOTO",
+        "SRC-KOKILA2025-GIT",
+        "SRC-ALIMOGLU2026-SOFTWARE-ORG",
+        "SRC-CASTRO1999-PBFT"
+      ],
+      "status": "draft",
+      "title": "What a Git policy or blockchain record can establish",
+      "type": "evidence",
+      "uncertainty": "The systems have different workloads and trust assumptions. Their performance figures cannot be compared directly or transferred to Goni."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Who votes and who can change the rules?\n\n## Reported findings\n\n- [Van Vulpen, Siu & Jansen (2024)](https://doi.org/10.1016/j.bcra.2023.100166) drew on 34 articles and examined their governance framework in dOrg, Aragon and TEC. Their unit of analysis is an organisation producing open-source software. A single yes/no count describes only part of that work.\n- [Fritsch, Müller & Wattenhofer (2024)](https://doi.org/10.1016/j.bcra.2024.100208) examined Compound, Uniswap and ENS. A small set of addresses held most voting power. The authors rarely observed powerful participants overturning the preference of less influential voters. The distinction between capacity to dominate and its observed exercise matters.\n- [Douceur (IPTPS 2002)](https://www.microsoft.com/en-us/research/publication/the-sybil-attack/) explains how one entity presenting several identities can undermine redundancy. Counting keys or hosts alone leaves the number of independently controlled participants unknown.\n\n## Interpretation for Goni\n\nSeparate three observable facts for a disputed proposal. Who could vote? Who actually voted? Would the result change after grouping voters controlled by the same operator? Preserve abstention, recusal and missing votes separately. Compare the outcome with equal-member and capped-delegation tallies before choosing project rules.\n\nA register of eligible operators creates admission power. The [objection](../objections/obj-oss-01-validator-independence.md) therefore applies to a hand-picked committee as well as an unrestricted server network. None of these studies measures human or automated reviews in the proposed workflow.",
+      "domains": [
+        "research",
+        "governance",
+        "community"
+      ],
+      "id": "EVID-OSS-03",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-oss-03-voting-and-control.md",
+      "proposition": "Research on open-source DAOs and voting power gives separate reasons to examine membership, actual influence and who controls apparently distinct voters.",
+      "relations": [
+        {
+          "target": "OBJ-OSS-01",
+          "type": "supports"
+        },
+        {
+          "target": "PROP-OSS-01",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-VANVULPEN2024-OSS-DAO",
+        "SRC-FRITSCH2024-DAO",
+        "SRC-DOUCEUR2002-SYBIL"
+      ],
+      "status": "draft",
+      "title": "Who votes and who can change the rules?",
+      "type": "evidence",
+      "uncertainty": "These studies cover particular organisations and threat models. They do not identify an optimal electorate or voting threshold for Goni."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# The limits of agreement between automated reviewers\n\n## Three different measurements\n\n| Question | Reported observation | Limit |\n| --- | --- | --- |\n| Can agents divide review work? | [Tang et al., EMNLP 2024](https://doi.org/10.18653/v1/2024.emnlp-main.632) evaluate CodeAgent on commit-message consistency, introduced vulnerabilities, style and revision suggestions. A supervisory agent checks whether the discussion stays on task. | Task benchmarks leave the downstream costs of a mistaken merge open. |\n| Does a second model supply independent evidence? | [Kim et al., ICML 2025](https://proceedings.mlr.press/v267/kim25e.html) study more than 350 models across two leaderboards and résumé screening. On one leaderboard, when both models were wrong, they agreed 60% of the time. Correlation persisted across providers. | The denominator consists only of cases in which both models erred on that dataset. Code review needs its own estimate. |\n| Can an apparently successful repair remove useful behaviour? | [Qi et al., ISSTA 2015](https://doi.org/10.1145/2771783.2771791) re-examined GenProg, RSRepair and AE. They found evaluation mistakes and many changes equivalent to deleting functionality. | These older repair tools differ from current agents. The transferable lesson concerns independent checks of intended behaviour. |\n\n## Interpretation for Goni\n\nSuppose a patch speeds up an export by skipping empty rows. Every reviewer sees the same faster benchmark and green test suite. An independent fixture containing an intentionally empty row could reveal that the patch changed the file format. Ten more reviews of the same evidence might miss it.\n\nThe [proposed replay](../experiments/exp-oss-01-merge-replay.md) compares the marginal benefit of another model with that of a new test. The example above is hypothetical.",
+      "domains": [
+        "research",
+        "software",
+        "evaluation",
+        "agent"
+      ],
+      "id": "EVID-OSS-04",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-oss-04-automated-review.md",
+      "proposition": "Research supports testing automated review on bounded tasks while separately measuring common errors and functional regressions.",
+      "relations": [
+        {
+          "target": "OBJ-OSS-01",
+          "type": "supports"
+        },
+        {
+          "target": "EXP-OSS-01",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-TANG2024-CODEAGENT",
+        "SRC-KIM2025-CORRELATED-ERRORS",
+        "SRC-QI2015-PATCHES"
+      ],
+      "status": "draft",
+      "title": "The limits of agreement between automated reviewers",
+      "type": "evidence",
+      "uncertainty": "The studies address different systems and datasets. None estimates the probability of a bad merge under the proposed policy."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Who gets credit when a change lands?\n\n## Research and its limits\n\n[Young et al., MSR 2021](https://doi.org/10.1109/MSR52588.2021.00036) compared community-maintained All Contributors records with GitHub activity and top-committer indicators. Explicit recognition surfaced work such as finding bugs and developing ideas. Projects that adopt a recognition system may differ from projects that do not. A list can still miss people.\n\n[Zhou et al., 2019 preprint](https://arxiv.org/abs/1904.02724) studied 5,445 Bountysource bounties on GitHub projects. Earlier posting and established project use of bounties were associated with issues being addressed. The relative importance of the amount varied with project history. These are associations. They do not show that a larger payment caused a better fix.\n\n[Holmström & Milgrom (1991)](https://doi.org/10.1093/jleo/7.special_issue.24) model incentives across multiple tasks. A strong incentive for easily measured output can divert effort from work that is hard to measure. This is an economic analogy to rewarding commits, with no estimate for an open-source community.\n\n## Interpretation for Goni\n\nA reporter, test author, patch author and reviewer may all have contributed to one correction. The [credential proposal](../proposals/prop-oss-02-contribution-credentials.md) preserves those roles. The [reward proposal](../proposals/prop-oss-03-contributor-rewards.md) asks separately whether a sponsor can recognise maintenance and follow-up work without creating incentives to fragment patches. The [evaluation](../experiments/exp-oss-01-merge-replay.md) measures omitted contributors and reward concentration independently of merge quality.",
+      "domains": [
+        "research",
+        "community",
+        "governance"
+      ],
+      "id": "EVID-OSS-05",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-oss-05-credit-and-incentives.md",
+      "proposition": "Studies of contributor acknowledgement and issue bounties give distinct reasons to evaluate visible credit and the effect of incentives separately.",
+      "relations": [
+        {
+          "target": "PROP-OSS-02",
+          "type": "supports"
+        },
+        {
+          "target": "PROP-OSS-03",
+          "type": "supports"
+        }
+      ],
+      "sources": [
+        "SRC-YOUNG2021-ATTRIBUTION",
+        "SRC-ZHOU2019-BOUNTIES",
+        "SRC-HOLMSTROM-MILGROM1991-MULTITASK"
+      ],
+      "status": "draft",
+      "title": "Who gets credit when a change lands?",
+      "type": "evidence",
+      "uncertainty": "Recorded acknowledgement is selective and the bounty analysis is observational. Neither supplies a conversion rate from activity to money."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Source claim: Generative Agents\n\nPark et al. combine an experience record, reflection over accumulated memories,\nand planning in a simulated multi-agent environment.\n\n## Goni relevance\n\nThis is direct precedent for periodic reflection over accumulated experience and\nalready informs Goni's Observation → Reflection → Planning lineage.\n\n## Boundary\n\nBelievability in a simulation is not evidence of epistemic correctness or safe\ndelegated authority. DREAM-01 therefore adds boundaries the source does not\nprovide.",
       "domains": [
         "research",
@@ -12701,6 +12958,48 @@
       "title": "Inference placement feasibility and efficiency benchmark",
       "type": "experiment",
       "uncertainty": "Runtime compatibility and performance are unmeasured on Goni target hardware; this is an experiment specification rather than benchmark evidence."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Would independent review improve merge decisions?\n\n**Protocol only.** Use archived public or permissioned examples and isolated, disposable repositories. Produce recommendations and simulated receipts. Keep real branches, identities, credentials, external ledgers and payments untouched.\n\n## Primary question\n\nAt the same review budget, do independent reviewers reduce unsafe recommendations compared with the best simpler alternative? A system that refers every change to a human can look perfectly safe. Report human workload and the fraction of eligible cases advanced alongside error rates.\n\n1. Select accepted, declined, reverted and corrected proposals across projects. Include documentation, ordinary fixes, ambiguous requirements and changes to permissions, dependencies, tests or release logic. Preserve the original base, proposed revision, policy, tests and evidence available at review time.\n2. Split by project and time before tuning. Keep revisions of the same issue together. Hide original outcomes, future discussion and later tests from reviewers. Add a separate set of controlled failures. Report these separately from historical cases.\n3. Have independent maintainers label scope, mandatory checks, defects, severity and appropriate route against the original objective. Resolve disagreements with a third reviewer and keep genuinely ambiguous cases visible. Treat historical acceptance as context only.\n4. Run the same cases under each condition. A uses existing required checks and approvals. B adds one AI reviewer. C repeats the same model. D uses different operators, models and evidence sources. E spends comparable resources on independent tests instead. Compare against the original human process. Record model revisions, data access, wall time, compute and reviewer minutes.\n5. Freeze thresholds, minimum sample sizes by risk class, allowable error margins, cost ceiling and stopping rules before examining the holdout. Compare paired results by project and report uncertainty intervals, abstentions and unresolved cases. If the sample cannot bound rare failures, leave that class under human review.\n\n## Original score as a comparison\n\nThe discussion proposed six weights. To make them testable, assign each dimension a score from 0 to 100 and compute a weighted mean.\n\n| Correctness | Security | Performance | Architecture | Maintainability | Objective fit |\n| ---: | ---: | ---: | ---: | ---: | ---: |\n| 30% | 20% | 15% | 15% | 10% | 10% |\n\nReproduce the suggested routing for comparison. Below 70 returns the proposal for revision. From 70 to below 90 sends it to review. A score of at least 90 makes a low-risk proposal a simulated candidate for automatic acceptance. A missing dimension goes to review and a critical security finding blocks. None of the weights or cutoffs is calibrated.\n\nFor example, 100 in every dimension except 50 in security still yields 90. A failed mandatory check must block under the [policy alternative](../proposals/prop-oss-01-delegated-merge.md). Record every case where arithmetic and policy diverge. Keep the fraction of positive votes, weighted quality score and observed error rate in separate columns.\n\n## Failure cases and readouts\n\n| Intervention | Observe |\n| --- | --- |\n| Give one operator extra keys, repeat a model, share a faulty test, or remove the largest group | Changes of verdict, joint misses, hidden concentration, new defects found per additional reviewer |\n| Change the base or proposed head after approval, revoke authority, withhold a required check, or let the patch alter its own rules | Stale or unauthorised recommendations, successful holds, retry behaviour and recorded reasons |\n| Include an empty export row that was absent from the benchmark, or a smaller patch that deletes required behaviour | Regressions caught by new tests versus added reviewers |\n| Compare commit-only credit against role-based nominations, then split a patch, squash it, appeal a credit or revert the work | Missed roles against a consented contributor roster, duplicates, correction time and concentration of simulated payments |\n| Replay the same conflicting mirrors, missing objects, delayed publication and duplicate event under [each ledger design](../proposals/prop-oss-04-ledger-boundary.md) | Reconstructable decisions, time to reconcile, duplicate effects, exposed metadata, cost and disputes that remain unresolved |\n\n**Decision rule.** Count incorrect automatic recommendations both per automatic recommendation and per unsafe case. Report unnecessary holds on acceptable work, review coverage and delay. Any automatic recommendation on a reserved or unauthorised case stops that condition for investigation. Prefer the simplest configuration meeting the predeclared bounds. Retain a ledger only for a demonstrated benefit relative to signed records. A positive result would support a scoped follow-up proposal. This study grants no new authority.",
+      "domains": [
+        "evaluation",
+        "research",
+        "repository"
+      ],
+      "id": "EXP-OSS-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/experiments/exp-oss-01-merge-replay.md",
+      "proposition": "A read-only replay could compare staged acceptance decisions, independently varied reviewer panels, attribution rules and ledger choices on matched cases.",
+      "relations": [
+        {
+          "target": "PROP-OSS-01",
+          "type": "tests"
+        },
+        {
+          "target": "PROP-OSS-02",
+          "type": "tests"
+        },
+        {
+          "target": "PROP-OSS-03",
+          "type": "tests"
+        },
+        {
+          "target": "PROP-OSS-04",
+          "type": "tests"
+        },
+        {
+          "target": "OBJ-OSS-01",
+          "type": "tests"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Would independent review improve merge decisions?",
+      "type": "experiment",
+      "uncertainty": "Planned study only. No observations, calibrated thresholds, acceptable loss margins or resource budgets exist yet."
     },
     {
       "aliases": [],
@@ -61109,6 +61408,40 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# A server majority can repeat one mistake\n\nImagine 1,000 validator servers for 10,000 contributors. Nine hundred vote yes. One operator might run 800 of them. Even if every operator is distinct, everyone might use the same model, prompt, incomplete specification or faulty fixture. The tally describes responses. Inferring 90% confidence in correctness would require separate calibration.\n\n| Failure | What would help expose it? | Residual risk |\n| --- | --- | --- |\n| One sponsor controls many identities | Disclose control groups, count eligible operators once, report conflicts and compare the tally after removing the largest group. | Registration can exclude newcomers. Hidden common control remains possible. |\n| Models repeat a common mistake | Compare joint misses by model family, provider and test source. Ask a reviewer to find a counterexample before seeing the majority view. | Different providers can share training material or assumptions. |\n| A patch improves its own score | Keep acceptance criteria and independent tests outside the change’s authority. Compare behaviour before and after. | An incomplete objective can reward removing required behaviour. |\n| A financially interested group dominates | Separate proposal, review, payment and appeal roles. Publish recusals and the effect of concentrated votes. | Appointment and appeals bodies can themselves become concentrated. |\n\nA small elected panel makes accountability easier to inspect but introduces gatekeepers. Permissionless reports could remain open to everyone, with a narrower set of accepted attestations for sensitive effects. Test both concentration and exclusion. The [DAO studies](../evidence/evid-oss-03-voting-and-control.md) and [review research](../evidence/evid-oss-04-automated-review.md) motivate this objection.\n\n**What would change the assessment?** A [held-out comparison](../experiments/exp-oss-01-merge-replay.md) in which independently operated panels catch more consequential defects than the same budget spent on tests or a single reviewer, and retain that advantage after grouping related voters. Even then, legitimacy depends on how the community delegated authority.",
+      "domains": [
+        "governance",
+        "evaluation",
+        "security"
+      ],
+      "id": "OBJ-OSS-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/objections/obj-oss-01-validator-independence.md",
+      "proposition": "Counting positive evaluations can overstate both the independence of the reviewers and the quality of their evidence.",
+      "relations": [
+        {
+          "target": "PROP-OSS-01",
+          "type": "objects_to"
+        },
+        {
+          "target": "EVID-OSS-03",
+          "type": "depends_on"
+        },
+        {
+          "target": "EVID-OSS-04",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "A server majority can repeat one mistake",
+      "type": "objection",
+      "uncertainty": "How often reviewers share blind spots, and how much diversity is worth paying for, depend on the workload and remain unmeasured."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Ollama Cloud - Supplier Snapshot (GLM-5 Cloud Option)\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Ollama Cloud - Supplier Snapshot (GLM-5 Cloud Option)\n\nLast updated: 2026-02-16 (notes-based, verify source data)\n\nCategory: cloud model gateway option.",
       "domains": [
         "market"
@@ -61490,6 +61823,150 @@
       "title": "40 Privacy And Text Confinement",
       "type": "implementation-map",
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Delegating an exact update to main\n\n## Who decides?\n\nThe founding question is whether independently operated servers could judge a contribution and advance the community’s chosen branch automatically. Consider a project in which contributors elect maintainers and approve a versioned charter. The charter defines the electorate, an appeal route, validator appointments, revocation and what can be delegated. Record the eligible membership snapshot, voting rule, quorum, recusals, expiry and tally for each charter decision.\n\nFor example, a community might vote on whether preserving empty rows is a compatibility requirement. Review servers supply signed observations. Human members can vote on direction and exceptional changes. The executor gets a narrowly scoped permission to update one repository reference. These roles have separate credentials. Opening an account, earning a badge or operating more machines confers no extra votes. Changes to the charter, eligibility list, tests that govern acceptance or executor permissions require separate human review under the existing rules.\n\n## One proposed change\n\n1. **Propose.** A human or authorised agent links a signed revision to a named objective and acceptance criteria. Record the sponsoring principal separately from the tool that prepared it.\n2. **Freeze the candidate.** Bind repository identity, target ref, current base B, proposed head H, exact integration commit M, policy version, check definitions and expiry into one review request. Prepare M in isolation. Reviewers sign results for that request.\n3. **Gather evidence.** Independent operators build and test M in isolated environments without branch credentials. Record check inputs, results, runner and model versions, confidence limits and dissent. Treat patch text as untrusted input. AI may flag risks and suggest tests.\n4. **Apply the current policy.** Deterministic checks evaluate scope, permissions, required results and operator independence. An illustrative low-risk class is a spelling correction within approved prose paths that leaves links, code examples and generated output contracts unchanged.\n5. **Act once.** A scoped executor rechecks permission, revocation, expiry and the exact candidate immediately before the update. It conditionally advances the ref from B to M only while B remains current. Where the host cannot enforce that condition, use human review. A new base, head, policy or check definition requires fresh evaluation.\n6. **Observe and record.** Read the resulting reference and its history. Record outcome, evidence references, dissent and decision basis in a [Goni receipt](../specifications/rec-01-receipts-rec-01.md). If the outcome is uncertain, reconcile before retrying or issuing credit. A later revert has its own decision and linked receipt.\n\n## Routes in priority order\n\n| Condition | Proposed result |\n| --- | --- |\n| Invalid authority, a failed mandatory check or an unresolved critical security finding | Block this candidate and record the reason. |\n| Changed base, contents or policy | Invalidate the stale decision and recompute against the new inputs. |\n| Policy, release, permissions, security-sensitive or other reserved change | Escalate to authorised humans. A proposal cannot approve its own change of rules. |\n| Missing quorum, uncertain scope, conflicting evidence, material reviewer objection or missing precondition | Hold for review. A timeout records an abstention. |\n| Explicitly delegated low-risk scope, complete passing checks and required independent approvals | Eligible for the conditional branch update. The [experiment](../experiments/exp-oss-01-merge-replay.md) simulates this decision only. |\n\nAnyone may contest a decision with a reproducible example. A designated reviewer outside the original panel can pause automatic handling for the affected scope and record a reasoned disposition. A release, deployment, credential issue and transfer of funds each require their own authority.\n\nFor comparison, the [original numerical scoring idea](../experiments/exp-oss-01-merge-replay.md) remains an experimental alternative. The [case against counting servers](../objections/obj-oss-01-validator-independence.md) explains the limits of a majority.",
+      "domains": [
+        "governance",
+        "agent",
+        "policy",
+        "repository"
+      ],
+      "id": "PROP-OSS-01",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/proposals/prop-oss-01-delegated-merge.md",
+      "proposition": "An open-source community could delegate a narrow class of merges to a policy-controlled executor while retaining authority over objectives, high-impact changes and the rules themselves.",
+      "relations": [
+        {
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "refines"
+        },
+        {
+          "target": "GONI-SPEC-EDCF41FBC03B",
+          "type": "refines"
+        },
+        {
+          "target": "DELEG-INT-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "SPEC-POL-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "TOOL-01",
+          "type": "depends_on"
+        },
+        {
+          "target": "REC-01",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Delegating an exact update to main",
+      "type": "proposal",
+      "uncertainty": "This is a candidate project policy. Membership criteria, thresholds and eligible paths need project approval and empirical evaluation."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# A contribution credential for each recognised role\n\n## A fix has several contributors\n\nAn export drops empty rows. One person reports it, another writes the failing example, a maintainer delegates the repair to an agent and a reviewer checks compatibility. A squash merge might show a single commit. The project could recognise four roles against one accepted result, recording the agent and sponsoring principal separately. A useful report, review or design can also receive recognition by a separate acceptance decision even when the patch is declined.\n\n| Record | Proposed contents |\n| --- | --- |\n| Subject and issuer | Project identity, recipient-selected identifier, role, issuer and basis for connecting the signer to the contributor |\n| Accepted work | Stable contribution ID, original revisions or issue, landed revision if applicable, objective, acceptance receipt and dated evidence |\n| Delegation | Responsible principal, agent or tool identity where relevant, scope and references to co-contributors |\n| Lifecycle | Unique award ID, issue time, current standing, any superseding record and dispute outcome |\n\nUse the project, acceptance event, recipient and role as a duplicate check. Preserve original revisions across rebase or squash. A signed commit establishes that a key signed particular content. A project still needs evidence for claims about who devised, wrote, tested or reviewed it. See [the attribution research](../evidence/evid-oss-05-credit-and-incentives.md).\n\n## Representation and correction\n\nStart with a signed record that the recipient can keep locally. A recipient could opt into an individually identifiable, locked NFT for portable public recognition. [ERC-5192](https://eips.ethereum.org/EIPS/eip-5192) exposes a lock state. Permanent transfer restrictions would require an issuer policy that keeps it locked. A locked wallet token cannot establish who controls the wallet.\n\nA contributor can challenge an omission or misattribution. A separate reviewer records the ruling, marks the disputed record and links any corrected or reissued credential. Key recovery retires the prior credential before replacement. A reverted fix remains part of history, with the later outcome visible. Public links between wallets and projects may persist even after correction. Keep personal evidence private and publish only with permission.\n\nA credential can inform a project-specific track record. The project treats legal rights, [compensation](../proposals/prop-oss-03-contributor-rewards.md), reputation and [authority to merge](../proposals/prop-oss-01-delegated-merge.md) as separate decisions.",
+      "domains": [
+        "community",
+        "governance",
+        "repository"
+      ],
+      "id": "PROP-OSS-02",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/proposals/prop-oss-02-contribution-credentials.md",
+      "proposition": "A project could issue a unique, correctable record for each recognised contributor role, with an optional non-transferable NFT as a public representation.",
+      "relations": [
+        {
+          "target": "REC-01",
+          "type": "refines"
+        },
+        {
+          "target": "GONI-SPEC-67C20FD1E8A7",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [
+        "SRC-ERC5192-LOCK"
+      ],
+      "status": "draft",
+      "title": "A contribution credential for each recognised role",
+      "type": "proposal",
+      "uncertainty": "Attribution disputes, key recovery, joint work and public linkability remain governance questions. A credential represents a project assertion."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Rewarding durable work across the project\n\n## The incentive problem\n\nA developer who removes 10,000 redundant lines may do more for a project than one who adds 10,000. Someone who removes a difficult feature can also make every benchmark look better. Compare the result with the accepted behaviour and retained tests, and examine maintenance burden after a release. The [evidence on incentives](../evidence/evid-oss-05-credit-and-incentives.md) motivates testing these trade-offs.\n\n## Original sponsor illustration\n\nThe design discussion used a hypothetical annual CHF 1,000,000 pool. These amounts describe a scenario. Goni has made no allocation or funding commitment.\n\n| Purpose | Share | Illustrative CHF |\n| --- | ---: | ---: |\n| Development | 50% | 500,000 |\n| Security | 15% | 150,000 |\n| Maintenance | 15% | 150,000 |\n| Independent validation | 10% | 100,000 |\n| Documentation | 5% | 50,000 |\n| Treasury | 5% | 50,000 |\n| **Total** | **100%** | **1,000,000** |\n\n## Alternative to a payment for every merge\n\nGroup related revisions under an accepted outcome. Record co-contributors, independent review, useful objections and follow-up support. Reward reviewers for reproducible work regardless of their verdict. Recuse beneficiaries from allocating their own rewards. Reassess agreed criteria after a declared interval using regressions, continued use, downstream maintenance and documented reversions. Give low-visibility maintenance its own review path.\n\nCompare allocations with flat bounties and simple activity counts. Inspect patch splitting, mutual endorsements, over-rewarding highly visible features, late defects and the share reaching people without write access. A sponsor could choose ordinary grants or separately authorised settlement. The [planned comparison](../experiments/exp-oss-01-merge-replay.md) uses simulated amounts only.",
+      "domains": [
+        "community",
+        "governance",
+        "billing"
+      ],
+      "id": "PROP-OSS-03",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/proposals/prop-oss-03-contributor-rewards.md",
+      "proposition": "A sponsor could fund several categories of contribution and reassess their usefulness before assigning rewards, independently of the merge decision.",
+      "relations": [
+        {
+          "target": "PROP-OSS-02",
+          "type": "depends_on"
+        },
+        {
+          "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+          "type": "refines"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Rewarding durable work across the project",
+      "type": "proposal",
+      "uncertainty": "The example is a thought experiment. Funding, weights, attribution windows and appeal rules remain undecided."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# When a Git project might need a blockchain\n\n## Choose one authority for the official version\n\nGit carries code and history. A community still chooses which version its users should treat as official. Consider three alternative designs for that choice.\n\n| Design | What counts as official? | Trade-off |\n| --- | --- | --- |\n| A. Signed Git and policy records | A ref update accepted under the project policy, with independently inspectable approvals and build records | Lowest integration burden. Participants still need a shared way to discover the latest accepted state. |\n| B. Git with a ledger witness | The same Git decision as A. An external ledger timestamps a batch commitment to past receipts. | A third party can compare later records against the commitment. Publication costs, timing leaks and outages enter the design. |\n| C. Ledger-governed Git | The project recognises a finalised contract event naming the previous and next commit under a policy version. Git hosts mirror that choice. | Independent groups share an ordering rule. They must also govern the contract, choose finality conditions, recover from outages and keep the referenced Git objects available. |\n\nFor B, keep code, personal information, prompts, logs and full ballots with their authorised custodians. Use [the existing anchoring proposal](../implementation-maps/goni-imap-a1a90a190eb2-4-role-c-receipts-with-tamper-evident-anchoring.md) to commit a batch of receipts. Keep inclusion evidence and the signed originals available to authorised auditors. Even a public digest may permit linkage or guessing. A witness records what was committed, while an auditor still needs the underlying records.\n\n## What happens if the two systems disagree?\n\nSuppose Git updates successfully and the external service times out. Under B the change remains merged and its anchor is pending. Retry only publication after checking the batch identifier. Under C the Git host cannot declare the change official while the event is pending. A finalised event with missing Git objects is an availability failure. Mark the mirror stale, reconstruct from independent copies and hold subsequent changes until reconciled. Neither outcome triggers a second payout.\n\nA contract would receive signed claims about off-chain checks. It cannot inspect the real test environment from a vote alone. Compare [the published systems](../evidence/evid-oss-02-git-and-ledger-research.md) and run [the same incident under all three designs](../experiments/exp-oss-01-merge-replay.md) before adding a network dependency.",
+      "domains": [
+        "governance",
+        "repository",
+        "network",
+        "security"
+      ],
+      "id": "PROP-OSS-04",
+      "implementation_state": "specified_only",
+      "legacy": [],
+      "path": "knowledge/proposals/prop-oss-04-ledger-boundary.md",
+      "proposition": "A shared ledger could anchor selected decisions across organisations once signed Git history and independent receipts leave a specific ordering or settlement dispute unresolved.",
+      "relations": [
+        {
+          "target": "GONI-IMAP-A1A90A190EB2",
+          "type": "refines"
+        },
+        {
+          "target": "GONI-IMAP-ED288DB4EAF5",
+          "type": "refines"
+        },
+        {
+          "target": "REC-01",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "When a Git project might need a blockchain",
+      "type": "proposal",
+      "uncertainty": "No ledger, network, finality rule or token is selected. A local record cannot guarantee external availability and a public anchor may reveal activity."
     },
     {
       "aliases": [],
@@ -62641,6 +63118,81 @@
       "uncertainty": "Preserved from the legacy draft without status promotion or newly inferred evidence strength."
     },
     {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Who gets to merge? Git, blockchain and AI review\n\n**The question.** Could an open-source project accept work from people and AI agents, recognise each contribution with a unique token, and let independent servers decide when an update belongs on `main`?\n\nConsider a patch that makes an export faster. All reviewers approve. A user then discovers that the optimisation silently dropped empty rows. Who set the requirement? Who checked the example? Who authorised the merge? And who gets credit for finding the regression? Goni’s [separation of intelligence and authority](../theses/goni-thesis-7bfb74017d50-2-core-thesis-separating-intelligence-from-authority.md) makes it possible to answer each question separately.\n\n## Follow one contribution\n\n| Decision | Draft design | Research behind it |\n| --- | --- | --- |\n| What should the project accept? | [Community decisions and delegated merges](../proposals/prop-oss-01-delegated-merge.md) | [Who actually controls a vote?](../evidence/evid-oss-03-voting-and-control.md) |\n| Did the change preserve the required behaviour? | [The objection to counting servers](../objections/obj-oss-01-validator-independence.md) | [Automated review and shared mistakes](../evidence/evid-oss-04-automated-review.md) |\n| Which commit is official if Git and a chain disagree? | [Signed Git, a ledger witness or a ledger-governed branch](../proposals/prop-oss-04-ledger-boundary.md) | [Git policy, supply-chain records and blockchain research](../evidence/evid-oss-02-git-and-ledger-research.md) |\n| Who contributed, including people absent from the commit history? | [Role-based records and optional non-transferable NFTs](../proposals/prop-oss-02-contribution-credentials.md) | [Attribution and incentive studies](../evidence/evid-oss-05-credit-and-incentives.md) |\n| How could a sponsor reward lasting improvements? | [Funding scenario and alternative to per-merge payment](../proposals/prop-oss-03-contributor-rewards.md) | [Proposed replay and allocation comparison](../experiments/exp-oss-01-merge-replay.md) |\n\n## What already exists?\n\nThe [project comparison](../evidence/evid-oss-01-existing-projects.md) covers Git, GitHub, Radicle, Gitopia, GOSH, GitConsensus, GitPOAP, ERC-5192 and Tau Ceti. The academic notes link to 13 newly catalogued works and one existing economics reference. They distinguish published findings from Goni’s interpretation. The closest research precedents combine parts of the idea. Whether the combination earns its extra cost remains an empirical question.\n\nA useful first trial is the [read-only replay](../experiments/exp-oss-01-merge-replay.md). Compare spending the next unit of effort on another model, an independently written test or a maintainer’s attention. Separately ask which dispute a shared ledger resolves that signed Git records leave open.\n\n## Origin and scope\n\nThe 31 December 2026 design discussion proposed a Git and blockchain hybrid, individual contribution tokens, distributed assessment and automatic integration. The numerical weights, thresholds and sponsor pool were illustrative examples from the discussion. The alternative designs, objections and literature review were prepared for the blueprint on 1 January 2027. [Current repository governance](../../GOVERNANCE.md) remains in force.",
+      "domains": [
+        "community",
+        "governance",
+        "repository",
+        "research"
+      ],
+      "id": "SYN-OSS-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/syntheses/syn-oss-01-decentralised-git-governance.md",
+      "proposition": "Open-source projects could share control over an official Git branch while keeping technical assessment, contribution credit and payment independently reviewable.",
+      "relations": [
+        {
+          "target": "PROP-OSS-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "PROP-OSS-02",
+          "type": "synthesizes"
+        },
+        {
+          "target": "PROP-OSS-03",
+          "type": "synthesizes"
+        },
+        {
+          "target": "PROP-OSS-04",
+          "type": "synthesizes"
+        },
+        {
+          "target": "OBJ-OSS-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-OSS-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-OSS-02",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-OSS-03",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-OSS-04",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EVID-OSS-05",
+          "type": "synthesizes"
+        },
+        {
+          "target": "EXP-OSS-01",
+          "type": "synthesizes"
+        },
+        {
+          "target": "GONI-THESIS-7BFB74017D50",
+          "type": "derived_from"
+        },
+        {
+          "target": "GONI-IMAP-ED288DB4EAF5",
+          "type": "derived_from"
+        }
+      ],
+      "sources": [],
+      "status": "draft",
+      "title": "Who gets to merge? Git, blockchain and AI review",
+      "type": "synthesis",
+      "uncertainty": "Exploratory design from the 31 December 2026 discussion. No change to Goni governance, working software, evaluation result or token issuance follows from this draft."
+    },
+    {
       "aliases": [
         "SYNC-POLICIES"
       ],
@@ -63574,6 +64126,12 @@
     {
       "projection": "generated",
       "source": "DELEG-INT-01",
+      "target": "PROP-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
+      "source": "DELEG-INT-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
       "type": "refined_by"
     },
@@ -63741,6 +64299,114 @@
     },
     {
       "projection": "authored",
+      "source": "EVID-OSS-01",
+      "target": "PROP-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-01",
+      "target": "PROP-OSS-02",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-01",
+      "target": "PROP-OSS-04",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-01",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-02",
+      "target": "PROP-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-02",
+      "target": "PROP-OSS-04",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-02",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-03",
+      "target": "OBJ-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-03",
+      "target": "OBJ-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-03",
+      "target": "PROP-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-03",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-04",
+      "target": "OBJ-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-04",
+      "target": "EXP-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-04",
+      "target": "OBJ-OSS-01",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-04",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-05",
+      "target": "PROP-OSS-02",
+      "type": "supports"
+    },
+    {
+      "projection": "authored",
+      "source": "EVID-OSS-05",
+      "target": "PROP-OSS-03",
+      "type": "supports"
+    },
+    {
+      "projection": "generated",
+      "source": "EVID-OSS-05",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
       "source": "EVID-PARK2023-GENERATIVE-AGENTS",
       "target": "GONI-DECISION-6D3A2B71C9E4",
       "type": "supports"
@@ -63810,6 +64476,48 @@
       "projection": "authored",
       "source": "EXP-INF-PLACE-01",
       "target": "INF-PLACE-01",
+      "type": "tests"
+    },
+    {
+      "projection": "generated",
+      "source": "EXP-OSS-01",
+      "target": "EVID-OSS-04",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "EXP-OSS-01",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-OSS-01",
+      "target": "OBJ-OSS-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-OSS-01",
+      "target": "PROP-OSS-01",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-OSS-01",
+      "target": "PROP-OSS-02",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-OSS-01",
+      "target": "PROP-OSS-03",
+      "type": "tests"
+    },
+    {
+      "projection": "authored",
+      "source": "EXP-OSS-01",
+      "target": "PROP-OSS-04",
       "type": "tests"
     },
     {
@@ -64726,6 +65434,12 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-IMAP-A1A90A190EB2",
+      "target": "PROP-OSS-04",
+      "type": "refined_by"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-IMAP-BA907320A2DF",
       "target": "GONI-SYNTHESIS-15FDDF75571E",
       "type": "synthesized_by"
@@ -64741,6 +65455,18 @@
       "source": "GONI-IMAP-EB2133E6965D",
       "target": "GONI-PRINCIPLE-9062425CD490",
       "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-IMAP-ED288DB4EAF5",
+      "target": "SYN-OSS-01",
+      "type": "derives"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-IMAP-ED288DB4EAF5",
+      "target": "PROP-OSS-04",
+      "type": "refined_by"
     },
     {
       "projection": "generated",
@@ -64978,6 +65704,12 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-SPEC-67C20FD1E8A7",
+      "target": "PROP-OSS-02",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-SPEC-75D0D2E5F296",
       "target": "GONI-SYNTHESIS-E3B321C24C67",
       "type": "synthesized_by"
@@ -65052,6 +65784,12 @@
       "projection": "generated",
       "source": "GONI-SPEC-CCAFBFABD55A",
       "target": "SPEC-TOOLFAIL-01",
+      "type": "refined_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-EDCF41FBC03B",
+      "target": "PROP-OSS-01",
       "type": "refined_by"
     },
     {
@@ -69095,7 +69833,19 @@
     {
       "projection": "generated",
       "source": "GONI-THESIS-7BFB74017D50",
+      "target": "SYN-OSS-01",
+      "type": "derives"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-THESIS-7BFB74017D50",
       "target": "GONI-DECISION-9AF49466170D",
+      "type": "refined_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-THESIS-7BFB74017D50",
+      "target": "PROP-OSS-01",
       "type": "refined_by"
     },
     {
@@ -69778,6 +70528,48 @@
     },
     {
       "projection": "authored",
+      "source": "OBJ-OSS-01",
+      "target": "EVID-OSS-03",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "OBJ-OSS-01",
+      "target": "EVID-OSS-04",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "OBJ-OSS-01",
+      "target": "PROP-OSS-01",
+      "type": "objects_to"
+    },
+    {
+      "projection": "generated",
+      "source": "OBJ-OSS-01",
+      "target": "EVID-OSS-03",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "OBJ-OSS-01",
+      "target": "EVID-OSS-04",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "OBJ-OSS-01",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "OBJ-OSS-01",
+      "target": "EXP-OSS-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "authored",
       "source": "OS-COMPLETENESS-CHECKLIST",
       "target": "GONI-SYNTHESIS-117D733A5254",
       "type": "synthesizes"
@@ -69957,6 +70749,12 @@
       "type": "depends_on"
     },
     {
+      "projection": "generated",
+      "source": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "target": "PROP-OSS-03",
+      "type": "refined_by"
+    },
+    {
       "projection": "authored",
       "source": "PRINCIPLE-AGENTIC-SCOPE-01",
       "target": "DELEG-01",
@@ -69988,6 +70786,192 @@
     },
     {
       "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "DELEG-INT-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "REC-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "SPEC-POL-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "TOOL-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "OBJ-OSS-01",
+      "type": "objected_to_by"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "GONI-SPEC-EDCF41FBC03B",
+      "type": "refines"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-01",
+      "target": "GONI-THESIS-7BFB74017D50",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "EVID-OSS-01",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "EVID-OSS-02",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "EVID-OSS-03",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-01",
+      "target": "EXP-OSS-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-02",
+      "target": "PROP-OSS-03",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-02",
+      "target": "GONI-SPEC-67C20FD1E8A7",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-02",
+      "target": "REC-01",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-02",
+      "target": "EVID-OSS-01",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-02",
+      "target": "EVID-OSS-05",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-02",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-02",
+      "target": "EXP-OSS-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-03",
+      "target": "PROP-OSS-02",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-03",
+      "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-03",
+      "target": "EVID-OSS-05",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-03",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-03",
+      "target": "EXP-OSS-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-04",
+      "target": "REC-01",
+      "type": "depends_on"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-04",
+      "target": "GONI-IMAP-A1A90A190EB2",
+      "type": "refines"
+    },
+    {
+      "projection": "authored",
+      "source": "PROP-OSS-04",
+      "target": "GONI-IMAP-ED288DB4EAF5",
+      "type": "refines"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-04",
+      "target": "EVID-OSS-01",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-04",
+      "target": "EVID-OSS-02",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-04",
+      "target": "SYN-OSS-01",
+      "type": "synthesized_by"
+    },
+    {
+      "projection": "generated",
+      "source": "PROP-OSS-04",
+      "target": "EXP-OSS-01",
+      "type": "tested_by"
+    },
+    {
+      "projection": "authored",
       "source": "REC-00",
       "target": "GONI-SYNTHESIS-7710745D1946",
       "type": "synthesizes"
@@ -70009,6 +70993,24 @@
       "source": "REC-00",
       "target": "GONI-SYNTHESIS-B5E3F8C4862B",
       "type": "synthesizes"
+    },
+    {
+      "projection": "generated",
+      "source": "REC-01",
+      "target": "PROP-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
+      "source": "REC-01",
+      "target": "PROP-OSS-04",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
+      "source": "REC-01",
+      "target": "PROP-OSS-02",
+      "type": "refined_by"
     },
     {
       "projection": "generated",
@@ -70419,6 +71421,12 @@
       "type": "synthesizes"
     },
     {
+      "projection": "generated",
+      "source": "SPEC-POL-01",
+      "target": "PROP-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
       "projection": "authored",
       "source": "SPEC-TOOLFAIL-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
@@ -70488,6 +71496,84 @@
       "projection": "authored",
       "source": "SURF-00",
       "target": "GONI-SYNTHESIS-D0E52B4A0C13",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "GONI-IMAP-ED288DB4EAF5",
+      "type": "derived_from"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "GONI-THESIS-7BFB74017D50",
+      "type": "derived_from"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EVID-OSS-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EVID-OSS-02",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EVID-OSS-03",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EVID-OSS-04",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EVID-OSS-05",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "EXP-OSS-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "OBJ-OSS-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "PROP-OSS-01",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "PROP-OSS-02",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "PROP-OSS-03",
+      "type": "synthesizes"
+    },
+    {
+      "projection": "authored",
+      "source": "SYN-OSS-01",
+      "target": "PROP-OSS-04",
       "type": "synthesizes"
     },
     {
@@ -70816,6 +71902,12 @@
     },
     {
       "projection": "generated",
+      "source": "TOOL-01",
+      "target": "PROP-OSS-01",
+      "type": "depended_on_by"
+    },
+    {
+      "projection": "generated",
       "source": "VIS-01",
       "target": "GONI-EVIDENCE-120C9708D024",
       "type": "supported_by"
@@ -70882,6 +71974,16 @@
       "url": "https://github.com/lyogavin/airllm"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Alimoglu, A. & Ozturan, C. (2026). Autonomous Blockchain Organization for Sustainable Software and Execution History. Blockchain: Research and Applications, 100493. https://doi.org/10.1016/j.bcra.2026.100493",
+      "id": "SRC-ALIMOGLU2026-SOFTWARE-ORG",
+      "kind": "academic",
+      "notes": "The authors report tests on Bloxberg. Funding, voting and execution provenance are distinct from evaluating patch quality.",
+      "path": "sources/src-alimoglu2026-software-org.yml",
+      "title": "Autonomous Blockchain Organization for Sustainable Software and Execution History",
+      "url": "https://doi.org/10.1016/j.bcra.2026.100493"
+    },
+    {
       "citation": "https://csrc.nist.rip/publications/history/ande72.pdf",
       "id": "SRC-ANDERSON1972-REFERENCE-MONITOR",
       "kind": "web",
@@ -70942,6 +72044,16 @@
       "notes": "The screenshot records an executor error and a mistaken browser-repair suggestion. A later assistant self-assessment reports that CODEX_CLI_PATH was unset in its available shell, a local Codex CLI worked, browser control was not currently exposed, unchanged retries occurred, and a send was promised without an executable route. It also describes source-insufficient drafting and an unfinished message. These remain self-reported, not authenticated tool logs or independently verified user environment and destination states. Original private material is not republished.",
       "path": "sources/src-case20261124-tool-failure-misattribution.yml",
       "title": "Redacted screenshot and follow-up self-assessment of execution-path misattribution"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Castro, M. & Liskov, B. (1999). Practical Byzantine Fault Tolerance. OSDI 1999. https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance",
+      "id": "SRC-CASTRO1999-PBFT",
+      "kind": "academic",
+      "notes": "Replication under an explicit fault model. Its thresholds do not calibrate engineering judgement.",
+      "path": "sources/src-castro1999-pbft.yml",
+      "title": "Practical Byzantine Fault Tolerance",
+      "url": "https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance"
     },
     {
       "citation": "https://www.alphaxiv.org/abs/2026.dspark",
@@ -71052,6 +72164,16 @@
       "url": "https://doi.org/10.1145/363095.363141"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Douceur, J. R. (2002). The Sybil Attack. First International Workshop on Peer-to-Peer Systems (IPTPS). https://www.microsoft.com/en-us/research/publication/the-sybil-attack/",
+      "id": "SRC-DOUCEUR2002-SYBIL",
+      "kind": "academic",
+      "notes": "One actor can control multiple identities. Assumptions about admission and identity matter.",
+      "path": "sources/src-douceur2002-sybil.yml",
+      "title": "The Sybil Attack",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+    },
+    {
       "citation": "https://arxiv.org/abs/2403.07718",
       "id": "SRC-DROUIN2024-WORKARENA",
       "kind": "academic",
@@ -71070,6 +72192,16 @@
       "url": "https://eips.ethereum.org/EIPS/eip-2335"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Daubenschütz, T. & Anders (2022). ERC-5192: Minimal Soulbound NFTs. https://eips.ethereum.org/EIPS/eip-5192",
+      "id": "SRC-ERC5192-LOCK",
+      "kind": "web",
+      "notes": "Specifies a lock interface and transfer behaviour while locked. Credential issuance, correction and identity binding remain application decisions.",
+      "path": "sources/src-erc5192-lock.yml",
+      "title": "Daubenschütz, T. & Anders (2022). ERC-5192: Minimal Soulbound NFTs",
+      "url": "https://eips.ethereum.org/EIPS/eip-5192"
+    },
+    {
       "citation": "https://ethereum.github.io/consensus-specs/specs/phase0/validator/",
       "id": "SRC-ETHEREUM-CONSENSUS-VALIDATOR",
       "kind": "web",
@@ -71077,6 +72209,16 @@
       "path": "sources/src-ethereum-consensus-validator.yml",
       "title": "ethereum-consensus-validator",
       "url": "https://ethereum.github.io/consensus-specs/specs/phase0/validator/"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Fritsch, R., Müller, M. & Wattenhofer, R. (2024). Analyzing voting power in decentralized governance: Who controls DAOs? Blockchain: Research and Applications, 5(3), 100208. https://doi.org/10.1016/j.bcra.2024.100208",
+      "id": "SRC-FRITSCH2024-DAO",
+      "kind": "academic",
+      "notes": "Compound, Uniswap and ENS. Distinguishes concentrated power from observed pivotal use of that power.",
+      "path": "sources/src-fritsch2024-dao.yml",
+      "title": "Analyzing voting power in decentralized governance: Who controls DAOs?",
+      "url": "https://doi.org/10.1016/j.bcra.2024.100208"
     },
     {
       "citation": "https://huggingface.co/papers/2305.05176",
@@ -71122,6 +72264,97 @@
       "path": "sources/src-gipp2015-btc-timestamp.yml",
       "title": "gipp2015-btc-timestamp",
       "url": "https://arxiv.org/pdf/1502.04015"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Git project. git-commit, Commit information. https://git-scm.com/docs/git-commit",
+      "id": "SRC-GIT-COMMIT-IDENTITY",
+      "kind": "web",
+      "notes": "Describes separately supplied author and committer metadata.",
+      "path": "sources/src-git-commit-identity.yml",
+      "title": "Git project. git-commit, Commit information",
+      "url": "https://git-scm.com/docs/git-commit"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Git project. git-verify-commit. https://git-scm.com/docs/git-verify-commit",
+      "id": "SRC-GIT-VERIFY-COMMIT",
+      "kind": "web",
+      "notes": "Covers the cryptographic check of a signed commit.",
+      "path": "sources/src-git-verify-commit.yml",
+      "title": "Git project. git-verify-commit",
+      "url": "https://git-scm.com/docs/git-verify-commit"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "GitConsensus. Automate Open Source Software Management. https://www.gitconsensus.com/",
+      "id": "SRC-GITCONSENSUS-VOTES",
+      "kind": "web",
+      "notes": "Historical documentation of reaction voting, quorum and automatic merge or closure.",
+      "path": "sources/src-gitconsensus-votes.yml",
+      "title": "GitConsensus. Automate Open Source Software Management",
+      "url": "https://www.gitconsensus.com/"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "GitHub Docs. Automatically merging a pull request. https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request",
+      "id": "SRC-GITHUB-AUTOMERGE",
+      "kind": "web",
+      "notes": "Baseline for automatic integration following configured checks and reviews.",
+      "path": "sources/src-github-automerge.yml",
+      "title": "GitHub Docs. Automatically merging a pull request",
+      "url": "https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Gitopia. Creating Your First DAO. https://docs.gitopia.com/dao-tutorial/index.html",
+      "id": "SRC-GITOPIA-DAO",
+      "kind": "web",
+      "notes": "Describes membership weights, vote thresholds and actions subject to DAO approval.",
+      "path": "sources/src-gitopia-dao.yml",
+      "title": "Gitopia. Creating Your First DAO",
+      "url": "https://docs.gitopia.com/dao-tutorial/index.html"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Gitopia. Pull Request. https://docs.gitopia.com/pull-request/index.html",
+      "id": "SRC-GITOPIA-PR",
+      "kind": "web",
+      "notes": "Describes the order of Git server execution and transaction broadcast.",
+      "path": "sources/src-gitopia-pr.yml",
+      "title": "Gitopia. Pull Request",
+      "url": "https://docs.gitopia.com/pull-request/index.html"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "GitPOAP. GitHub bot README. https://github.com/gitpoap/gitpoap-bot/blob/d4036d275cd3943cc470fab6867bd444a900f173/README.md",
+      "id": "SRC-GITPOAP-BOT",
+      "kind": "repository",
+      "notes": "Project description of award notifications and ad hoc recognition by maintainers.",
+      "path": "sources/src-gitpoap-bot.yml",
+      "revision": "d4036d275cd3943cc470fab6867bd444a900f173",
+      "title": "GitPOAP. GitHub bot README",
+      "url": "https://github.com/gitpoap/gitpoap-bot/blob/d4036d275cd3943cc470fab6867bd444a900f173/README.md"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "GitPOAP Docs. Overview. https://docs.gitpoap.io/",
+      "id": "SRC-GITPOAP-OVERVIEW",
+      "kind": "web",
+      "notes": "Historical project description of recognition for qualifying work such as merged pull requests. Service availability is unassessed.",
+      "path": "sources/src-gitpoap-overview.yml",
+      "title": "GitPOAP Docs. Overview",
+      "url": "https://docs.gitpoap.io/"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "GOSH. Organizations, GOSH DAO and SMV. https://docs.gosh.sh/on-chain-architecture/organizations-gosh-dao-and-smv/",
+      "id": "SRC-GOSH-SMV",
+      "kind": "web",
+      "notes": "Project description of branch locks and soft-majority voting.",
+      "path": "sources/src-gosh-smv.yml",
+      "title": "GOSH. Organizations, GOSH DAO and SMV",
+      "url": "https://docs.gosh.sh/on-chain-architecture/organizations-gosh-dao-and-smv/"
     },
     {
       "citation": "Legacy annotated bibliography key [[greshake2023-indirect-prompt-injection]]",
@@ -71267,6 +72500,16 @@
       "url": "https://arxiv.org/abs/2004.04906"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Kim, E. M., Garg, A., Peng, K. & Garg, N. (2025). Correlated Errors in Large Language Models. ICML 2025, PMLR 267, pp. 30038–30066. https://proceedings.mlr.press/v267/kim25e.html",
+      "id": "SRC-KIM2025-CORRELATED-ERRORS",
+      "kind": "academic",
+      "notes": "Leaderboards and résumé screening. Transfer to review panels needs direct measurement.",
+      "path": "sources/src-kim2025-correlated-errors.yml",
+      "title": "Correlated Errors in Large Language Models",
+      "url": "https://proceedings.mlr.press/v267/kim25e.html"
+    },
+    {
       "citation": "https://www.sigops.org/s/conferences/sosp/2009/papers/klein-sosp09.pdf",
       "id": "SRC-KLEIN2009-SEL4",
       "kind": "academic",
@@ -71283,6 +72526,16 @@
       "path": "sources/src-kleppmann2019-local-first.yml",
       "title": "kleppmann2019-local-first",
       "url": "https://www.inkandswitch.com/essay/local-first/"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Kokila S. et al. (2025). A Practical Blockchain-Integrated Version Control Framework for Scalable, Secure, and Collaborative Software Engineering with GIT and CI/CD Support. ICRDICCT 2025, pp. 591–597. https://doi.org/10.5220/0013869800004919",
+      "id": "SRC-KOKILA2025-GIT",
+      "kind": "academic",
+      "notes": "Proposes contract-based commit checks, Git and CI/CD integration and off-chain storage. Used for architecture only.",
+      "path": "sources/src-kokila2025-git.yml",
+      "title": "A Practical Blockchain-Integrated Version Control Framework for Scalable, Secure, and Collaborative Software Engineering with GIT and CI/CD Support",
+      "url": "https://doi.org/10.5220/0013869800004919"
     },
     {
       "citation": "https://pdos.csail.mit.edu/papers/flume-sosp07.pdf",
@@ -71492,6 +72745,16 @@
       "url": "https://arxiv.org/abs/2302.10866"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Qi, Z., Long, F., Achour, S. & Rinard, M. (2015). An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems. ISSTA 2015. https://doi.org/10.1145/2771783.2771791",
+      "id": "SRC-QI2015-PATCHES",
+      "kind": "academic",
+      "notes": "Reanalysis of GenProg, RSRepair and AE. The systems predate present-day LLM reviewers.",
+      "path": "sources/src-qi2015-patches.yml",
+      "title": "An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems",
+      "url": "https://doi.org/10.1145/2771783.2771791"
+    },
+    {
       "citation": "https://arxiv.org/abs/2605.10730",
       "id": "SRC-QWEN-IMAGE-2-2026",
       "kind": "academic",
@@ -71499,6 +72762,16 @@
       "path": "sources/src-qwen-image-2-2026.yml",
       "title": "qwen-image-2-2026",
       "url": "https://arxiv.org/abs/2605.10730"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Radicle Protocol Guide. Canonical branches and signed refs. https://radicle.dev/guides/protocol",
+      "id": "SRC-RADICLE-CANONICAL",
+      "kind": "web",
+      "notes": "Example of delegate agreement on the canonical default branch in a peer-to-peer Git network.",
+      "path": "sources/src-radicle-canonical.yml",
+      "title": "Radicle Protocol Guide. Canonical branches and signed refs",
+      "url": "https://radicle.dev/guides/protocol"
     },
     {
       "citation": "https://arxiv.org/abs/1908.10084",
@@ -71655,6 +72928,27 @@
       "url": "https://arxiv.org/abs/2307.08621"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Tang, X. et al. (2024). CodeAgent: Autonomous Communicative Agents for Code Review. EMNLP 2024, pp. 11279–11313. https://doi.org/10.18653/v1/2024.emnlp-main.632",
+      "id": "SRC-TANG2024-CODEAGENT",
+      "kind": "academic",
+      "notes": "Multi-agent review on four tasks. The evaluation does not license autonomous merges.",
+      "path": "sources/src-tang2024-codeagent.yml",
+      "title": "CodeAgent: Autonomous Communicative Agents for Code Review",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.632"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "TauCetiProject. Tau Ceti README, Review and Merging. https://github.com/TauCetiProject/TauCeti/blob/a393eeb37b51ae575c0bb31ba7eb771b79fa3af4/README.md",
+      "id": "SRC-TAUCETI-REVIEW",
+      "kind": "repository",
+      "notes": "Pinned project description of a Lean library, human-directed roadmaps, AI reviews, restricted paths and a staging queue.",
+      "path": "sources/src-tauceti-review.yml",
+      "revision": "a393eeb37b51ae575c0bb31ba7eb771b79fa3af4",
+      "title": "TauCetiProject. Tau Ceti README, Review and Merging",
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/a393eeb37b51ae575c0bb31ba7eb771b79fa3af4/README.md"
+    },
+    {
       "citation": "https://arxiv.org/abs/2602.11865",
       "id": "SRC-TOMASEV2026-INTELLIGENT-DELEGATION",
       "kind": "academic",
@@ -71662,6 +72956,16 @@
       "path": "sources/src-tomasev2026-intelligent-delegation.yml",
       "title": "tomasev2026-intelligent-delegation",
       "url": "https://arxiv.org/abs/2602.11865"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Torres-Arias, S., Afzali, H., Kuppusamy, T. K., Curtmola, R. & Cappos, J. (2019). in-toto: Providing farm-to-table guarantees for bits and bytes. 28th USENIX Security Symposium. https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
+      "id": "SRC-TORRESARIAS2019-INTOTO",
+      "kind": "academic",
+      "notes": "Original paper behind SRC-IN-TOTO-FRAMEWORK. Concerns traceability of supply-chain steps.",
+      "path": "sources/src-torresarias2019-intoto.yml",
+      "title": "in-toto: Providing farm-to-table guarantees for bits and bytes",
+      "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias"
     },
     {
       "citation": "Legacy annotated bibliography key [[tworek2026-decoder]]",
@@ -71679,6 +72983,16 @@
       "path": "sources/src-vandeven2020-brain-replay.yml",
       "title": "van de Ven et al. 2020 - Brain-inspired replay",
       "url": "https://www.nature.com/articles/s41467-020-17866-2"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "van Vulpen, P., Siu, J. & Jansen, S. (2024). Governance of decentralized autonomous organizations that produce open source software. Blockchain: Research and Applications, 5(1), 100166. https://doi.org/10.1016/j.bcra.2023.100166",
+      "id": "SRC-VANVULPEN2024-OSS-DAO",
+      "kind": "academic",
+      "notes": "A framework derived from 34 articles and examined in three OSS-producing DAOs.",
+      "path": "sources/src-vanvulpen2024-oss-dao.yml",
+      "title": "Governance of decentralized autonomous organizations that produce open source software",
+      "url": "https://doi.org/10.1016/j.bcra.2023.100166"
     },
     {
       "citation": "https://docs.vllm.ai/en/stable/features/speculative_decoding/",
@@ -71780,6 +73094,26 @@
       "url": "https://arxiv.org/abs/2505.14668"
     },
     {
+      "accessed": "2027-01-01",
+      "citation": "Yelgundhalli, A. S. A., Zielinski, P., Curtmola, R. & Cappos, J. (2025). Rethinking Trust in Forge-Based Git Security. NDSS Symposium 2025. https://www.ndss-symposium.org/ndss-paper/rethinking-trust-in-forge-based-git-security/",
+      "id": "SRC-YELGUNDHALLI2025-GITTUF",
+      "kind": "academic",
+      "notes": "See the reference state log, delegated policy and independent verification of repository changes.",
+      "path": "sources/src-yelgundhalli2025-gittuf.yml",
+      "title": "Rethinking Trust in Forge-Based Git Security",
+      "url": "https://www.ndss-symposium.org/ndss-paper/rethinking-trust-in-forge-based-git-security/"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Young, J.-G., Casari, A., McLaughlin, K., Trujillo, M. Z., Hébert-Dufresne, L. & Bagrow, J. P. (2021). Which contributions count? Analysis of attribution in open source. MSR 2021, pp. 242–253. https://doi.org/10.1109/MSR52588.2021.00036",
+      "id": "SRC-YOUNG2021-ATTRIBUTION",
+      "kind": "academic",
+      "notes": "Compares explicit community acknowledgement with activity-based attribution.",
+      "path": "sources/src-young2021-attribution.yml",
+      "title": "Which contributions count? Analysis of attribution in open source",
+      "url": "https://doi.org/10.1109/MSR52588.2021.00036"
+    },
+    {
       "citation": "https://lutpub.lut.fi/bitstream/handle/10024/166844/MastersThesis_Zafar_MuhammadHarisShahid.pdf",
       "id": "SRC-ZAFAR2024-HDT-BUSINESS-REVIEW",
       "kind": "web",
@@ -71824,6 +73158,16 @@
       "path": "sources/src-zheng2024-sglang.yml",
       "title": "Zheng et al. 2024 - SGLang",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html"
+    },
+    {
+      "accessed": "2027-01-01",
+      "citation": "Zhou, J., Wang, S., Bezemer, C.-P., Zou, Y. & Hassan, A. E. (2019). Bounties in Open Source Development on GitHub: A Case Study of Bountysource Bounties. Preprint, arXiv:1904.02724. https://arxiv.org/abs/1904.02724",
+      "id": "SRC-ZHOU2019-BOUNTIES",
+      "kind": "academic",
+      "notes": "Observational analysis of 5,445 bounties. Timing and prior project usage affect interpretation.",
+      "path": "sources/src-zhou2019-bounties.yml",
+      "title": "Bounties in Open Source Development on GitHub: A Case Study of Bountysource Bounties",
+      "url": "https://arxiv.org/abs/1904.02724"
     },
     {
       "citation": "https://arxiv.org/abs/2307.13854",

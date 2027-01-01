@@ -1,0 +1,7 @@
+id: SRC-GIT-VERIFY-COMMIT
+title: "Git project. git-verify-commit"
+kind: web
+citation: "Git project. git-verify-commit. https://git-scm.com/docs/git-verify-commit"
+url: "https://git-scm.com/docs/git-verify-commit"
+accessed: "2027-01-01"
+notes: "Covers the cryptographic check of a signed commit."

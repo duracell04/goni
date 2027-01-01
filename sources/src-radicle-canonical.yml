@@ -1,0 +1,7 @@
+id: SRC-RADICLE-CANONICAL
+title: "Radicle Protocol Guide. Canonical branches and signed refs"
+kind: web
+citation: "Radicle Protocol Guide. Canonical branches and signed refs. https://radicle.dev/guides/protocol"
+url: "https://radicle.dev/guides/protocol"
+accessed: "2027-01-01"
+notes: "Example of delegate agreement on the canonical default branch in a peer-to-peer Git network."

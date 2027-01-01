@@ -1,0 +1,7 @@
+id: SRC-TANG2024-CODEAGENT
+title: "CodeAgent: Autonomous Communicative Agents for Code Review"
+kind: academic
+citation: "Tang, X. et al. (2024). CodeAgent: Autonomous Communicative Agents for Code Review. EMNLP 2024, pp. 11279–11313. https://doi.org/10.18653/v1/2024.emnlp-main.632"
+url: "https://doi.org/10.18653/v1/2024.emnlp-main.632"
+accessed: "2027-01-01"
+notes: "Multi-agent review on four tasks. The evaluation does not license autonomous merges."

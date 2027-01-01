@@ -1,0 +1,7 @@
+id: SRC-DOUCEUR2002-SYBIL
+title: "The Sybil Attack"
+kind: academic
+citation: "Douceur, J. R. (2002). The Sybil Attack. First International Workshop on Peer-to-Peer Systems (IPTPS). https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+url: "https://www.microsoft.com/en-us/research/publication/the-sybil-attack/"
+accessed: "2027-01-01"
+notes: "One actor can control multiple identities. Assumptions about admission and identity matter."

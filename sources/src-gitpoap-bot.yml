@@ -1,0 +1,8 @@
+id: SRC-GITPOAP-BOT
+title: "GitPOAP. GitHub bot README"
+kind: repository
+citation: "GitPOAP. GitHub bot README. https://github.com/gitpoap/gitpoap-bot/blob/d4036d275cd3943cc470fab6867bd444a900f173/README.md"
+url: "https://github.com/gitpoap/gitpoap-bot/blob/d4036d275cd3943cc470fab6867bd444a900f173/README.md"
+revision: "d4036d275cd3943cc470fab6867bd444a900f173"
+accessed: "2027-01-01"
+notes: "Project description of award notifications and ad hoc recognition by maintainers."

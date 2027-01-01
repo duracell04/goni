@@ -1,0 +1,7 @@
+id: SRC-KOKILA2025-GIT
+title: "A Practical Blockchain-Integrated Version Control Framework for Scalable, Secure, and Collaborative Software Engineering with GIT and CI/CD Support"
+kind: academic
+citation: "Kokila S. et al. (2025). A Practical Blockchain-Integrated Version Control Framework for Scalable, Secure, and Collaborative Software Engineering with GIT and CI/CD Support. ICRDICCT 2025, pp. 591–597. https://doi.org/10.5220/0013869800004919"
+url: "https://doi.org/10.5220/0013869800004919"
+accessed: "2027-01-01"
+notes: "Proposes contract-based commit checks, Git and CI/CD integration and off-chain storage. Used for architecture only."

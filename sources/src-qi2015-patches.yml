@@ -1,0 +1,7 @@
+id: SRC-QI2015-PATCHES
+title: "An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems"
+kind: academic
+citation: "Qi, Z., Long, F., Achour, S. & Rinard, M. (2015). An Analysis of Patch Plausibility and Correctness for Generate-and-Validate Patch Generation Systems. ISSTA 2015. https://doi.org/10.1145/2771783.2771791"
+url: "https://doi.org/10.1145/2771783.2771791"
+accessed: "2027-01-01"
+notes: "Reanalysis of GenProg, RSRepair and AE. The systems predate present-day LLM reviewers."
