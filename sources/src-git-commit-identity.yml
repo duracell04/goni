@@ -1,0 +1,7 @@
+id: SRC-GIT-COMMIT-IDENTITY
+title: "Git project. git-commit, Commit information"
+kind: web
+citation: "Git project. git-commit, Commit information. https://git-scm.com/docs/git-commit"
+url: "https://git-scm.com/docs/git-commit"
+accessed: "2027-01-01"
+notes: "Describes separately supplied author and committer metadata."

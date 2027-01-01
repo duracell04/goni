@@ -1,0 +1,7 @@
+id: SRC-GITOPIA-PR
+title: "Gitopia. Pull Request"
+kind: web
+citation: "Gitopia. Pull Request. https://docs.gitopia.com/pull-request/index.html"
+url: "https://docs.gitopia.com/pull-request/index.html"
+accessed: "2027-01-01"
+notes: "Describes the order of Git server execution and transaction broadcast."

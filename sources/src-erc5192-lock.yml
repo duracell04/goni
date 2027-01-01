@@ -1,0 +1,7 @@
+id: SRC-ERC5192-LOCK
+title: "Daubenschütz, T. & Anders (2022). ERC-5192: Minimal Soulbound NFTs"
+kind: web
+citation: "Daubenschütz, T. & Anders (2022). ERC-5192: Minimal Soulbound NFTs. https://eips.ethereum.org/EIPS/eip-5192"
+url: "https://eips.ethereum.org/EIPS/eip-5192"
+accessed: "2027-01-01"
+notes: "Specifies a lock interface and transfer behaviour while locked. Credential issuance, correction and identity binding remain application decisions."

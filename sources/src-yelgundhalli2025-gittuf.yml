@@ -1,0 +1,7 @@
+id: SRC-YELGUNDHALLI2025-GITTUF
+title: "Rethinking Trust in Forge-Based Git Security"
+kind: academic
+citation: "Yelgundhalli, A. S. A., Zielinski, P., Curtmola, R. & Cappos, J. (2025). Rethinking Trust in Forge-Based Git Security. NDSS Symposium 2025. https://www.ndss-symposium.org/ndss-paper/rethinking-trust-in-forge-based-git-security/"
+url: "https://www.ndss-symposium.org/ndss-paper/rethinking-trust-in-forge-based-git-security/"
+accessed: "2027-01-01"
+notes: "See the reference state log, delegated policy and independent verification of repository changes."

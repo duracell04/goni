@@ -1,0 +1,7 @@
+id: SRC-TORRESARIAS2019-INTOTO
+title: "in-toto: Providing farm-to-table guarantees for bits and bytes"
+kind: academic
+citation: "Torres-Arias, S., Afzali, H., Kuppusamy, T. K., Curtmola, R. & Cappos, J. (2019). in-toto: Providing farm-to-table guarantees for bits and bytes. 28th USENIX Security Symposium. https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias"
+url: "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias"
+accessed: "2027-01-01"
+notes: "Original paper behind SRC-IN-TOTO-FRAMEWORK. Concerns traceability of supply-chain steps."

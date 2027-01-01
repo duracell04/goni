@@ -1,0 +1,7 @@
+id: SRC-GITHUB-AUTOMERGE
+title: "GitHub Docs. Automatically merging a pull request"
+kind: web
+citation: "GitHub Docs. Automatically merging a pull request. https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request"
+url: "https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request"
+accessed: "2027-01-01"
+notes: "Baseline for automatic integration following configured checks and reviews."

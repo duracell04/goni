@@ -1,0 +1,7 @@
+id: SRC-CASTRO1999-PBFT
+title: "Practical Byzantine Fault Tolerance"
+kind: academic
+citation: "Castro, M. & Liskov, B. (1999). Practical Byzantine Fault Tolerance. OSDI 1999. https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance"
+url: "https://www.usenix.org/conference/osdi-99/practical-byzantine-fault-tolerance"
+accessed: "2027-01-01"
+notes: "Replication under an explicit fault model. Its thresholds do not calibrate engineering judgement."
