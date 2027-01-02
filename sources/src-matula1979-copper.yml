@@ -1,0 +1,7 @@
+id: SRC-MATULA1979-COPPER
+title: Electrical resistivity of copper, gold, palladium, and silver
+kind: academic
+citation: R. A. Matula (1979). Journal of Physical and Chemical Reference Data 8, 1147. doi:10.1063/1.555614.
+url: https://doi.org/10.1063/1.555614
+accessed: '2027-01-02'
+notes: The copper properties section gives 401 W/(m·K) at 300 K for well-annealed high-purity copper, citing reference 211. Used only as a bulk reference value.

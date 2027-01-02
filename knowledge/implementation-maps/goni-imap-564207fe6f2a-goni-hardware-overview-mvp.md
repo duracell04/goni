@@ -42,4 +42,8 @@ The goal of the hardware work is to define and build a **small, quiet, robust AI
 
 We stay **technology-agnostic at the product level**, but we still converge on concrete **reference SKUs** for the MVP so that mechanical/electrical/software can be validated end-to-end.
 
+## Power and cooling research
+
+The [diamond heat spreader review](../evidence/evid-hw-diamond-01-heat-spreaders.md) explains what the measured temperature drops mean for a compact appliance. The [proposed comparison](../experiments/exp-hw-diamond-01-package-comparison.md) asks whether a different processor package could sustain faster inference at the same noise and power limits.
+
 ---
