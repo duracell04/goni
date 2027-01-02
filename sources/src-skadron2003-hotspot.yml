@@ -1,0 +1,7 @@
+id: SRC-SKADRON2003-HOTSPOT
+title: Temperature-Aware Microarchitecture
+kind: academic
+citation: K. Skadron, M. R. Stan, W. Huang, S. Velusamy, K. Sankaranarayanan and D. Tarjan (2003). Proceedings of the 30th Annual International Symposium on Computer Architecture, 2–13. doi:10.1109/ISCA.2003.1206984.
+url: https://doi.org/10.1109/ISCA.2003.1206984
+accessed: '2027-01-02'
+notes: HotSpot model, package heat paths and temperature-dependent frequency control. Architectural context only.

@@ -25,3 +25,5 @@ legacy:
 ### 3.3 Power and cooling
 - PSU sized for sustained APU load with transient headroom
 - Cooling tuned for low-noise operation in compact enclosure
+
+See the [evidence on bonded diamond heat spreaders](../evidence/evid-hw-diamond-01-heat-spreaders.md) for a future processor package option. The cooling components in this draft remain unchanged.

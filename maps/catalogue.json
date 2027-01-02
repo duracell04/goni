@@ -565,6 +565,7 @@
       "evaluation": [
         "EVID-TOOL-FAILURE-20261124",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-HW-DIAMOND-01",
         "EXP-TOOLFAIL-01"
       ],
       "governance": [
@@ -578,7 +579,9 @@
         "BOM-V2-FRAMEWORK-395-128GB",
         "ENCLOSURE-NOTES",
         "EVID-AIRLLM-STREAMING",
+        "EVID-HW-DIAMOND-01",
         "EVID-SHENG2023-FLEXGEN",
+        "EXP-HW-DIAMOND-01",
         "EXP-INF-PLACE-01",
         "FRONT-PANEL-MCU",
         "GONI-DECISION-048BDF1585D6",
@@ -1692,6 +1695,7 @@
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-HU2022-LORA",
+        "EVID-HW-DIAMOND-01",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
         "EVID-LI2021-PREFIX-TUNING",
@@ -2821,6 +2825,7 @@
         "EVID-HARNESS-01",
         "EVID-HARNESS-02",
         "EVID-HU2022-LORA",
+        "EVID-HW-DIAMOND-01",
         "EVID-INDEX-00",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
@@ -2840,6 +2845,7 @@
         "EVID-VANDEVEN2020-BRAIN-REPLAY",
         "EVID-ZHENG2024-SGLANG",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-HW-DIAMOND-01",
         "EXP-INF-PLACE-01",
         "EXP-TOOLFAIL-01",
         "FIRST-PARTY-LLM-CHATS",
@@ -4838,6 +4844,7 @@
         "EVID-HA2018-WORLD-MODELS",
         "EVID-HAFNER2023-DREAMERV3",
         "EVID-HU2022-LORA",
+        "EVID-HW-DIAMOND-01",
         "EVID-JIANG2023-LLMLINGUA",
         "EVID-JIANG2024-LONGLLMLINGUA",
         "EVID-LI2021-PREFIX-TUNING",
@@ -4972,6 +4979,7 @@
         "EVID-SEC-02",
         "EVID-SEC-03",
         "EXP-AGENTIC-SCOPE-01",
+        "EXP-HW-DIAMOND-01",
         "EXP-INF-PLACE-01",
         "EXP-TOOLFAIL-01",
         "GONI-EXPERIMENT-0002BABA3DAF",
@@ -12154,6 +12162,48 @@
     {
       "aliases": [],
       "artifacts": [],
+      "body": "# Diamond heat spreaders and peak chip temperature\n\n**Hardware implication.** A supplier could use bonded diamond to reduce hot spots in a future processor package. The published measurements give no basis for changing the [Framework-based bill of materials](../implementation-maps/goni-imap-96f8d33609cd-3-summary-bom-table-technical.md) or budgeting a 20 °C reduction for GONI.\n\n## What the researchers measured\n\n[Zhong et al. (2024), Table I](https://doi.org/10.1109/LED.2024.3351990) measured peak junction temperature with on-chip diodes while resistive heaters reproduced localised loads. The silicon test chip sat on a glass interposer and used an air-cooled heat sink. In the first case, a hot spot near the centre reached about 2 W/mm² at 33 W total power.\n\n| Test or model | Without diamond | With diamond | Drop in peak temperature |\n| --- | ---: | ---: | ---: |\n| Zhong, measured, 33 W, case 1 | 109.8 °C | 85.7 °C | 24.1 °C |\n| Zhong, measured, 33 W, case 2 | 101.4 °C | 81.7 °C | 19.7 °C |\n| Xu, single-chip simulation, 33 W, central hot spot | 110.8 °C | 85.7 °C | 25.1 °C |\n| Xu, multi-chiplet simulation, peak density 2 W/mm² | 104.8 °C | 81.7 °C | 23.1 °C |\n\n**The control matters.** Zhong compared 600 µm of silicon with 200 µm of silicon bonded to 400 µm of polycrystalline diamond. The difference includes the shorter silicon path and the new bond. It cannot isolate the effect of exchanging copper for diamond. The first two rows also show how changing the heat distribution at the same total power changes the benefit. Each row describes a distinct load case or model. The table gives no estimate of run-to-run uncertainty.\n\n[Xu et al. (2026), §§2–3, Table 2 and Fig. 3](https://doi.org/10.1016/j.tsep.2026.104790) used the earlier experiment to check their single-chip model. The simulation rows therefore add no independent experimental replication. Their separate comparison of equally thick copper and diamond spreaders (600 µm, Fig. 10b) favoured diamond in the model. Neither temperature drop in the simulation rows uses copper as its control.\n\n## What five times means\n\n[Ivakin et al. (2002)](https://doi.org/10.1070/QE2002v032n04ABEH002200) measured in-plane thermal conductivity of 1,800–2,000 W/(m·K) near room temperature in selected chemical vapour deposition (CVD) diamond plates. Dividing by [Matula’s reference value](https://doi.org/10.1063/1.555614) of 401 W/(m·K) for high-purity copper at 300 K gives **about 4.5–5.0×**. This is a cross-study material comparison. Zhong reports about 1,500 W/(m·K) for the diamond in the device test. [Graebner et al. (1994)](https://doi.org/10.1103/PhysRevB.50.3702) link variation in CVD diamond conductivity to scattering of lattice vibrations by defects and grain boundaries.\n\nFor a fixed dissipated power, the spreader redistributes heat across a larger area. The cooler still has to transfer that heat to the environment. The bond, interface material, heat sink and airflow all influence peak temperature. A lower peak can help sustain clock rates when the processor is thermally limited. It gives no direct multiplier for inference speed or energy efficiency ([Skadron et al., 2003](https://doi.org/10.1109/ISCA.2003.1206984)).\n\n## Kara and the GONI hardware boundary\n\n[Kara’s launch statement](https://www.ycombinator.com/companies/kara) describes custom samples and pilot work. [Mehta (2026)](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/) reports CVD growth and cites Xu for the cooling claim. [Initialized Capital](https://initialized.com/article/kara-the-founders-building-the-backbone-of-superintelligence) announced US$8.2 million in seed funding on 14 December 2026. The public sources reviewed on 2 January 2027 contain no controlled Kara package benchmark that supports attributing the temperature drops above to its products.\n\n[Framework](https://frame.work/products/framework-desktop-heatsink) supplies the mainboard with a heat sink featuring copper heat pipes, aluminium fins and a thermal interface. The studies placed diamond between the silicon and the cooler during package assembly. Adding a loose plate under the stock cooler would create a different thermal path. The [proposed hardware comparison](../experiments/exp-hw-diamond-01-package-comparison.md) distinguishes a useful gain in quiet, sustained inference from a change in measured temperature alone.",
+      "domains": [
+        "hardware",
+        "research"
+      ],
+      "id": "EVID-HW-DIAMOND-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/evidence/evid-hw-diamond-01-heat-spreaders.md",
+      "proposition": "A bonded diamond layer reduced peak junction temperature in a silicon test package under localised heating. The magnitude depends on the package and heat distribution.",
+      "relations": [
+        {
+          "note": "The dependence on package geometry and heat distribution motivates testing sustained loads on representative hardware.",
+          "target": "GONI-IMAP-810DB99A5647",
+          "type": "supports"
+        },
+        {
+          "note": "Distinguishes heat spreading inside the processor package from heat removal in the enclosure.",
+          "target": "GONI-IMAP-A8E09493DC37",
+          "type": "refines"
+        }
+      ],
+      "sources": [
+        "SRC-ZHONG2024-DOCOG",
+        "SRC-XU2026-DIAMOND-CHIPLETS",
+        "SRC-IVAKIN2002-CVD",
+        "SRC-MATULA1979-COPPER",
+        "SRC-GRAEBNER1994-CVD",
+        "SRC-SKADRON2003-HOTSPOT",
+        "SRC-KARA-YC-LAUNCH",
+        "SRC-PERRET2026-KARA",
+        "SRC-MEHTA2026-KARA",
+        "SRC-FRAMEWORK-DESKTOP-HEATSINK"
+      ],
+      "status": "draft",
+      "title": "Diamond heat spreaders and peak chip temperature",
+      "type": "evidence",
+      "uncertainty": "The measured comparison also changed silicon thickness. No matched result for Kara or the GONI reference mainboard was found in the sources reviewed on 2027-01-02."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
       "body": "# Evidence Index\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Evidence Index\n\n- benchmarks/\n- eval/\n- eval/README.md\n- eval/EVID-SEC-01-prompt-injection.md\n- eval/EVID-SEC-02-memory-poisoning.md\n- eval/EVID-SEC-03-trace-replayability.md\n- eval/EVID-AUTON-01-autonomy-corridors.md\n- eval/EVID-AUTON-02-risk-threshold-calibration.md\n- eval/EVID-AUTON-03-policy-anomaly-ux.md\n- eval/EVID-AUTON-04-offloading-safety-longitudinal.md\n- eval/EVID-AUTON-05-delegation-mode-classification.md\n- eval/EVID-AUTON-06-decisive-question-value.md\n- eval/EVID-AUTON-07-assumption-coverage.md\n- eval/EVID-AUTON-08-branch-efficiency.md\n- eval/EVID-HARNESS-01-harness-change-evaluation.md\n- eval/EVID-HARNESS-02-correction-delta-compiler.md\n- eval/EVID-ROUTE-01-frugal-sovereign-routing.md\n- eval/EVID-LONGCTX-01-reading-strategy-comparison.md\n- eval/EVID-LONGCTX-02-corpus-reading-fidelity.md\n- eval/EVID-LONGCTX-03-recursion-budget-safety.md\n- receipts/\n- validation/\n- validation/EVID-ENF-01-egress-nonbypass.md\n- execution-budget/\n- execution-budget/EVID-BUDGET-01-daily-brief.md\n- execution-budget/EVID-BUDGET-02-inbox-clear.md",
       "domains": [
         "repository"
@@ -12672,6 +12722,49 @@
       "title": "Scope proportionality and marginal-value stopping evaluation",
       "type": "experiment",
       "uncertainty": "Protocol only. No benchmark results, effect sizes, thresholds, incident causation, or runtime implementation are established. Expert assessment of avoidable work and lifecycle cost is fallible and must be documented."
+    },
+    {
+      "aliases": [],
+      "artifacts": [],
+      "body": "# Would a bonded diamond spreader improve quiet local inference?\n\n**Proposed experiment.** The [published temperature drops](../evidence/evid-hw-diamond-01-heat-spreaders.md) belong to other packages. The relevant outcome here is useful work within the appliance’s acoustic and power limits.\n\n1. **Establish the constraint.** Use the [reference mainboard](../implementation-maps/goni-imap-96f8d33609cd-3-summary-bom-table-technical.md) with its [supplied heat sink](https://frame.work/products/framework-desktop-heatsink) and a documented fan. Run continuous encoding, repeated reasoning bursts and sustained decoding after warm-up. Log inlet and peak junction temperatures, actual package power, clocks, throttle reasons, tokens/s and A-weighted sound pressure at a fixed distance. Check whether adjusting airflow or the fan curve resolves the shortfall. A power limit or memory bottleneck alone gives little reason to pursue a package change.\n2. **Compare like packages if available.** Request matched supplier assemblies with conventional and bonded diamond spreaders. Hold silicon thickness, heat source geometry, cooler, enclosure, firmware, model, precision, prompts and intake temperature fixed. Document bond construction and sensor locations. If the stacks differ elsewhere, attribute the result to the full assembly. A loose shim would test a different intervention.\n3. **Separate temperature from utility.** At matched dissipated power and fan speed, compare peak junction rise above inlet temperature. Then match the acoustic ceiling and power cap, and compare sustained tokens/s, time to thermal throttling and wall joules per generated token. Alternate run order, repeat across samples and report run counts, spread, sensor uncertainty and any runs that never throttle.\n\nSet the smallest useful throughput gain and acceptable energy cost before testing. Revisit the bill of materials only if the gain clears those criteria and measurement uncertainty, and the supplier can document availability, cost and bond reliability under thermal cycling. A cooler sensor reading alone leaves the reference design unchanged.",
+      "domains": [
+        "hardware",
+        "evaluation"
+      ],
+      "id": "EXP-HW-DIAMOND-01",
+      "implementation_state": "not_applicable",
+      "legacy": [],
+      "path": "knowledge/experiments/exp-hw-diamond-01-package-comparison.md",
+      "proposition": "Compare sustained inference at equal noise and package power to assess whether better heat spreading would benefit the compact GONI appliance.",
+      "relations": [
+        {
+          "note": "The published test vehicle motivates a matched comparison without predicting the effect size.",
+          "target": "EVID-HW-DIAMOND-01",
+          "type": "derived_from"
+        },
+        {
+          "note": "Covers thermal throttling under the tested loads and ambient conditions only.",
+          "target": "GONI-SPEC-C90B69DCA9AD",
+          "type": "tests"
+        },
+        {
+          "note": "Adds a comparison for a future package option while preserving the reference parts list.",
+          "target": "GONI-IMAP-288C5D6EEC2E",
+          "type": "refines"
+        },
+        {
+          "note": "Cover both the continuous workload and reasoning bursts.",
+          "target": "GONI-IMAP-66C7740C369F",
+          "type": "depends_on"
+        }
+      ],
+      "sources": [
+        "SRC-FRAMEWORK-DESKTOP-HEATSINK"
+      ],
+      "status": "draft",
+      "title": "Would a bonded diamond spreader improve quiet local inference?",
+      "type": "experiment",
+      "uncertainty": "No GONI measurements or matched supplier samples are available in this record."
     },
     {
       "aliases": [],
@@ -23670,7 +23763,7 @@
     {
       "aliases": [],
       "artifacts": [],
-      "body": "# Goni Hardware - Overview (MVP)\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Goni Hardware - Overview (MVP)\n\nLast refreshed: **2026-01-03**\n\nThis folder contains everything related to the **physical Goni node**:\n\n- the box you put on a desk or shelf,\n- the components inside it,\n- how it behaves in the real world (noise, thermals, reliability),\n- and how multiple boxes can work together as a small cluster.\n\nThe goal of the hardware work is to define and build a **small, quiet, robust AI appliance** that:\n\n- runs a powerful personal AI assistant locally,\n- can stay on 24/7 in a normal home or office,\n- can be combined with other Goni nodes over the network,\n- can evolve over the next hardware generations without redesigning everything.\n\nWe stay **technology-agnostic at the product level**, but we still converge on concrete **reference SKUs** for the MVP so that mechanical/electrical/software can be validated end-to-end.\n\n---",
+      "body": "# Goni Hardware - Overview (MVP)\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n# Goni Hardware - Overview (MVP)\n\nLast refreshed: **2026-01-03**\n\nThis folder contains everything related to the **physical Goni node**:\n\n- the box you put on a desk or shelf,\n- the components inside it,\n- how it behaves in the real world (noise, thermals, reliability),\n- and how multiple boxes can work together as a small cluster.\n\nThe goal of the hardware work is to define and build a **small, quiet, robust AI appliance** that:\n\n- runs a powerful personal AI assistant locally,\n- can stay on 24/7 in a normal home or office,\n- can be combined with other Goni nodes over the network,\n- can evolve over the next hardware generations without redesigning everything.\n\nWe stay **technology-agnostic at the product level**, but we still converge on concrete **reference SKUs** for the MVP so that mechanical/electrical/software can be validated end-to-end.\n\n## Power and cooling research\n\nThe [diamond heat spreader review](../evidence/evid-hw-diamond-01-heat-spreaders.md) explains what the measured temperature drops mean for a compact appliance. The [proposed comparison](../experiments/exp-hw-diamond-01-package-comparison.md) asks whether a different processor package could sustain faster inference at the same noise and power limits.\n\n---",
       "domains": [
         "hardware"
       ],
@@ -26498,7 +26591,7 @@
     {
       "aliases": [],
       "artifacts": [],
-      "body": "# 3.3 Power and cooling\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n### 3.3 Power and cooling\n- PSU sized for sustained APU load with transient headroom\n- Cooling tuned for low-noise operation in compact enclosure",
+      "body": "# 3.3 Power and cooling\n\n> Status boundary: this is a migrated draft. For `specified_only` nodes, present-tense or enforcement language below states intended contract behavior, not observed implementation, verification, or non-bypassability.\n\n### 3.3 Power and cooling\n- PSU sized for sustained APU load with transient headroom\n- Cooling tuned for low-noise operation in compact enclosure\n\nSee the [evidence on bonded diamond heat spreaders](../evidence/evid-hw-diamond-01-heat-spreaders.md) for a future processor package option. The cooling components in this draft remain unchanged.",
       "domains": [
         "hardware"
       ],
@@ -63704,6 +63797,26 @@
       "type": "supports"
     },
     {
+      "projection": "generated",
+      "source": "EVID-HW-DIAMOND-01",
+      "target": "EXP-HW-DIAMOND-01",
+      "type": "derives"
+    },
+    {
+      "note": "Distinguishes heat spreading inside the processor package from heat removal in the enclosure.",
+      "projection": "authored",
+      "source": "EVID-HW-DIAMOND-01",
+      "target": "GONI-IMAP-A8E09493DC37",
+      "type": "refines"
+    },
+    {
+      "note": "The dependence on package geometry and heat distribution motivates testing sustained loads on representative hardware.",
+      "projection": "authored",
+      "source": "EVID-HW-DIAMOND-01",
+      "target": "GONI-IMAP-810DB99A5647",
+      "type": "supports"
+    },
+    {
       "projection": "authored",
       "source": "EVID-JIANG2023-LLMLINGUA",
       "target": "GONI-SPEC-A29366F3E2EA",
@@ -63804,6 +63917,34 @@
       "projection": "authored",
       "source": "EXP-AGENTIC-SCOPE-01",
       "target": "PRINCIPLE-AGENTIC-SCOPE-01",
+      "type": "tests"
+    },
+    {
+      "note": "Cover both the continuous workload and reasoning bursts.",
+      "projection": "authored",
+      "source": "EXP-HW-DIAMOND-01",
+      "target": "GONI-IMAP-66C7740C369F",
+      "type": "depends_on"
+    },
+    {
+      "note": "The published test vehicle motivates a matched comparison without predicting the effect size.",
+      "projection": "authored",
+      "source": "EXP-HW-DIAMOND-01",
+      "target": "EVID-HW-DIAMOND-01",
+      "type": "derived_from"
+    },
+    {
+      "note": "Adds a comparison for a future package option while preserving the reference parts list.",
+      "projection": "authored",
+      "source": "EXP-HW-DIAMOND-01",
+      "target": "GONI-IMAP-288C5D6EEC2E",
+      "type": "refines"
+    },
+    {
+      "note": "Covers thermal throttling under the tested loads and ambient conditions only.",
+      "projection": "authored",
+      "source": "EXP-HW-DIAMOND-01",
+      "target": "GONI-SPEC-C90B69DCA9AD",
       "type": "tests"
     },
     {
@@ -64654,6 +64795,12 @@
     },
     {
       "projection": "generated",
+      "source": "GONI-IMAP-288C5D6EEC2E",
+      "target": "EXP-HW-DIAMOND-01",
+      "type": "refined_by"
+    },
+    {
+      "projection": "generated",
       "source": "GONI-IMAP-32706FDAC206",
       "target": "LSKR-01",
       "type": "synthesized_by"
@@ -64695,6 +64842,12 @@
       "type": "synthesized_by"
     },
     {
+      "projection": "generated",
+      "source": "GONI-IMAP-66C7740C369F",
+      "target": "EXP-HW-DIAMOND-01",
+      "type": "depended_on_by"
+    },
+    {
       "projection": "authored",
       "source": "GONI-IMAP-66D2DBD94204",
       "target": "GONI-PRINCIPLE-9062425CD490",
@@ -64723,6 +64876,18 @@
       "source": "GONI-IMAP-66D2DBD94204",
       "target": "GONI-EXPERIMENT-0A1F9BC4014A",
       "type": "tested_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-IMAP-810DB99A5647",
+      "target": "EVID-HW-DIAMOND-01",
+      "type": "supported_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-IMAP-A8E09493DC37",
+      "target": "EVID-HW-DIAMOND-01",
+      "type": "refined_by"
     },
     {
       "projection": "generated",
@@ -65047,6 +65212,12 @@
       "source": "GONI-SPEC-B49DB23CF412",
       "target": "INF-FRAME-01",
       "type": "refined_by"
+    },
+    {
+      "projection": "generated",
+      "source": "GONI-SPEC-C90B69DCA9AD",
+      "target": "EXP-HW-DIAMOND-01",
+      "type": "tested_by"
     },
     {
       "projection": "generated",
@@ -71079,6 +71250,16 @@
       "url": "https://ethereum.github.io/consensus-specs/specs/phase0/validator/"
     },
     {
+      "accessed": "2027-01-02",
+      "citation": "Framework Computer. Framework Desktop Heatsink, product description and included components.",
+      "id": "SRC-FRAMEWORK-DESKTOP-HEATSINK",
+      "kind": "web",
+      "notes": "The mainboard includes a heatsink with copper heat pipes, aluminium fins and a pre-applied thermal interface. The separate fan selection matters for acoustic comparisons.",
+      "path": "sources/src-framework-desktop-heatsink.yml",
+      "title": "Framework Desktop Heatsink",
+      "url": "https://frame.work/products/framework-desktop-heatsink"
+    },
+    {
       "citation": "https://huggingface.co/papers/2305.05176",
       "id": "SRC-FRUGALGPT2023",
       "kind": "academic",
@@ -71122,6 +71303,16 @@
       "path": "sources/src-gipp2015-btc-timestamp.yml",
       "title": "gipp2015-btc-timestamp",
       "url": "https://arxiv.org/pdf/1502.04015"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "J. E. Graebner, M. E. Reiss, L. Seibles, T. M. Hartnett, R. P. Miller and C. J. Robinson (1994). Physical Review B 50(6), 3702–3713. doi:10.1103/PhysRevB.50.3702.",
+      "id": "SRC-GRAEBNER1994-CVD",
+      "kind": "academic",
+      "notes": "Measurements of in-plane heat conduction and a model of phonon scattering in CVD films with different microstructures.",
+      "path": "sources/src-graebner1994-cvd.yml",
+      "title": "Phonon scattering in chemical-vapor-deposited diamond",
+      "url": "https://doi.org/10.1103/PhysRevB.50.3702"
     },
     {
       "citation": "Legacy annotated bibliography key [[greshake2023-indirect-prompt-injection]]",
@@ -71240,6 +71431,16 @@
       "url": "https://in-toto.io/"
     },
     {
+      "accessed": "2027-01-02",
+      "citation": "E. V. Ivakin, A. V. Sukhodolov, V. G. Ralchenko, A. V. Vlasov and A. V. Khomich (2002). Quantum Electronics 32(4), 367–372. doi:10.1070/QE2002v032n04ABEH002200.",
+      "id": "SRC-IVAKIN2002-CVD",
+      "kind": "academic",
+      "notes": "Room-temperature in-plane conductivity for the studied plates. Multiply W/(cm·K) by 100 for W/(m·K). The authors also report directional dependence.",
+      "path": "sources/src-ivakin2002-cvd.yml",
+      "title": "Measurement of thermal conductivity of polycrystalline CVD diamond by laser-induced transient grating technique",
+      "url": "https://doi.org/10.1070/QE2002v032n04ABEH002200"
+    },
+    {
       "citation": "Jiang, H., Wu, Q., Lin, C.-Y., Yang, Y., & Qiu, L. (2023). LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models. Proceedings of EMNLP 2023. https://doi.org/10.18653/v1/2023.emnlp-main.825",
       "id": "SRC-JIANG2023-LLMLINGUA",
       "kind": "academic",
@@ -71256,6 +71457,16 @@
       "path": "sources/src-jiang2024-longllmlingua.yml",
       "title": "Jiang et al. 2024 - LongLLMLingua",
       "url": "https://aclanthology.org/2024.acl-long.91/"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "Kara founders. Company launch on Y Combinator’s Kara profile, Company Launches section.",
+      "id": "SRC-KARA-YC-LAUNCH",
+      "kind": "web",
+      "notes": "First-party description of diamond heat spreaders and custom samples. The conductivity claim is a material comparison.",
+      "path": "sources/src-kara-yc-launch.yml",
+      "title": "Kara: Making Diamond an Engineering Material",
+      "url": "https://www.ycombinator.com/companies/kara"
     },
     {
       "citation": "https://arxiv.org/abs/2004.04906",
@@ -71374,6 +71585,26 @@
       "url": "https://arxiv.org/abs/1803.04585"
     },
     {
+      "accessed": "2027-01-02",
+      "citation": "R. A. Matula (1979). Journal of Physical and Chemical Reference Data 8, 1147. doi:10.1063/1.555614.",
+      "id": "SRC-MATULA1979-COPPER",
+      "kind": "academic",
+      "notes": "The copper properties section gives 401 W/(m·K) at 300 K for well-annealed high-purity copper, citing reference 211. Used only as a bulk reference value.",
+      "path": "sources/src-matula1979-copper.yml",
+      "title": "Electrical resistivity of copper, gold, palladium, and silver",
+      "url": "https://doi.org/10.1063/1.555614"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "A. Mehta (14 December 2026). TechCrunch.",
+      "id": "SRC-MEHTA2026-KARA",
+      "kind": "web",
+      "notes": "Secondary reporting on chemical vapour deposition and sample shipments. The story links to Xu et al. for the temperature claim and distinguishes it from Kara’s performance.",
+      "path": "sources/src-mehta2026-kara.yml",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    },
+    {
       "citation": "https://arxiv.org/abs/2403.16971",
       "id": "SRC-MEI2024-AIOS",
       "kind": "academic",
@@ -71481,6 +71712,16 @@
       "path": "sources/src-peng2023-rwkv.yml",
       "title": "peng2023-rwkv",
       "url": "https://arxiv.org/abs/2305.13048"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "Z. Perret (14 December 2026). Initialized Capital.",
+      "id": "SRC-PERRET2026-KARA",
+      "kind": "web",
+      "notes": "Investor announcement of the US$8.2 million seed round. The investor has a financial interest in the company.",
+      "path": "sources/src-perret2026-kara.yml",
+      "title": "Kara: The Founders Building the Backbone of Superintelligence",
+      "url": "https://initialized.com/article/kara-the-founders-building-the-backbone-of-superintelligence"
     },
     {
       "citation": "https://arxiv.org/abs/2302.10866",
@@ -71617,6 +71858,16 @@
       "path": "sources/src-simon1955-rational-choice.yml",
       "title": "A Behavioral Model of Rational Choice",
       "url": "https://doi.org/10.2307/1884852"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "K. Skadron, M. R. Stan, W. Huang, S. Velusamy, K. Sankaranarayanan and D. Tarjan (2003). Proceedings of the 30th Annual International Symposium on Computer Architecture, 2–13. doi:10.1109/ISCA.2003.1206984.",
+      "id": "SRC-SKADRON2003-HOTSPOT",
+      "kind": "academic",
+      "notes": "HotSpot model, package heat paths and temperature-dependent frequency control. Architectural context only.",
+      "path": "sources/src-skadron2003-hotspot.yml",
+      "title": "Temperature-Aware Microarchitecture",
+      "url": "https://doi.org/10.1109/ISCA.2003.1206984"
     },
     {
       "citation": "https://slsa.dev/",
@@ -71762,6 +72013,16 @@
       "url": "https://arxiv.org/abs/2505.22101"
     },
     {
+      "accessed": "2027-01-02",
+      "citation": "N. Xu, D. Fan, Y. Wu, Z. Tao, D. Qiu and Y. Zhong (2026). Thermal Science and Engineering Progress 75, 104790. doi:10.1016/j.tsep.2026.104790.",
+      "id": "SRC-XU2026-DIAMOND-CHIPLETS",
+      "kind": "academic",
+      "notes": "Sections 2–3. Table 2 compares the single-chip model with earlier experimental work (their ref. 3). Figure 3 compares simulated multi-chiplet packages with and without diamond. Figure 10(b) is the separate copper comparison.",
+      "path": "sources/src-xu2026-diamond-chiplets.yml",
+      "title": "High-efficient and fast-response thermal management by heterogeneous integration of diamond on interposer-based 2.5D chiplets",
+      "url": "https://doi.org/10.1016/j.tsep.2026.104790"
+    },
+    {
       "citation": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
       "id": "SRC-YANG2024-SWE-AGENT",
       "kind": "academic",
@@ -71824,6 +72085,16 @@
       "path": "sources/src-zheng2024-sglang.yml",
       "title": "Zheng et al. 2024 - SGLang",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html"
+    },
+    {
+      "accessed": "2027-01-02",
+      "citation": "Y. Zhong et al. (2024). IEEE Electron Device Letters 45(3), 448–451. doi:10.1109/LED.2024.3351990.",
+      "id": "SRC-ZHONG2024-DOCOG",
+      "kind": "academic",
+      "notes": "Test vehicle and Table I. Measured peak junction temperatures with different silicon thicknesses in the two stacks. The control has no diamond. The paper does not identify Kara as a supplier.",
+      "path": "sources/src-zhong2024-docog.yml",
+      "title": "Heterogeneous Integration of Diamond-on-Chip-on-Glass Interposer for Efficient Thermal Management",
+      "url": "https://doi.org/10.1109/LED.2024.3351990"
     },
     {
       "citation": "https://arxiv.org/abs/2307.13854",
